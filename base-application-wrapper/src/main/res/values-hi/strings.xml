@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Language selection screen (LanguageScreen / LanguageActivity) -->
+    <string name="language_title">भाषा</string>
+    <string name="apply">लागू करें</string>
+    <string name="search_language_placeholder">भाषा खोजें...</string>
+    <string name="selected_section_title">चयनित</string>
+    <string name="system_default">सिस्टम डिफ़ॉल्ट</string>
+    <string name="all_languages_section_title">सभी भाषाएं</string>
+
+    <string name="back_content_description">वापस</string>
+    <string name="search_content_description">खोजें</string>
+
+    <!-- Re-engagement / notification copy -->
+    <string name="you_have_unfinished_file">आपकी रिकॉर्डिंग इंतज़ार कर रही है 🎙️</string>
+    <string name="click_to_see_more">सुनने के लिए टैप करें</string>
+    <string name="noti_title">%s को नोटिफिकेशन भेजने दें?</string>
+    <string name="noti_content">नोटिफिकेशन ऑन रखें ताकि कोई पूरी रिकॉर्डिंग या नया ऑडियो टूल कभी मिस न हो।</string>
+    <string name="your_recent_documents">आपकी हाल की रिकॉर्डिंग</string>
+    <string name="new_file_content_notification">आपकी नई रिकॉर्डिंग तैयार है!</string>
+    <string name="check_now">अभी देखें</string>
+    <string name="full_screen_noti">साफ़ नहीं सुनाई देता? अभी अपना माइक्रोफ़ोन बूस्ट करें।</string>
+    <string name="full_screen_noti2">माइक बढ़ाएं, इक्वलाइज़र सेट करें, एक टैप में रिकॉर्ड करें।</string>
+    <string name="daily_call_open_app_content">हर शब्द सुनना चाहते हैं? अभी अपना माइक्रोफ़ोन तेज़ करें।</string>
+    <string name="open">खोलें</string>
+    <string name="notification_description_11">अभी अपना माइक बूस्ट करें</string>
+    <string name="clean_files">सुनना शुरू करें</string>
+
+    <!-- 5 notifications (mockup 2) -->
+    <string-array name="notification_title2">
+        <item>बिल्कुल साफ़ आवाज़</item>
+        <item>आपका माइक, और तेज़</item>
+        <item>इक्वलाइज़र तैयार</item>
+        <item>एक टैप में रिकॉर्ड</item>
+        <item>नॉइज़ कैंसल चालू</item>
+    </string-array>
+    <string-array name="notification_message2">
+        <item>पूरे कमरे को साफ़ और तेज़ सुनें।</item>
+        <item>अपने हर शब्द को बूस्ट करें।</item>
+        <item>सेकंडों में अपनी आवाज़ संवारें।</item>
+        <item>जो सुनें उसे तुरंत सहेजें।</item>
+        <item>सुनते समय बैकग्राउंड शोर हटाएं।</item>
+    </string-array>
+    <string-array name="notification_button2">
+        <item>सुनें</item>
+        <item>बूस्ट</item>
+        <item>ट्यून</item>
+        <item>रिकॉर्ड</item>
+        <item>खोलें</item>
+    </string-array>
+
+    <!-- Feature highlights — the 5 bullets rendered by the AAR paywall -->
+    <string name="feature1_text">अनलिमिटेड रिकॉर्डिंग</string>
+    <string name="feature2_text">पूरे इक्वलाइज़र प्रीसेट</string>
+    <string name="feature3_text">मैक्स बूस्ट और नॉइज़ कैंसल</string>
+    <string name="feature4_text">VIP ग्राहक सहायता</string>
+    <string name="feature5_text">बिना विज्ञापन वाला अनुभव</string>
+
+    <!-- Go Premium paywall (LocalIapScreen) -->
+    <string name="goprem_restore">पुनर्स्थापित करें</string>
+    <string name="goprem_subtitle">हर ऑडियो टूल अनलॉक करें\nऔर सभी विज्ञापन हटाएं</string>
+    <string name="goprem_feat1_title">अनलिमिटेड रिकॉर्डिंग</string>
+    <string name="goprem_feat1_desc">जितनी देर चाहें उतनी रिकॉर्डिंग करें</string>
+    <string name="goprem_feat2_title">पूरा इक्वलाइज़र</string>
+    <string name="goprem_feat2_desc">हर बैंड और प्रीसेट अनलॉक</string>
+    <string name="goprem_feat3_title">मैक्स बूस्ट और नॉइज़ कैंसल</string>
+    <string name="goprem_feat3_desc">माइक और तेज़ करें, शोर हटाएं</string>
+    <string name="goprem_feat4_title">VIP ग्राहक सहायता</string>
+    <string name="goprem_feat4_desc">जब भी ज़रूरत हो प्राथमिकता वाली सहायता</string>
+    <string name="goprem_feat5_title">विज्ञापन हटाएं</string>
+    <string name="goprem_feat5_desc">कभी कोई बैनर नहीं, कोई इंटरस्टिशियल नहीं</string>
+    <string name="goprem_most_popular">सबसे लोकप्रिय</string>
+    <string name="goprem_plan_name">1 सप्ताह प्रीमियम</string>
+    <string name="goprem_plan_sub">असीमित एक्सेस</string>
+    <string name="goprem_continue">जारी रखें</string>
+    <string name="goprem_footer">साप्ताहिक रूप से स्वतः नवीनीकृत। कभी भी रद्द करें।</string>
+    <string name="goprem_cd_close">बंद करें</string>
+</resources>

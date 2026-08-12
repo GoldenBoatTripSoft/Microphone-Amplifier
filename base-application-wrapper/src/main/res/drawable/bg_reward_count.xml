@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Subtle coral pill behind the daily free-use counter in the reward-gate dialog. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="#1FF05B5F" />
+    <corners android:radius="20dp" />
+</shape>

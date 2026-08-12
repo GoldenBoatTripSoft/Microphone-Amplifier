@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Language selection screen (LanguageScreen / LanguageActivity) -->
+    <string name="language_title">语言</string>
+    <string name="apply">应用</string>
+    <string name="search_language_placeholder">搜索语言...</string>
+    <string name="selected_section_title">已选择</string>
+    <string name="system_default">系统默认</string>
+    <string name="all_languages_section_title">所有语言</string>
+
+    <string name="back_content_description">返回</string>
+    <string name="search_content_description">搜索</string>
+
+    <!-- Re-engagement / notification copy -->
+    <string name="you_have_unfinished_file">你的录音正在等待 🎙️</string>
+    <string name="click_to_see_more">点按即可回听</string>
+    <string name="noti_title">允许 %s 发送通知？</string>
+    <string name="noti_content">开启通知，录音完成和新的音频工具都不错过。</string>
+    <string name="your_recent_documents">最近的录音</string>
+    <string name="new_file_content_notification">你的新录音已就绪！</string>
+    <string name="check_now">立即查看</string>
+    <string name="full_screen_noti">听不清楚？立即增强你的麦克风。</string>
+    <string name="full_screen_noti2">放大麦克风，调节均衡器，一键录音。</string>
+    <string name="daily_call_open_app_content">想听清每个字？立即调高麦克风音量。</string>
+    <string name="open">打开</string>
+    <string name="notification_description_11">立即增强麦克风</string>
+    <string name="clean_files">开始监听</string>
+
+    <!-- 5 notifications (mockup 2) -->
+    <string-array name="notification_title2">
+        <item>清晰通透的声音</item>
+        <item>你的麦克风已放大</item>
+        <item>均衡器已就绪</item>
+        <item>一键录音</item>
+        <item>降噪已开启</item>
+    </string-array>
+    <string-array name="notification_message2">
+        <item>整个房间的声音，听得又响又清楚。</item>
+        <item>让你说的每个字都更响亮。</item>
+        <item>几秒调出你想要的音色。</item>
+        <item>即刻保存你听到的声音。</item>
+        <item>监听时消除背景噪声。</item>
+    </string-array>
+    <string-array name="notification_button2">
+        <item>监听</item>
+        <item>增益</item>
+        <item>调音</item>
+        <item>录音</item>
+        <item>打开</item>
+    </string-array>
+
+    <!-- Feature highlights — the 5 bullets rendered by the AAR paywall -->
+    <string name="feature1_text">无限录音</string>
+    <string name="feature2_text">完整均衡器预设</string>
+    <string name="feature3_text">最大增益与降噪</string>
+    <string name="feature4_text">VIP 客户支持</string>
+    <string name="feature5_text">无广告体验</string>
+
+    <!-- Go Premium paywall (LocalIapScreen) -->
+    <string name="goprem_restore">恢复购买</string>
+    <string name="goprem_subtitle">解锁全部音频工具\n并移除所有广告</string>
+    <string name="goprem_feat1_title">无限录音</string>
+    <string name="goprem_feat1_desc">想录多久就录多久</string>
+    <string name="goprem_feat2_title">完整均衡器</string>
+    <string name="goprem_feat2_desc">解锁全部频段和预设</string>
+    <string name="goprem_feat3_title">最大增益与降噪</string>
+    <string name="goprem_feat3_desc">麦克风更强，噪声更少</string>
+    <string name="goprem_feat4_title">VIP 客户支持</string>
+    <string name="goprem_feat4_desc">随时为你提供优先帮助</string>
+    <string name="goprem_feat5_title">移除广告</string>
+    <string name="goprem_feat5_desc">永不再有横幅广告和插屏广告</string>
+    <string name="goprem_most_popular">最受欢迎</string>
+    <string name="goprem_plan_name">高级版 1 周</string>
+    <string name="goprem_plan_sub">无限使用</string>
+    <string name="goprem_continue">继续</string>
+    <string name="goprem_footer">每周自动续订，可随时取消。</string>
+    <string name="goprem_cd_close">关闭</string>
+</resources>

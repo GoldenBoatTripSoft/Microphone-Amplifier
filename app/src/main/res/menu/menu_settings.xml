@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Context menu on a saved-profile chip (MainActivity's recyclerView). -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/load_profile"
+        android:title="@string/load_profile" />
+    <item
+        android:id="@+id/rename_profile"
+        android:title="@string/rename_profile" />
+    <item
+        android:id="@+id/delete_profile"
+        android:title="@string/delete_profile" />
+</menu>

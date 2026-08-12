@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reward_gate_close">بستن</string>
+    <string name="reward_gate_count">استفاده رایگان: %1$d/%2$d</string>
+    <string name="reward_gate_premium">ارتقا به Premium</string>
+    <string name="reward_gate_sub">برای استفاده رایگان و یک‌باره از این قابلیت، یک ویدیوی کوتاه تماشا کنید یا برای استفاده نامحدود به Premium ارتقا دهید.</string>
+    <string name="reward_gate_title">رایگان استفاده شود؟</string>
+    <string name="reward_gate_used_today">تمام شد</string>
+    <string name="reward_gate_watch">تماشای ویدیو</string>
+</resources>

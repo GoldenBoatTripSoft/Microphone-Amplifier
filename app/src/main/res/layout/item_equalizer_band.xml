@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One equalizer band column. The sample builds these programmatically from
+     Equalizer.numberOfBands, so the count/labels come from the effect, not from XML.
+     Each column is an equal-weight cell: vertical SeekBar + centre-frequency label.
+     The SeekBar is rotated -90° in code (VerticalSeekBar). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="0dp"
+    android:layout_height="match_parent"
+    android:layout_weight="1"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+
+    <com.ronasoftstudios.earmaxfxpro.VerticalSeekBar
+        android:id="@+id/bandSeekBar"
+        style="@style/MicAmp.SeekBar"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <TextView
+        android:id="@+id/bandLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingTop="4dp"
+        tools:text="60"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:textColor="@android:color/white" />
+</LinearLayout>

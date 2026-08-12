@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Palette resolved from the sample APK's resources.arsc (see docs/clone-capture/SCREEN_MAP.md §0)
+     and confirmed by sampling screenshot pixels. Dark-only: black surface, pure-red brand. -->
+<resources>
+    <!-- brandColor -> colorRed -> #ffff0000 in the sample. Pixel-checked at 100,240. -->
+    <color name="colorRed">#FFFF0000</color>
+    <color name="brandColor">@color/colorRed</color>
+    <color name="themeColor">@color/brandColor</color>
+
+    <!-- deepAshColor -> @android:color/black. Every screen background. Pixel-checked at 20,1000. -->
+    <color name="deepAshColor">#FF000000</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <!-- Recording date / secondary label. -->
+    <color name="outlineColor">#FFC2C4C7</color>
+    <!-- Hairline around a recording card (background_recording default state). -->
+    <color name="recordingStroke">#FF2F2F2F</color>
+
+    <!-- Disabled fill of button_save_current_setting. The sample ships TWO configs for this colour
+         (#D5DADD and #AAAAAA). Verified by pixel, not by guessing: with `cmd uimode night` = no, the
+         sample paints #D5DADD, so THIS is the default and #AAAAAA is the -night override. -->
+    <color name="ph_dark_gray">#FFD5DADD</color>
+
+    <color name="material_blue_grey_950">#FF21272B</color>
+
+    <!-- ==== Block-UI shell tokens (MainActivity) ==================================
+         The sample paints every control straight onto pure black with no separation, so the screen
+         reads as one long undifferentiated column. These raise each functional group onto its own
+         surface instead. Kept dark-only like the rest of the palette; the brand red is untouched.
+
+         Contrast against surfaceBlock (#121212), WCAG AA needs 4.5:1 for text:
+           white        18.1 : 1  OK   (section labels, control text)
+           textSecondary 6.8 : 1  OK   (supporting text)
+           brandColor    4.7 : 1  OK   (values / icons)                                        -->
+    <color name="surfaceBlock">#FF121212</color>
+    <color name="surfaceBlockStroke">#FF262626</color>
+    <color name="surfaceControl">#FF1C1C1E</color>
+    <color name="textSecondary">#FF9BA1A6</color>
+</resources>

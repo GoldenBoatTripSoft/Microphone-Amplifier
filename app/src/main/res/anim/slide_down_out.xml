@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Stage 3: overlay-exit. The translucent AlarmDetails overlay slides back down and fades out when
+  it closes — the reverse of slide_up_in.
+-->
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:interpolator="@android:interpolator/fast_out_slow_in">
+    <translate
+        android:fromYDelta="0"
+        android:toYDelta="100%p"
+        android:duration="280" />
+    <alpha
+        android:fromAlpha="1.0"
+        android:toAlpha="0.4"
+        android:duration="280" />
+</set>

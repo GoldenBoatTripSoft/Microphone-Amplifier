@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main: transport -->
+    <string name="listen">האזנה</string>
+    <!-- The listen button's ACTIVE label. The sample really does key this off string/pause. -->
+    <string name="pause">עצירה</string>
+    <string name="record">הקלטה</string>
+
+    <!-- Main: sections -->
+    <string name="microphone">מיקרופון</string>
+    <string name="phone_mic">מיקרופון הטלפון</string>
+    <string name="headset_mic">מיקרופון האוזניות</string>
+    <string name="bluetooth_mic">מיקרופון Bluetooth</string>
+    <string name="boost">הגברה</string>
+    <string name="equalizer">אקולייזר</string>
+    <string name="noise_reduction">ביטול רעש</string>
+    <string name="balance">איזון</string>
+    <string name="off">כבוי</string>
+
+    <!-- Main: profiles -->
+    <string name="save_current_settings">שמירת ההגדרות הנוכחיות</string>
+    <string name="ph_settings">הגדרות</string>
+    <string name="save">שמירה</string>
+    <string name="cancel">ביטול</string>
+    <string name="load_profile">טעינה</string>
+    <string name="rename_profile">שינוי שם</string>
+    <string name="delete_profile">מחיקה</string>
+    <string name="delete_profile_question">למחוק את ההגדרות?</string>
+    <!-- Prefilled name in the save dialog: "SETTINGS 1", "SETTINGS 2", … -->
+    <string name="default_profile_name">הגדרות %1$d</string>
+    <string name="enter_settings_name">הזינו שם להגדרות</string>
+
+    <!-- Recordings -->
+    <string name="recordings">הקלטות</string>
+    <string name="no_recordings">אין הקלטות</string>
+    <!-- RecordingsActivity action bar (menu_main). The sample hardcodes these in the menu XML. -->
+    <string name="menu_select">בחירה</string>
+    <string name="menu_cancel">ביטול</string>
+    <string name="menu_delete">מחיקה</string>
+    <string name="share_recording">שיתוף הקלטה</string>
+
+    <!-- Permissions -->
+    <string name="dialog_permission_title">נדרשות הרשאות</string>
+    <string name="rationale_permission">האפליקציה זקוקה להרשאות כדי שתכונה זו תפעל.</string>
+
+    <!-- Settings screen rows -->
+    <string name="settings_remove_ads">הסרת פרסומות</string>
+    <string name="settings_remove_ads_sub">הסירו את כל הפרסומות באפליקציה.</string>
+    <string name="settings_language">שפה</string>
+    <string name="settings_language_sub">בחרו את השפה שבה תשתמש האפליקציה.</string>
+    <string name="settings_support">תמיכת לקוחות</string>
+    <string name="settings_support_sub">ספרו לנו אילו שינויים תרצו לראות או אילו תקלות מצאתם.</string>
+    <string name="settings_rate">דרגו אותנו</string>
+    <string name="settings_rate_sub">אוהבים את האפליקציה? תמכו בה עם 5 כוכבים.</string>
+    <string name="settings_share">שיתוף</string>
+    <string name="settings_share_sub">רוצים לשתף את האפליקציה עם החברים שלכם?</string>
+    <string name="settings_privacy">מדיניות פרטיות</string>
+    <string name="settings_privacy_sub">קראו את מדיניות הפרטיות.</string>
+    <string name="settings_terms">תנאי השימוש</string>
+    <string name="settings_terms_sub">קראו את התנאים וההגבלות.</string>
+    <string name="settings_version">גרסה: %1$s</string>
+
+    <!-- Foreground service -->
+    <string name="notif_channel_audio">אודיו</string>
+    <string name="notif_listening">מאזין…</string>
+    <string name="notif_recording">מקליט…</string>
+</resources>

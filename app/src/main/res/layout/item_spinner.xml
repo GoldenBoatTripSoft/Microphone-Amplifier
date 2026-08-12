@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Closed-state spinner row. Android's simple_spinner_item renders ~18sp; the sample's spinner text
+     measures the same 44px cap height as the section labels (textAppearanceLarge, white, uppercase)
+     and fills the 52dp box, so it needs its own layout. -->
+<CheckedTextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/text1"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:ellipsize="marquee"
+    android:gravity="center_vertical|start"
+    android:singleLine="true"
+    android:textAllCaps="true"
+    android:textAppearance="?android:attr/textAppearanceLarge"
+    android:textColor="@android:color/white" />

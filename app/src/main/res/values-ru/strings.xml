@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main: transport -->
+    <string name="listen">Слушать</string>
+    <string name="pause">Стоп</string>
+    <string name="record">Запись</string>
+
+    <!-- Main: sections -->
+    <string name="microphone">Микрофон</string>
+    <string name="phone_mic">Микрофон телефона</string>
+    <string name="headset_mic">Микрофон гарнитуры</string>
+    <string name="bluetooth_mic">Микрофон Bluetooth</string>
+    <string name="boost">Усиление</string>
+    <string name="equalizer">Эквалайзер</string>
+    <string name="noise_reduction">Шумоподавление</string>
+    <string name="balance">Баланс</string>
+    <string name="off">ВЫКЛ</string>
+
+    <!-- Main: profiles -->
+    <string name="save_current_settings">Сохранить настройки</string>
+    <string name="ph_settings">Настройки</string>
+    <string name="save">Сохранить</string>
+    <string name="cancel">ОТМЕНА</string>
+    <string name="load_profile">ЗАГРУЗИТЬ</string>
+    <string name="rename_profile">ПЕРЕИМЕНОВАТЬ</string>
+    <string name="delete_profile">УДАЛИТЬ</string>
+    <string name="delete_profile_question">Удалить настройки?</string>
+    <!-- Prefilled name in the save dialog: "НАСТРОЙКИ 1", "НАСТРОЙКИ 2", … -->
+    <string name="default_profile_name">НАСТРОЙКИ %1$d</string>
+    <string name="enter_settings_name">Введите название настроек</string>
+
+    <!-- Recordings -->
+    <string name="recordings">ЗАПИСИ</string>
+    <string name="no_recordings">НЕТ ЗАПИСЕЙ</string>
+    <!-- RecordingsActivity action bar (menu_main) -->
+    <string name="menu_select">Выбрать</string>
+    <string name="menu_cancel">Отмена</string>
+    <string name="menu_delete">Удалить</string>
+    <string name="share_recording">Поделиться записью</string>
+
+    <!-- Permissions -->
+    <string name="dialog_permission_title">Требуются разрешения</string>
+    <string name="rationale_permission">Для работы этой функции приложению нужны разрешения.</string>
+
+    <!-- Settings screen rows -->
+    <string name="settings_remove_ads">Убрать рекламу</string>
+    <string name="settings_remove_ads_sub">Уберите всю рекламу в приложении.</string>
+    <string name="settings_language">Язык</string>
+    <string name="settings_language_sub">Выберите язык интерфейса приложения.</string>
+    <string name="settings_support">Служба поддержки</string>
+    <string name="settings_support_sub">Расскажите, что улучшить или какие ошибки вы нашли.</string>
+    <string name="settings_rate">Оценить</string>
+    <string name="settings_rate_sub">Нравится приложение? Поддержите его 5 звёздами.</string>
+    <string name="settings_share">Поделиться</string>
+    <string name="settings_share_sub">Хотите поделиться приложением с друзьями?</string>
+    <string name="settings_privacy">Политика конфиденциальности</string>
+    <string name="settings_privacy_sub">Прочитайте политику конфиденциальности.</string>
+    <string name="settings_terms">Условия использования</string>
+    <string name="settings_terms_sub">Прочитайте условия использования.</string>
+    <string name="settings_version">Версия: %1$s</string>
+
+    <!-- Foreground service -->
+    <string name="notif_channel_audio">Аудио</string>
+    <string name="notif_listening">Прослушивание…</string>
+    <string name="notif_recording">Запись…</string>
+</resources>

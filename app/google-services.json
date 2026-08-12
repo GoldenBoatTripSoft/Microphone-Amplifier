@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "338387863448",
+    "project_id": "gb-108a",
+    "storage_bucket": "gb-108a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338387863448:android:f8079f1dbbbc8e6f674ded",
+        "android_client_info": {
+          "package_name": "com.ronasoftstudios.earmaxfxpro.clone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVP1k6r1X7D1KvSw75OqpnIB8ad1_PTLw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

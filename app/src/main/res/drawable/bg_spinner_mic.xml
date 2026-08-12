@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Spinner background. Sample layer-list: black rounded box + 3dp WHITE stroke, with a white
+     chevron-down vector inset against the end edge. The chevron is part of the background, not a
+     separate ImageView — that is why the layouts have no arrow child. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/deepAshColor" />
+            <corners android:radius="10dp" />
+            <stroke
+                android:width="3dp"
+                android:color="@android:color/white" />
+        </shape>
+    </item>
+    <item android:gravity="end|center_vertical">
+        <inset
+            android:insetBottom="4dp"
+            android:insetLeft="0dp"
+            android:insetRight="15dp"
+            android:insetTop="5dp">
+            <vector
+                android:width="22dp"
+                android:height="13dp"
+                android:viewportWidth="12"
+                android:viewportHeight="7">
+                <path
+                    android:fillColor="#FFFFFFFF"
+                    android:pathData="M2.12,0.29L6,4.17L9.88,0.29C10.27,-0.1 10.9,-0.1 11.29,0.29C11.68,0.68 11.68,1.31 11.29,1.7L6.7,6.29C6.31,6.68 5.68,6.68 5.29,6.29L0.7,1.7C0.31,1.31 0.31,0.68 0.7,0.29C1.09,-0.09 1.73,-0.1 2.12,0.29Z" />
+            </vector>
+        </inset>
+    </item>
+</layer-list>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reward_gate_close">Sluiten</string>
+    <string name="reward_gate_count">Gratis gebruik: %1$d/%2$d</string>
+    <string name="reward_gate_premium">Premium nemen</string>
+    <string name="reward_gate_sub">Bekijk een korte video om deze functie één keer gratis te gebruiken, of upgrade naar Premium voor onbeperkt gebruik.</string>
+    <string name="reward_gate_title">Gratis gebruiken?</string>
+    <string name="reward_gate_used_today">Verbruikt</string>
+    <string name="reward_gate_watch">Video bekijken</string>
+</resources>

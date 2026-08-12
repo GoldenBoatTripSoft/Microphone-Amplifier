@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Stage 3: no-op "hold" used as the counterpart animation for the slide-up overlay so the screen
+  behind stays put (it is visible through the translucent overlay) while the overlay animates.
+-->
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+    <translate
+        android:fromYDelta="0"
+        android:toYDelta="0"
+        android:duration="300" />
+</set>

@@ -1,0 +1,28 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+.kotlin
+
+# module build dirs (also covered by per-module .gitignore)
+/base-application/build
+/base-application-wrapper/build
+
+# Reverse-engineering reference: the original app's decoded APK binaries (large, do not commit)
+/docs/clone-capture/apk/
+# Full jadx decompile of the original app (135MB reference only; SCREEN_MAP.md captures the essentials)
+/docs/clone-capture/decompiled/
+/docs/clone-capture/resources/
+
+# Local-only docs & task/bugfix screenshots (never push)
+/docs/
+
+# Clone working dir (pulled APK + apktool decode + live captures)
+_clone_work/

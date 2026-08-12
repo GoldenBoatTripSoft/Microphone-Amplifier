@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main: transport -->
+    <string name="listen">Слухати</string>
+    <string name="pause">Стоп</string>
+    <string name="record">Записати</string>
+
+    <!-- Main: sections -->
+    <string name="microphone">Мікрофон</string>
+    <string name="phone_mic">Мікрофон телефона</string>
+    <string name="headset_mic">Мікрофон гарнітури</string>
+    <string name="bluetooth_mic">Мікрофон Bluetooth</string>
+    <string name="boost">Підсилення</string>
+    <string name="equalizer">Еквалайзер</string>
+    <string name="noise_reduction">Шумозаглушення</string>
+    <string name="balance">Баланс</string>
+    <string name="off">ВИМК.</string>
+
+    <!-- Main: profiles -->
+    <string name="save_current_settings">Зберегти поточний профіль</string>
+    <string name="ph_settings">Налаштування</string>
+    <string name="save">Зберегти</string>
+    <string name="cancel">СКАСУВАТИ</string>
+    <string name="load_profile">ЗАВАНТАЖИТИ</string>
+    <string name="rename_profile">ПЕРЕЙМЕНУВАТИ</string>
+    <string name="delete_profile">ВИДАЛИТИ</string>
+    <string name="delete_profile_question">Видалити профіль?</string>
+    <!-- Prefilled name in the save dialog: "ПРОФІЛЬ 1", "ПРОФІЛЬ 2", … -->
+    <string name="default_profile_name">ПРОФІЛЬ %1$d</string>
+    <string name="enter_settings_name">Введіть назву профілю</string>
+
+    <!-- Recordings -->
+    <string name="recordings">ЗАПИСИ</string>
+    <string name="no_recordings">ЗАПИСІВ НЕМАЄ</string>
+    <!-- RecordingsActivity action bar (menu_main) -->
+    <string name="menu_select">Вибрати</string>
+    <string name="menu_cancel">Скасувати</string>
+    <string name="menu_delete">Видалити</string>
+    <string name="share_recording">Поділитися записом</string>
+
+    <!-- Permissions -->
+    <string name="dialog_permission_title">Потрібні дозволи</string>
+    <string name="rationale_permission">Щоб ця функція працювала, додатку потрібні дозволи.</string>
+
+    <!-- Settings screen rows -->
+    <string name="settings_remove_ads">Прибрати рекламу</string>
+    <string name="settings_remove_ads_sub">Прибрати всю рекламу в додатку.</string>
+    <string name="settings_language">Мова</string>
+    <string name="settings_language_sub">Виберіть мову, якою користуватиметься додаток.</string>
+    <string name="settings_support">Служба підтримки</string>
+    <string name="settings_support_sub">Розкажіть, які зміни ви хотіли б бачити або які помилки знайшли.</string>
+    <string name="settings_rate">Оцініть нас</string>
+    <string name="settings_rate_sub">Подобається цей додаток? Підтримайте його 5 зірками.</string>
+    <string name="settings_share">Поділитися</string>
+    <string name="settings_share_sub">Хочете поділитися цим додатком з друзями?</string>
+    <string name="settings_privacy">Політика конфіденційності</string>
+    <string name="settings_privacy_sub">Прочитати політику конфіденційності.</string>
+    <string name="settings_terms">Умови використання</string>
+    <string name="settings_terms_sub">Прочитати правила та умови.</string>
+    <string name="settings_version">Версія: %1$s</string>
+
+    <!-- Foreground service -->
+    <string name="notif_channel_audio">Аудіо</string>
+    <string name="notif_listening">Прослуховування…</string>
+    <string name="notif_recording">Запис…</string>
+</resources>

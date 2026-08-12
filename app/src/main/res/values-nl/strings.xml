@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main: transport -->
+    <string name="listen">Luisteren</string>
+    <string name="pause">Stoppen</string>
+    <string name="record">Opnemen</string>
+
+    <!-- Main: sections -->
+    <string name="microphone">Microfoon</string>
+    <string name="phone_mic">Telefoonmic</string>
+    <string name="headset_mic">Headsetmic</string>
+    <string name="bluetooth_mic">Bluetooth-mic</string>
+    <string name="boost">Versterking</string>
+    <string name="equalizer">Equalizer</string>
+    <string name="noise_reduction">Ruisfilter</string>
+    <string name="balance">Balans</string>
+    <string name="off">UIT</string>
+
+    <!-- Main: profiles -->
+    <string name="save_current_settings">Huidige instellingen opslaan</string>
+    <string name="ph_settings">Instellingen</string>
+    <string name="save">Opslaan</string>
+    <string name="cancel">ANNULEREN</string>
+    <string name="load_profile">LADEN</string>
+    <string name="rename_profile">HERNOEMEN</string>
+    <string name="delete_profile">VERWIJDEREN</string>
+    <string name="delete_profile_question">Instellingen verwijderen?</string>
+    <!-- Prefilled name in the save dialog: "INSTELLINGEN 1", "INSTELLINGEN 2", … -->
+    <string name="default_profile_name">INSTELLINGEN %1$d</string>
+    <string name="enter_settings_name">Voer naam instellingen in</string>
+
+    <!-- Recordings -->
+    <string name="recordings">OPNAMES</string>
+    <string name="no_recordings">GEEN OPNAMES</string>
+    <!-- RecordingsActivity action bar (menu_main). -->
+    <string name="menu_select">Selecteren</string>
+    <string name="menu_cancel">Annuleren</string>
+    <string name="menu_delete">Verwijderen</string>
+    <string name="share_recording">Opname delen</string>
+
+    <!-- Permissions -->
+    <string name="dialog_permission_title">Machtigingen vereist</string>
+    <string name="rationale_permission">De app heeft machtigingen nodig om deze functie te laten werken.</string>
+
+    <!-- Settings screen rows -->
+    <string name="settings_remove_ads">Advertenties verwijderen</string>
+    <string name="settings_remove_ads_sub">Verwijder alle advertenties in de app.</string>
+    <string name="settings_language">Taal</string>
+    <string name="settings_language_sub">Kies de taal die de app moet gebruiken.</string>
+    <string name="settings_support">Klantenservice</string>
+    <string name="settings_support_sub">Vertel ons wat je graag anders ziet of welke fouten je hebt gevonden.</string>
+    <string name="settings_rate">Beoordeel ons</string>
+    <string name="settings_rate_sub">Vind je deze app leuk? Steun hem met 5 sterren.</string>
+    <string name="settings_share">Delen</string>
+    <string name="settings_share_sub">Wil je deze app delen met je vrienden?</string>
+    <string name="settings_privacy">Privacybeleid</string>
+    <string name="settings_privacy_sub">Lees het privacybeleid.</string>
+    <string name="settings_terms">Servicevoorwaarden</string>
+    <string name="settings_terms_sub">Lees de algemene voorwaarden.</string>
+    <string name="settings_version">Versie: %1$s</string>
+
+    <!-- Foreground service -->
+    <string name="notif_channel_audio">Audio</string>
+    <string name="notif_listening">Luisteren…</string>
+    <string name="notif_recording">Opnemen…</string>
+</resources>

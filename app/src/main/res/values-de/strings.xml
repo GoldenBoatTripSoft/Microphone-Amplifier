@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main: transport -->
+    <string name="listen">Hören</string>
+    <string name="pause">Stopp</string>
+    <string name="record">Aufnehmen</string>
+
+    <!-- Main: sections -->
+    <string name="microphone">Mikrofon</string>
+    <string name="phone_mic">Telefon-Mikro</string>
+    <string name="headset_mic">Headset-Mikro</string>
+    <string name="bluetooth_mic">Bluetooth-Mikro</string>
+    <string name="boost">Verstärkung</string>
+    <string name="equalizer">Equalizer</string>
+    <string name="noise_reduction">Rauschfilter</string>
+    <string name="balance">Balance</string>
+    <string name="off">AUS</string>
+
+    <!-- Main: profiles -->
+    <string name="save_current_settings">Aktuelles Profil speichern</string>
+    <string name="ph_settings">Einstellungen</string>
+    <string name="save">Speichern</string>
+    <string name="cancel">ABBRECHEN</string>
+    <string name="load_profile">LADEN</string>
+    <string name="rename_profile">UMBENENNEN</string>
+    <string name="delete_profile">LÖSCHEN</string>
+    <string name="delete_profile_question">Profil löschen?</string>
+    <!-- Prefilled name in the save dialog: "PROFIL 1", "PROFIL 2", … -->
+    <string name="default_profile_name">PROFIL %1$d</string>
+    <string name="enter_settings_name">Profilnamen eingeben</string>
+
+    <!-- Recordings -->
+    <string name="recordings">AUFNAHMEN</string>
+    <string name="no_recordings">KEINE AUFNAHMEN</string>
+    <!-- RecordingsActivity action bar (menu_main) -->
+    <string name="menu_select">Auswählen</string>
+    <string name="menu_cancel">Abbrechen</string>
+    <string name="menu_delete">Löschen</string>
+    <string name="share_recording">Aufnahme teilen</string>
+
+    <!-- Permissions -->
+    <string name="dialog_permission_title">Berechtigungen erforderlich</string>
+    <string name="rationale_permission">Für diese Funktion benötigt die App Berechtigungen.</string>
+
+    <!-- Settings screen rows -->
+    <string name="settings_remove_ads">Werbung entfernen</string>
+    <string name="settings_remove_ads_sub">Alle Werbung in der App entfernen.</string>
+    <string name="settings_language">Sprache</string>
+    <string name="settings_language_sub">Wähle die Sprache, in der die App angezeigt wird.</string>
+    <string name="settings_support">Kundensupport</string>
+    <string name="settings_support_sub">Sag uns, welche Änderungen du dir wünschst oder welche Fehler du gefunden hast.</string>
+    <string name="settings_rate">Bewerte uns</string>
+    <string name="settings_rate_sub">Gefällt dir die App? Unterstütze sie mit 5 Sternen.</string>
+    <string name="settings_share">Teilen</string>
+    <string name="settings_share_sub">Möchtest du diese App mit deinen Freunden teilen?</string>
+    <string name="settings_privacy">Datenschutzerklärung</string>
+    <string name="settings_privacy_sub">Datenschutzerklärung lesen.</string>
+    <string name="settings_terms">Nutzungsbedingungen</string>
+    <string name="settings_terms_sub">Allgemeine Geschäftsbedingungen lesen.</string>
+    <string name="settings_version">Version: %1$s</string>
+
+    <!-- Foreground service -->
+    <string name="notif_channel_audio">Audio</string>
+    <string name="notif_listening">Hören läuft…</string>
+    <string name="notif_recording">Aufnahme läuft…</string>
+</resources>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main: transport -->
+    <string name="listen">监听</string>
+    <string name="pause">停止</string>
+    <string name="record">录音</string>
+
+    <!-- Main: sections -->
+    <string name="microphone">麦克风</string>
+    <string name="phone_mic">手机麦克风</string>
+    <string name="headset_mic">耳机麦克风</string>
+    <string name="bluetooth_mic">蓝牙麦克风</string>
+    <string name="boost">增益</string>
+    <string name="equalizer">均衡器</string>
+    <string name="noise_reduction">降噪</string>
+    <string name="balance">平衡</string>
+    <string name="off">关闭</string>
+
+    <!-- Main: profiles -->
+    <string name="save_current_settings">保存当前预设</string>
+    <string name="ph_settings">设置</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="load_profile">加载</string>
+    <string name="rename_profile">重命名</string>
+    <string name="delete_profile">删除</string>
+    <string name="delete_profile_question">删除预设？</string>
+    <!-- Prefilled name in the save dialog -->
+    <string name="default_profile_name">预设 %1$d</string>
+    <string name="enter_settings_name">输入预设名称</string>
+
+    <!-- Recordings -->
+    <string name="recordings">录音文件</string>
+    <string name="no_recordings">暂无录音</string>
+    <!-- RecordingsActivity action bar (menu_main) -->
+    <string name="menu_select">选择</string>
+    <string name="menu_cancel">取消</string>
+    <string name="menu_delete">删除</string>
+    <string name="share_recording">分享录音</string>
+
+    <!-- Permissions -->
+    <string name="dialog_permission_title">需要权限</string>
+    <string name="rationale_permission">应用需要相应权限才能使用此功能。</string>
+
+    <!-- Settings screen rows -->
+    <string name="settings_remove_ads">移除广告</string>
+    <string name="settings_remove_ads_sub">移除应用内的所有广告。</string>
+    <string name="settings_language">语言</string>
+    <string name="settings_language_sub">选择应用使用的语言。</string>
+    <string name="settings_support">客户支持</string>
+    <string name="settings_support_sub">告诉我们你希望改进的地方，或你发现的问题。</string>
+    <string name="settings_rate">给我们评分</string>
+    <string name="settings_rate_sub">喜欢这款应用吗？请用五星支持我们。</string>
+    <string name="settings_share">分享</string>
+    <string name="settings_share_sub">想把这款应用分享给朋友吗？</string>
+    <string name="settings_privacy">隐私政策</string>
+    <string name="settings_privacy_sub">阅读隐私政策。</string>
+    <string name="settings_terms">服务条款</string>
+    <string name="settings_terms_sub">阅读条款和条件。</string>
+    <string name="settings_version">版本：%1$s</string>
+
+    <!-- Foreground service -->
+    <string name="notif_channel_audio">音频</string>
+    <string name="notif_listening">正在监听…</string>
+    <string name="notif_recording">正在录音…</string>
+</resources>

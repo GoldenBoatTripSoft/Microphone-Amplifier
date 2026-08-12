@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Settings. The sample uses PremiumHelper's PHSettingsActivity: red toolbar with a back arrow and
+     "Settings", then a black list of icon + title + subtitle rows (see shots/22_ph_settings.png). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/deepAshColor"
+    android:orientation="vertical">
+
+    <!-- Back arrow comes from AppCompat's homeAsUp indicator (set in code), the same one the
+         sample's PHSettingsActivity shows. -->
+    <!-- wrap_content + minHeight (not a fixed actionBarSize): the status-bar inset is applied as
+         top padding in code so the red bar extends up behind the status bar, and a fixed height
+         would squash the title instead of growing the bar. -->
+    <androidx.appcompat.widget.Toolbar
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/brandColor"
+        android:minHeight="?attr/actionBarSize"
+        app:title="@string/ph_settings"
+        app:titleTextColor="@android:color/white" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <!-- No paddingTop: the sample's first row butts straight onto the toolbar. Its "Remove Ads"
+             title sits at y=299 = toolbar bottom (254) + the row's own 16dp padding (45px); the 12dp
+             that used to be here pushed the whole list down to 333. paddingBottom is kept — it falls
+             below the last row, off the measurable area. -->
+        <LinearLayout
+            android:id="@+id/settingsList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="12dp" />
+    </ScrollView>
+</LinearLayout>

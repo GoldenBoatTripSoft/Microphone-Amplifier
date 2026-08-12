@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reward_gate_close">Fechar</string>
+    <string name="reward_gate_count">Uso grátis: %1$d/%2$d</string>
+    <string name="reward_gate_premium">Obter Premium</string>
+    <string name="reward_gate_sub">Veja um vídeo curto para usar esta funcionalidade gratuitamente uma vez ou atualize para Premium para utilização ilimitada.</string>
+    <string name="reward_gate_title">Usar gratuitamente?</string>
+    <string name="reward_gate_used_today">Esgotado</string>
+    <string name="reward_gate_watch">Ver vídeo</string>
+</resources>

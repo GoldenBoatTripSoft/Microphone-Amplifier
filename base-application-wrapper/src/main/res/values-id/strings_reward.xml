@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reward_gate_close">Tutup</string>
+    <string name="reward_gate_count">Penggunaan gratis: %1$d/%2$d</string>
+    <string name="reward_gate_premium">Beralih ke Premium</string>
+    <string name="reward_gate_sub">Tonton video singkat untuk memakai fitur ini gratis satu kali, atau tingkatkan ke Premium untuk penggunaan tanpa batas.</string>
+    <string name="reward_gate_title">Gunakan gratis?</string>
+    <string name="reward_gate_used_today">Sudah habis</string>
+    <string name="reward_gate_watch">Tonton video</string>
+</resources>

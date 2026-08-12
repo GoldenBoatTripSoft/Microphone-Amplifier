@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main: transport -->
+    <string name="listen">聆聽</string>
+    <string name="pause">停止</string>
+    <string name="record">錄音</string>
+
+    <!-- Main: sections -->
+    <string name="microphone">麥克風</string>
+    <string name="phone_mic">手機麥克風</string>
+    <string name="headset_mic">耳機麥克風</string>
+    <string name="bluetooth_mic">藍牙麥克風</string>
+    <string name="boost">增幅</string>
+    <string name="equalizer">等化器</string>
+    <string name="noise_reduction">降噪</string>
+    <string name="balance">平衡</string>
+    <string name="off">關閉</string>
+
+    <!-- Main: profiles -->
+    <string name="save_current_settings">儲存目前設定</string>
+    <string name="ph_settings">設定</string>
+    <string name="save">儲存</string>
+    <string name="cancel">取消</string>
+    <string name="load_profile">載入</string>
+    <string name="rename_profile">重新命名</string>
+    <string name="delete_profile">刪除</string>
+    <string name="delete_profile_question">刪除設定？</string>
+    <!-- Prefilled name in the save dialog: "設定 1", "設定 2", … -->
+    <string name="default_profile_name">設定 %1$d</string>
+    <string name="enter_settings_name">輸入設定名稱</string>
+
+    <!-- Recordings -->
+    <string name="recordings">錄音檔</string>
+    <string name="no_recordings">沒有錄音檔</string>
+    <!-- RecordingsActivity action bar (menu_main) -->
+    <string name="menu_select">選取</string>
+    <string name="menu_cancel">取消</string>
+    <string name="menu_delete">刪除</string>
+    <string name="share_recording">分享錄音檔</string>
+
+    <!-- Permissions -->
+    <string name="dialog_permission_title">需要權限</string>
+    <string name="rationale_permission">應用程式需要權限才能使用此功能。</string>
+
+    <!-- Settings screen rows -->
+    <string name="settings_remove_ads">移除廣告</string>
+    <string name="settings_remove_ads_sub">移除應用程式中的所有廣告。</string>
+    <string name="settings_language">語言</string>
+    <string name="settings_language_sub">選擇你想在應用程式中使用的語言。</string>
+    <string name="settings_support">客戶支援</string>
+    <string name="settings_support_sub">告訴我們你希望改進的地方，或你發現的問題。</string>
+    <string name="settings_rate">為我們評分</string>
+    <string name="settings_rate_sub">喜歡這個應用程式嗎？請給 5 顆星支持我們。</string>
+    <string name="settings_share">分享</string>
+    <string name="settings_share_sub">想把這個應用程式分享給朋友嗎？</string>
+    <string name="settings_privacy">隱私權政策</string>
+    <string name="settings_privacy_sub">閱讀隱私權政策。</string>
+    <string name="settings_terms">服務條款</string>
+    <string name="settings_terms_sub">閱讀條款與細則。</string>
+    <string name="settings_version">版本：%1$s</string>
+
+    <!-- Foreground service -->
+    <string name="notif_channel_audio">音訊</string>
+    <string name="notif_listening">聆聽中…</string>
+    <string name="notif_recording">錄音中…</string>
+</resources>

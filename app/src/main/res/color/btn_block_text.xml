@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Label colour for the block action buttons. Pairs with selector_btn_save_settings: white on the
+     red enabled fill (4.0:1 — over the 3:1 bar for 15sp bold), muted grey on the disabled surface
+     (6.2:1). A single white for both states is what made the disabled pill unreadable. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:color="@color/textSecondary"
+        android:state_enabled="false" />
+    <item android:color="@android:color/white" />
+</selector>

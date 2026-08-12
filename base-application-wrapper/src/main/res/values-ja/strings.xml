@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Language selection screen (LanguageScreen / LanguageActivity) -->
+    <string name="language_title">言語</string>
+    <string name="apply">適用</string>
+    <string name="search_language_placeholder">言語を検索...</string>
+    <string name="selected_section_title">選択中</string>
+    <string name="system_default">システムのデフォルト</string>
+    <string name="all_languages_section_title">すべての言語</string>
+
+    <string name="back_content_description">戻る</string>
+    <string name="search_content_description">検索</string>
+
+    <!-- Re-engagement / notification copy -->
+    <string name="you_have_unfinished_file">録音が待っています 🎙️</string>
+    <string name="click_to_see_more">タップして聴き返す</string>
+    <string name="noti_title">%sからの通知を許可しますか？</string>
+    <string name="noti_content">通知をオンにすれば、録音の完了や新しいオーディオ機能を見逃しません。</string>
+    <string name="your_recent_documents">最近の録音</string>
+    <string name="new_file_content_notification">新しい録音の準備ができました！</string>
+    <string name="check_now">今すぐチェック</string>
+    <string name="full_screen_noti">聞き取りにくい？今すぐマイクをブースト。</string>
+    <string name="full_screen_noti2">マイクを増幅、イコライザーを調整、ワンタップで録音。</string>
+    <string name="daily_call_open_app_content">すべての声を聞き取りたい？今すぐマイクの音量を上げよう。</string>
+    <string name="open">開く</string>
+    <string name="notification_description_11">今すぐマイクをブースト</string>
+    <string name="clean_files">聴き始める</string>
+
+    <!-- 5 notifications (mockup 2) -->
+    <string-array name="notification_title2">
+        <item>クリアな音声</item>
+        <item>マイクを増幅</item>
+        <item>イコライザー準備完了</item>
+        <item>ワンタップで録音</item>
+        <item>ノイズキャンセルオン</item>
+    </string-array>
+    <string-array name="notification_message2">
+        <item>部屋全体の音をはっきり聞こう。</item>
+        <item>話す言葉をすべて増幅。</item>
+        <item>数秒で音を思いどおりに。</item>
+        <item>聞いた音をすぐに保存。</item>
+        <item>聴きながら背景ノイズをカット。</item>
+    </string-array>
+    <string-array name="notification_button2">
+        <item>聴く</item>
+        <item>ブースト</item>
+        <item>調整</item>
+        <item>録音</item>
+        <item>開く</item>
+    </string-array>
+
+    <!-- Feature highlights — the 5 bullets rendered by the AAR paywall -->
+    <string name="feature1_text">録音無制限</string>
+    <string name="feature2_text">全イコライザープリセット</string>
+    <string name="feature3_text">最大ブーストとノイズキャンセル</string>
+    <string name="feature4_text">VIPカスタマーサポート</string>
+    <string name="feature5_text">広告なしで快適</string>
+
+    <!-- Go Premium paywall (LocalIapScreen) -->
+    <string name="goprem_restore">復元</string>
+    <string name="goprem_subtitle">すべてのオーディオ機能をアンロックし\nすべての広告を削除</string>
+    <string name="goprem_feat1_title">録音無制限</string>
+    <string name="goprem_feat1_desc">必要なだけ長く録音できます</string>
+    <string name="goprem_feat2_title">フルイコライザー</string>
+    <string name="goprem_feat2_desc">すべての帯域とプリセットを解放</string>
+    <string name="goprem_feat3_title">最大ブーストとノイズキャンセル</string>
+    <string name="goprem_feat3_desc">マイクをさらに強化し、ノイズをカット</string>
+    <string name="goprem_feat4_title">VIPカスタマーサポート</string>
+    <string name="goprem_feat4_desc">必要なときにいつでも優先サポート</string>
+    <string name="goprem_feat5_title">広告を削除</string>
+    <string name="goprem_feat5_desc">バナー広告もインタースティシャル広告も一切なし</string>
+    <string name="goprem_most_popular">一番人気</string>
+    <string name="goprem_plan_name">1週間プレミアム</string>
+    <string name="goprem_plan_sub">無制限アクセス</string>
+    <string name="goprem_continue">続ける</string>
+    <string name="goprem_footer">毎週自動更新。いつでもキャンセル可能。</string>
+    <string name="goprem_cd_close">閉じる</string>
+</resources>

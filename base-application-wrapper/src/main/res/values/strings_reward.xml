@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared reward-gate dialog (RewardGateDialog). Self-contained so any GB app can reuse the wrapper. -->
+<resources>
+    <string name="reward_gate_title">Use for free?</string>
+    <string name="reward_gate_sub">Watch a short ad to use this feature for free once, or upgrade to Premium for unlimited use.</string>
+    <string name="reward_gate_watch">Watch ad</string>
+    <string name="reward_gate_premium">Go Premium</string>
+    <string name="reward_gate_close">Close</string>
+    <string name="reward_gate_count">Free use: %1$d/%2$d</string>
+    <string name="reward_gate_used_today">Used up</string>
+</resources>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main: transport -->
+    <string name="listen">Nghe</string>
+    <string name="pause">Dừng</string>
+    <string name="record">Ghi âm</string>
+
+    <!-- Main: sections -->
+    <string name="microphone">Micrô</string>
+    <string name="phone_mic">Micrô điện thoại</string>
+    <string name="headset_mic">Micrô tai nghe</string>
+    <string name="bluetooth_mic">Micrô Bluetooth</string>
+    <string name="boost">Tăng âm</string>
+    <string name="equalizer">Bộ chỉnh âm</string>
+    <string name="noise_reduction">Khử ồn</string>
+    <string name="balance">Cân bằng</string>
+    <string name="off">TẮT</string>
+
+    <!-- Main: profiles -->
+    <string name="save_current_settings">Lưu thiết lập hiện tại</string>
+    <string name="ph_settings">Cài đặt</string>
+    <string name="save">Lưu</string>
+    <string name="cancel">HỦY</string>
+    <string name="load_profile">TẢI</string>
+    <string name="rename_profile">ĐỔI TÊN</string>
+    <string name="delete_profile">XÓA</string>
+    <string name="delete_profile_question">Xóa thiết lập?</string>
+    <!-- Prefilled name in the save dialog: "THIẾT LẬP 1", "THIẾT LẬP 2", … -->
+    <string name="default_profile_name">THIẾT LẬP %1$d</string>
+    <string name="enter_settings_name">Nhập tên thiết lập</string>
+
+    <!-- Recordings -->
+    <string name="recordings">BẢN GHI ÂM</string>
+    <string name="no_recordings">CHƯA CÓ BẢN GHI</string>
+    <!-- RecordingsActivity action bar (menu_main) -->
+    <string name="menu_select">Chọn</string>
+    <string name="menu_cancel">Hủy</string>
+    <string name="menu_delete">Xóa</string>
+    <string name="share_recording">Chia sẻ bản ghi</string>
+
+    <!-- Permissions -->
+    <string name="dialog_permission_title">Cần cấp quyền</string>
+    <string name="rationale_permission">Ứng dụng cần quyền để tính năng này hoạt động.</string>
+
+    <!-- Settings screen rows -->
+    <string name="settings_remove_ads">Xóa quảng cáo</string>
+    <string name="settings_remove_ads_sub">Xóa toàn bộ quảng cáo trong ứng dụng.</string>
+    <string name="settings_language">Ngôn ngữ</string>
+    <string name="settings_language_sub">Chọn ngôn ngữ bạn muốn dùng cho ứng dụng.</string>
+    <string name="settings_support">Hỗ trợ khách hàng</string>
+    <string name="settings_support_sub">Cho chúng tôi biết bạn muốn thay đổi điều gì hoặc lỗi bạn gặp phải.</string>
+    <string name="settings_rate">Đánh giá</string>
+    <string name="settings_rate_sub">Bạn thích ứng dụng này? Hãy ủng hộ bằng 5 sao.</string>
+    <string name="settings_share">Chia sẻ</string>
+    <string name="settings_share_sub">Bạn muốn chia sẻ ứng dụng này với bạn bè?</string>
+    <string name="settings_privacy">Chính sách bảo mật</string>
+    <string name="settings_privacy_sub">Đọc Chính sách bảo mật.</string>
+    <string name="settings_terms">Điều khoản dịch vụ</string>
+    <string name="settings_terms_sub">Đọc Điều khoản và điều kiện.</string>
+    <string name="settings_version">Phiên bản: %1$s</string>
+
+    <!-- Foreground service -->
+    <string name="notif_channel_audio">Âm thanh</string>
+    <string name="notif_listening">Đang nghe…</string>
+    <string name="notif_recording">Đang ghi âm…</string>
+</resources>

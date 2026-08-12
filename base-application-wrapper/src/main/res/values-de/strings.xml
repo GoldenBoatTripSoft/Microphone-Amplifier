@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Language selection screen (LanguageScreen / LanguageActivity) -->
+    <string name="language_title">Sprache</string>
+    <string name="apply">Übernehmen</string>
+    <string name="search_language_placeholder">Sprache suchen...</string>
+    <string name="selected_section_title">AUSGEWÄHLT</string>
+    <string name="system_default">Systemstandard</string>
+    <string name="all_languages_section_title">ALLE SPRACHEN</string>
+
+    <string name="back_content_description">Zurück</string>
+    <string name="search_content_description">Suchen</string>
+
+    <!-- Re-engagement / notification copy -->
+    <string name="you_have_unfinished_file">Deine Aufnahme wartet 🎙️</string>
+    <string name="click_to_see_more">Tippen zum Anhören</string>
+    <string name="noti_title">Darf %s dir Mitteilungen senden?</string>
+    <string name="noti_content">Aktiviere Mitteilungen, damit du keine fertige Aufnahme und kein neues Audio-Tool verpasst.</string>
+    <string name="your_recent_documents">Deine letzten Aufnahmen</string>
+    <string name="new_file_content_notification">Deine neue Aufnahme ist fertig!</string>
+    <string name="check_now">Jetzt ansehen</string>
+    <string name="full_screen_noti">Schlecht zu hören? Verstärke jetzt dein Mikrofon.</string>
+    <string name="full_screen_noti2">Mikro verstärken, Equalizer einstellen, mit einem Tippen aufnehmen.</string>
+    <string name="daily_call_open_app_content">Willst du jedes Wort hören? Dreh jetzt dein Mikrofon auf.</string>
+    <string name="open">Öffnen</string>
+    <string name="notification_description_11">Verstärke jetzt dein Mikro</string>
+    <string name="clean_files">Hören starten</string>
+
+    <!-- 5 notifications (mockup 2) -->
+    <string-array name="notification_title2">
+        <item>Glasklarer Klang</item>
+        <item>Dein Mikro, verstärkt</item>
+        <item>Equalizer bereit</item>
+        <item>Aufnehmen mit einem Tippen</item>
+        <item>Rauschfilter an</item>
+    </string-array>
+    <string-array name="notification_message2">
+        <item>Hör den ganzen Raum, laut und klar.</item>
+        <item>Verstärke jedes Wort, das du sprichst.</item>
+        <item>Forme deinen Klang in Sekunden.</item>
+        <item>Sichere sofort, was du hörst.</item>
+        <item>Filtere Rauschen, während du hörst.</item>
+    </string-array>
+    <string-array name="notification_button2">
+        <item>Hören</item>
+        <item>Verstärken</item>
+        <item>Einstellen</item>
+        <item>Aufnehmen</item>
+        <item>Öffnen</item>
+    </string-array>
+
+    <!-- Feature highlights — the 5 bullets rendered by the AAR paywall (base_iap FullScreenActivity) -->
+    <string name="feature1_text">Unbegrenzte Aufnahmen</string>
+    <string name="feature2_text">Alle Equalizer-Presets</string>
+    <string name="feature3_text">Max. Verstärkung &amp; Rauschfilter</string>
+    <string name="feature4_text">VIP-Kundensupport</string>
+    <string name="feature5_text">Ganz ohne Werbung</string>
+
+    <!-- Go Premium paywall (LocalIapScreen) — the wrapper's own fallback paywall -->
+    <string name="goprem_restore">Wiederherstellen</string>
+    <string name="goprem_subtitle">Schalte jedes Audio-Tool frei\nund entferne jegliche Werbung</string>
+    <string name="goprem_feat1_title">Unbegrenzte Aufnahmen</string>
+    <string name="goprem_feat1_desc">Nimm so lange auf, wie du willst</string>
+    <string name="goprem_feat2_title">Voller Equalizer</string>
+    <string name="goprem_feat2_desc">Alle Bänder und Presets freigeschaltet</string>
+    <string name="goprem_feat3_title">Max. Verstärkung &amp; Rauschfilter</string>
+    <string name="goprem_feat3_desc">Mehr aus dem Mikro holen, Rauschen weg</string>
+    <string name="goprem_feat4_title">VIP-Kundensupport</string>
+    <string name="goprem_feat4_desc">Vorrangige Hilfe, wann immer du sie brauchst</string>
+    <string name="goprem_feat5_title">Werbung entfernen</string>
+    <string name="goprem_feat5_desc">Nie wieder Banner oder Interstitials</string>
+    <string name="goprem_most_popular">AM BELIEBTESTEN</string>
+    <string name="goprem_plan_name">1 Woche Premium</string>
+    <string name="goprem_plan_sub">Unbegrenzter Zugriff</string>
+    <string name="goprem_continue">Weiter</string>
+    <string name="goprem_footer">Verlängert sich wöchentlich automatisch. Jederzeit kündbar.</string>
+    <string name="goprem_cd_close">Schließen</string>
+</resources>

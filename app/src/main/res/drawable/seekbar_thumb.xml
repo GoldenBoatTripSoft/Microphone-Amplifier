@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- White circular thumb. Measured 89-91px across on a 450dpi device -> 32dp. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="@android:color/white" />
+    <size
+        android:width="32dp"
+        android:height="32dp" />
+</shape>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="reward_card_bg">#201F24</color>
+    <color name="reward_text">#E6E1E6</color>
+    <color name="reward_text_2">#C8C5CD</color>
+</resources>

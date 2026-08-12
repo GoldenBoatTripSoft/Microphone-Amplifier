@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Soft gold halo behind the Premium button; its alpha is pulsed in RewardGateDialog. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="#40FFB300" />
+    <corners android:radius="30dp" />
+</shape>

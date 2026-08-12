@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reward_gate_close">Kapat</string>
+    <string name="reward_gate_count">Ücretsiz kullanım: %1$d/%2$d</string>
+    <string name="reward_gate_premium">Premium\'a geç</string>
+    <string name="reward_gate_sub">Bu özelliği bir kez ücretsiz kullanmak için kısa bir video izleyin veya sınırsız kullanım için Premium\'a geçin.</string>
+    <string name="reward_gate_title">Ücretsiz kullanılsın mı?</string>
+    <string name="reward_gate_used_today">Kullanım hakkı doldu</string>
+    <string name="reward_gate_watch">Video izle</string>
+</resources>

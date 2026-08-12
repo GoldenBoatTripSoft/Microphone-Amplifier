@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main: transport -->
+    <string name="listen">استماع</string>
+    <string name="pause">إيقاف</string>
+    <string name="record">تسجيل</string>
+
+    <!-- Main: sections -->
+    <string name="microphone">الميكروفون</string>
+    <string name="phone_mic">ميكروفون الهاتف</string>
+    <string name="headset_mic">ميكروفون السماعة</string>
+    <string name="bluetooth_mic">ميكروفون بلوتوث</string>
+    <string name="boost">التضخيم</string>
+    <string name="equalizer">معادل الصوت</string>
+    <string name="noise_reduction">إلغاء الضوضاء</string>
+    <string name="balance">التوازن</string>
+    <string name="off">معطّل</string>
+
+    <!-- Main: profiles -->
+    <string name="save_current_settings">حفظ الإعدادات الحالية</string>
+    <string name="ph_settings">الإعدادات</string>
+    <string name="save">حفظ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="load_profile">تحميل</string>
+    <string name="rename_profile">إعادة تسمية</string>
+    <string name="delete_profile">حذف</string>
+    <string name="delete_profile_question">حذف الإعدادات؟</string>
+    <!-- Prefilled name in the save dialog: "الإعدادات 1"، "الإعدادات 2"، … -->
+    <string name="default_profile_name">الإعدادات %1$d</string>
+    <string name="enter_settings_name">أدخل اسم الإعدادات</string>
+
+    <!-- Recordings -->
+    <string name="recordings">التسجيلات</string>
+    <string name="no_recordings">لا توجد تسجيلات</string>
+    <!-- RecordingsActivity action bar (menu_main) -->
+    <string name="menu_select">تحديد</string>
+    <string name="menu_cancel">إلغاء</string>
+    <string name="menu_delete">حذف</string>
+    <string name="share_recording">مشاركة التسجيل</string>
+
+    <!-- Permissions -->
+    <string name="dialog_permission_title">الأذونات مطلوبة</string>
+    <string name="rationale_permission">يحتاج التطبيق إلى أذونات لتعمل هذه الميزة.</string>
+
+    <!-- Settings screen rows -->
+    <string name="settings_remove_ads">إزالة الإعلانات</string>
+    <string name="settings_remove_ads_sub">إزالة جميع الإعلانات داخل التطبيق.</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_language_sub">اختر اللغة التي تريد استخدامها في التطبيق.</string>
+    <string name="settings_support">دعم العملاء</string>
+    <string name="settings_support_sub">أخبرنا بالتغييرات التي تودّ رؤيتها أو بالأخطاء التي اكتشفتها.</string>
+    <string name="settings_rate">قيّمنا</string>
+    <string name="settings_rate_sub">هل يعجبك التطبيق؟ ادعمه بـ 5 نجوم.</string>
+    <string name="settings_share">مشاركة</string>
+    <string name="settings_share_sub">هل تريد مشاركة هذا التطبيق مع أصدقائك؟</string>
+    <string name="settings_privacy">سياسة الخصوصية</string>
+    <string name="settings_privacy_sub">اطّلع على سياسة الخصوصية.</string>
+    <string name="settings_terms">شروط الخدمة</string>
+    <string name="settings_terms_sub">اطّلع على الشروط والأحكام.</string>
+    <string name="settings_version">الإصدار: %1$s</string>
+
+    <!-- Foreground service -->
+    <string name="notif_channel_audio">الصوت</string>
+    <string name="notif_listening">جارٍ الاستماع…</string>
+    <string name="notif_recording">جارٍ التسجيل…</string>
+</resources>

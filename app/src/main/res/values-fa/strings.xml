@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main: transport -->
+    <string name="listen">شنیدن</string>
+    <!-- The listen button's ACTIVE label. The sample really does key this off string/pause. -->
+    <string name="pause">توقف</string>
+    <string name="record">ضبط</string>
+
+    <!-- Main: sections -->
+    <string name="microphone">میکروفون</string>
+    <string name="phone_mic">میکروفون گوشی</string>
+    <string name="headset_mic">میکروفون هدست</string>
+    <string name="bluetooth_mic">میکروفون بلوتوث</string>
+    <string name="boost">تقویت</string>
+    <string name="equalizer">اکولایزر</string>
+    <string name="noise_reduction">حذف نویز</string>
+    <string name="balance">تعادل</string>
+    <string name="off">خاموش</string>
+
+    <!-- Main: profiles -->
+    <string name="save_current_settings">ذخیره تنظیمات فعلی</string>
+    <string name="ph_settings">تنظیمات</string>
+    <string name="save">ذخیره</string>
+    <string name="cancel">لغو</string>
+    <string name="load_profile">بارگذاری</string>
+    <string name="rename_profile">تغییر نام</string>
+    <string name="delete_profile">حذف</string>
+    <string name="delete_profile_question">تنظیمات حذف شود؟</string>
+    <!-- Prefilled name in the save dialog: "SETTINGS 1", "SETTINGS 2", … -->
+    <string name="default_profile_name">تنظیمات %1$d</string>
+    <string name="enter_settings_name">نام تنظیمات را وارد کنید</string>
+
+    <!-- Recordings -->
+    <string name="recordings">ضبط‌شده‌ها</string>
+    <string name="no_recordings">ضبطی وجود ندارد</string>
+    <!-- RecordingsActivity action bar (menu_main). The sample hardcodes these in the menu XML. -->
+    <string name="menu_select">انتخاب</string>
+    <string name="menu_cancel">لغو</string>
+    <string name="menu_delete">حذف</string>
+    <string name="share_recording">اشتراک‌گذاری ضبط</string>
+
+    <!-- Permissions -->
+    <string name="dialog_permission_title">مجوزهای موردنیاز</string>
+    <string name="rationale_permission">برای کار کردن این قابلیت، برنامه به مجوز نیاز دارد.</string>
+
+    <!-- Settings screen rows -->
+    <string name="settings_remove_ads">حذف تبلیغات</string>
+    <string name="settings_remove_ads_sub">حذف همه تبلیغات درون برنامه.</string>
+    <string name="settings_language">زبان</string>
+    <string name="settings_language_sub">زبانی را که می‌خواهید برنامه از آن استفاده کند انتخاب کنید.</string>
+    <string name="settings_support">پشتیبانی مشتریان</string>
+    <string name="settings_support_sub">به ما بگویید چه تغییراتی می‌خواهید یا چه اشکالاتی پیدا کرده‌اید.</string>
+    <string name="settings_rate">به ما امتیاز دهید</string>
+    <string name="settings_rate_sub">از این برنامه خوشتان آمده؟ با ۵ ستاره از آن حمایت کنید.</string>
+    <string name="settings_share">اشتراک‌گذاری</string>
+    <string name="settings_share_sub">می‌خواهید این برنامه را با دوستانتان به اشتراک بگذارید؟</string>
+    <string name="settings_privacy">سیاست حریم خصوصی</string>
+    <string name="settings_privacy_sub">سیاست حریم خصوصی را بخوانید.</string>
+    <string name="settings_terms">شرایط خدمات</string>
+    <string name="settings_terms_sub">شرایط و ضوابط را بخوانید.</string>
+    <string name="settings_version">نسخه: %1$s</string>
+
+    <!-- Foreground service -->
+    <string name="notif_channel_audio">صدا</string>
+    <string name="notif_listening">در حال شنیدن…</string>
+    <string name="notif_recording">در حال ضبط…</string>
+</resources>

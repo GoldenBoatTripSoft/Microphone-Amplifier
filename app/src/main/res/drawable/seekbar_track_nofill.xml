@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Balance track: uniform #21272B with no coloured progress. The sample draws the balance bar this
+     way (verified by pixel-scanning the row: no red on either side of the thumb), unlike boost /
+     noise / equalizer which fill red. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/background">
+        <shape android:shape="rectangle">
+            <corners android:radius="4dp" />
+            <size android:height="7dp" />
+            <solid android:color="@color/material_blue_grey_950" />
+        </shape>
+    </item>
+    <!-- progress layer kept (SeekBar expects the id) but transparent -->
+    <item android:id="@android:id/progress">
+        <clip>
+            <shape android:shape="rectangle">
+                <corners android:radius="4dp" />
+                <size android:height="7dp" />
+                <solid android:color="@android:color/transparent" />
+            </shape>
+        </clip>
+    </item>
+</layer-list>

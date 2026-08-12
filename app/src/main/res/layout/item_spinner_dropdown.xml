@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Popup row. The sample's dropdown rows measure 135px (~48dp) tall on the black popup background,
+     with the same Large white uppercase text as the closed state. -->
+<CheckedTextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/text1"
+    android:layout_width="match_parent"
+    android:layout_height="48dp"
+    android:background="@color/deepAshColor"
+    android:ellipsize="marquee"
+    android:gravity="center_vertical|start"
+    android:singleLine="true"
+    android:textAllCaps="true"
+    android:textAppearance="?android:attr/textAppearanceLarge"
+    android:textColor="@android:color/white" />

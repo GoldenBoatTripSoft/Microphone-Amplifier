@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Save / rename profile dialog body — transcribed attribute-for-attribute from the sample's
+     res/layout/layout_dialog.xml (`aapt dump xmltree`).
+
+     This is the sample's real save-dialog layout. The sample also ships a res/layout/custom_dialog.xml,
+     but that one holds a single " Ok " Button and is not what inputFolderName lives in — the clone
+     used to inflate a hand-made "custom_dialog" instead, which is why the paddings differed.
+
+     The root paints deepAshColor: the dialog is not actually transparent, it is black-on-black, which
+     is why it reads as "no panel". The EditText sets no backgroundTint — its underline is red because
+     the dialog theme's colorAccent is brandColor. -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/deepAshColor">
+
+    <EditText
+        android:id="@+id/inputFolderName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:hint="@string/enter_settings_name"
+        android:importantForAutofill="no"
+        android:inputType="text"
+        android:paddingStart="20dp"
+        android:paddingTop="13dp"
+        android:paddingBottom="20dp"
+        tools:text="Settings 1"
+        android:textAllCaps="true"
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textColor="@android:color/white" />
+</RelativeLayout>

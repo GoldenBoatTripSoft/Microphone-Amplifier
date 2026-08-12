@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Block-UI action button (SAVE CURRENT SETTINGS / SETTINGS).
+
+  Disabled is the DEFAULT state of SAVE — nothing has changed yet — and the sample painted it
+  #D5DADD, a near-white pill. On the block layout that made the one control the user *cannot* press
+  the brightest object on the screen, inverting the hierarchy, and white label on #D5DADD is ~1.6:1
+  contrast. Disabled now recedes into a muted surface with a hairline, so "enabled = red = act on
+  me" is the only loud signal. @color/ph_dark_gray is left in colors.xml untouched: it is a
+  pixel-verified sample value and this is the only place that stopped using it.
+
+  The ripple gives the press a visible response — without it a tap on a full-width pill has no
+  acknowledgement until the next screen appears.
+-->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#33FFFFFF">
+    <item android:id="@android:id/mask">
+        <shape android:shape="rectangle">
+            <corners android:radius="30dp" />
+            <solid android:color="@android:color/white" />
+        </shape>
+    </item>
+    <item>
+        <selector>
+            <item android:state_enabled="false">
+                <shape android:shape="rectangle">
+                    <corners android:radius="30dp" />
+                    <solid android:color="@color/surfaceControl" />
+                    <stroke
+                        android:width="1dp"
+                        android:color="@color/surfaceBlockStroke" />
+                </shape>
+            </item>
+            <item android:state_enabled="true">
+                <shape android:shape="rectangle">
+                    <corners android:radius="30dp" />
+                    <solid android:color="@color/brandColor" />
+                </shape>
+            </item>
+        </selector>
+    </item>
+</ripple>

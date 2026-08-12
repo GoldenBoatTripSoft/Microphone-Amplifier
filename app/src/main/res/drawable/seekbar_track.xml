@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared SeekBar progressDrawable (boost / noise / balance / equalizer bands).
+     Measured off the real screenshots with scanrow.ps1:
+       track  = 20px  -> 7dp,  #21272B
+       filled = #FF0000
+     A vertical band is just this rotated, so the same drawable serves both. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/background">
+        <shape android:shape="rectangle">
+            <corners android:radius="4dp" />
+            <size android:height="7dp" />
+            <solid android:color="@color/material_blue_grey_950" />
+        </shape>
+    </item>
+    <item android:id="@android:id/progress">
+        <clip>
+            <shape android:shape="rectangle">
+                <corners android:radius="4dp" />
+                <size android:height="7dp" />
+                <solid android:color="@color/brandColor" />
+            </shape>
+        </clip>
+    </item>
+</layer-list>

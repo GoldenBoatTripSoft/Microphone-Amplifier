@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Language selection screen (LanguageScreen / LanguageActivity) -->
+    <string name="language_title">Idioma</string>
+    <string name="apply">Aplicar</string>
+    <string name="search_language_placeholder">Buscar idioma...</string>
+    <string name="selected_section_title">SELECCIONADO</string>
+    <string name="system_default">Predeterminado del sistema</string>
+    <string name="all_languages_section_title">TODOS LOS IDIOMAS</string>
+
+    <string name="back_content_description">Atrás</string>
+    <string name="search_content_description">Buscar</string>
+
+    <!-- Re-engagement / notification copy -->
+    <string name="you_have_unfinished_file">Tu grabación te espera 🎙️</string>
+    <string name="click_to_see_more">Toca para escucharla</string>
+    <string name="noti_title">¿Permitir que %s te envíe notificaciones?</string>
+    <string name="noti_content">Activa las notificaciones para no perderte ninguna grabación terminada ni ninguna novedad de audio.</string>
+    <string name="your_recent_documents">Tus grabaciones recientes</string>
+    <string name="new_file_content_notification">¡Tu nueva grabación está lista!</string>
+    <string name="check_now">Ver ahora</string>
+    <string name="full_screen_noti">¿No oyes bien? Amplifica tu micrófono ahora.</string>
+    <string name="full_screen_noti2">Amplifica el micro, ajusta el ecualizador y graba con un toque.</string>
+    <string name="daily_call_open_app_content">¿Quieres oír cada palabra? Sube tu micrófono ahora.</string>
+    <string name="open">Abrir</string>
+    <string name="notification_description_11">Amplifica tu micro ahora</string>
+    <string name="clean_files">Empezar a escuchar</string>
+
+    <!-- 5 notifications (mockup 2) -->
+    <string-array name="notification_title2">
+        <item>Sonido nítido</item>
+        <item>Tu micro, amplificado</item>
+        <item>Ecualizador listo</item>
+        <item>Graba con un toque</item>
+        <item>Ruido cancelado</item>
+    </string-array>
+    <string-array name="notification_message2">
+        <item>Escucha toda la sala, alto y claro.</item>
+        <item>Amplifica cada palabra que dices.</item>
+        <item>Ajusta tu sonido en segundos.</item>
+        <item>Guarda al instante lo que escuchas.</item>
+        <item>Elimina el ruido de fondo mientras escuchas.</item>
+    </string-array>
+    <string-array name="notification_button2">
+        <item>Escuchar</item>
+        <item>Amplificar</item>
+        <item>Ajustar</item>
+        <item>Grabar</item>
+        <item>Abrir</item>
+    </string-array>
+
+    <!-- Feature highlights — the 5 bullets rendered by the AAR paywall -->
+    <string name="feature1_text">Grabaciones ilimitadas</string>
+    <string name="feature2_text">Preajustes de ecualizador</string>
+    <string name="feature3_text">Amplificación máxima y sin ruido</string>
+    <string name="feature4_text">Atención al cliente VIP</string>
+    <string name="feature5_text">Experiencia sin anuncios</string>
+
+    <!-- Go Premium paywall (LocalIapScreen) -->
+    <string name="goprem_restore">Restaurar</string>
+    <string name="goprem_subtitle">Desbloquea todas las herramientas de audio\ny elimina los anuncios</string>
+    <string name="goprem_feat1_title">Grabaciones ilimitadas</string>
+    <string name="goprem_feat1_desc">Graba todo el tiempo que necesites</string>
+    <string name="goprem_feat2_title">Ecualizador completo</string>
+    <string name="goprem_feat2_desc">Todas las bandas y preajustes</string>
+    <string name="goprem_feat3_title">Amplificación máxima y sin ruido</string>
+    <string name="goprem_feat3_desc">Lleva el micro más lejos, sin ruido de fondo</string>
+    <string name="goprem_feat4_title">Atención al cliente VIP</string>
+    <string name="goprem_feat4_desc">Ayuda prioritaria siempre que la necesites</string>
+    <string name="goprem_feat5_title">Eliminar anuncios</string>
+    <string name="goprem_feat5_desc">Sin banners ni anuncios intersticiales, nunca</string>
+    <string name="goprem_most_popular">MÁS POPULAR</string>
+    <string name="goprem_plan_name">1 semana Premium</string>
+    <string name="goprem_plan_sub">Acceso ilimitado</string>
+    <string name="goprem_continue">Continuar</string>
+    <string name="goprem_footer">Se renueva cada semana. Cancela cuando quieras.</string>
+    <string name="goprem_cd_close">Cerrar</string>
+</resources>

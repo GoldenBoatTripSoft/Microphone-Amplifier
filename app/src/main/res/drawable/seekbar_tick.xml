@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Balance tick marks. The sample's balance bar has max=2 (left / centre / right); the centre tick
+     sits under the thumb, so only two dots are visible. Measured 37px -> 13dp, #D2E7FA. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="#FFD2E7FA" />
+    <size
+        android:width="13dp"
+        android:height="13dp" />
+</shape>

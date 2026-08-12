@@ -1,0 +1,20 @@
+{
+  "_comment": "Mic Amplifier ad placements (config key -> AdMob unit id). 1:1 with AdsScript.kt; bản đồ đặt ads ở docs/AD_PLACEMENTS.md. SHIP DARK: mọi unit id để RỖNG => wrapper silent-skip từng placement (không crash), rồi đẩy unit id THẬT xuống qua Firebase Remote Config key 'ads_config' (JSON cùng shape với file này, ghi đè theo từng key). Muốn QA bằng Google test creative thì set *_DEV trong AdsScript.kt, KHÔNG hardcode unit thật vào đây rồi quên. Cấm mượn unit id của app khác. Khi đã có unit thật: đừng tự bấm vào ad LIVE của mình — dùng test device đã đăng ký.",
+
+  "open_splash":      "",
+  "inter_splash":     "",
+  "native_language":  "",
+  "open_all":         "",
+
+  "banner_home":      "",
+  "native_home":      "",
+  "inter_open_files": "",
+
+  "banner_files":     "",
+  "native_files":     "",
+  "inter_back_home":  "",
+  "reward_record":    "",
+
+  "privacy_policy":   "https://dosaapps.com/microphoneamplifier/privacy",
+  "term_of_use":      "https://dosaapps.com/microphoneamplifier/terms"
+}

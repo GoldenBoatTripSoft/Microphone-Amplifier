@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- premiumButton background: half-pill anchored to the LEFT screen edge, so only the RIGHT
+     corners are rounded (sample: topLeft 0 / topRight 30dp / bottomLeft 0 / bottomRight 30dp). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners
+        android:bottomLeftRadius="0dp"
+        android:bottomRightRadius="30dp"
+        android:topLeftRadius="0dp"
+        android:topRightRadius="30dp" />
+    <solid android:color="@color/brandColor" />
+    <stroke
+        android:width="1dp"
+        android:color="@color/brandColor" />
+</shape>

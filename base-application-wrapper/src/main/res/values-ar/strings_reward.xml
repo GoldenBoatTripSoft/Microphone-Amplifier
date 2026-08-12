@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reward_gate_close">إغلاق</string>
+    <string name="reward_gate_count">الاستخدام المجاني: %1$d/%2$d</string>
+    <string name="reward_gate_premium">الترقية إلى Premium</string>
+    <string name="reward_gate_sub">شاهد فيديو قصيرًا لاستخدام هذه الميزة مجانًا مرة واحدة، أو قم بالترقية إلى Premium للاستخدام غير المحدود.</string>
+    <string name="reward_gate_title">استخدام مجاني؟</string>
+    <string name="reward_gate_used_today">تم الاستخدام</string>
+    <string name="reward_gate_watch">مشاهدة الفيديو</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Recording card. Sample: pressed = radius 10dp solid brandColor;
+     default = radius 10dp solid deepAshColor + 1.5dp #FF2F2F2F hairline. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="10dp" />
+            <solid android:color="@color/brandColor" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="10dp" />
+            <solid android:color="@color/deepAshColor" />
+            <stroke
+                android:width="1.5dp"
+                android:color="@color/recordingStroke" />
+        </shape>
+    </item>
+</selector>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Language selection screen (LanguageScreen / LanguageActivity) -->
+    <string name="language_title">Taal</string>
+    <string name="apply">Toepassen</string>
+    <string name="search_language_placeholder">Zoek taal...</string>
+    <string name="selected_section_title">GESELECTEERD</string>
+    <string name="system_default">Systeemstandaard</string>
+    <string name="all_languages_section_title">ALLE TALEN</string>
+
+    <string name="back_content_description">Terug</string>
+    <string name="search_content_description">Zoeken</string>
+
+    <!-- Re-engagement / notification copy -->
+    <string name="you_have_unfinished_file">Je opname staat klaar 🎙️</string>
+    <string name="click_to_see_more">Tik om terug te luisteren</string>
+    <string name="noti_title">Mag %s je meldingen sturen?</string>
+    <string name="noti_content">Zet meldingen aan zodat je nooit een voltooide opname of nieuwe audiotool mist.</string>
+    <string name="your_recent_documents">Je recente opnames</string>
+    <string name="new_file_content_notification">Je nieuwe opname is klaar!</string>
+    <string name="check_now">Bekijk nu</string>
+    <string name="full_screen_noti">Hoor je het niet goed? Versterk nu je microfoon.</string>
+    <string name="full_screen_noti2">Versterk de mic, stel de equalizer in, neem op met één tik.</string>
+    <string name="daily_call_open_app_content">Wil je elk woord horen? Zet je microfoon nu harder.</string>
+    <string name="open">Openen</string>
+    <string name="notification_description_11">Versterk nu je microfoon</string>
+    <string name="clean_files">Start met luisteren</string>
+
+    <!-- 5 notifications (mockup 2) -->
+    <string-array name="notification_title2">
+        <item>Kristalhelder geluid</item>
+        <item>Je mic, versterkt</item>
+        <item>Equalizer klaar</item>
+        <item>Opnemen met één tik</item>
+        <item>Ruisfilter aan</item>
+    </string-array>
+    <string-array name="notification_message2">
+        <item>Hoor de hele kamer, luid en duidelijk.</item>
+        <item>Versterk elk woord dat je zegt.</item>
+        <item>Regel je geluid in seconden.</item>
+        <item>Bewaar direct wat je hoort.</item>
+        <item>Filter ruis weg terwijl je luistert.</item>
+    </string-array>
+    <string-array name="notification_button2">
+        <item>Luisteren</item>
+        <item>Versterken</item>
+        <item>Instellen</item>
+        <item>Opnemen</item>
+        <item>Openen</item>
+    </string-array>
+
+    <!-- Feature highlights — the 5 bullets rendered by the AAR paywall -->
+    <string name="feature1_text">Onbeperkt opnemen</string>
+    <string name="feature2_text">Alle equalizer-presets</string>
+    <string name="feature3_text">Max. versterking &amp; ruisfilter</string>
+    <string name="feature4_text">VIP-klantenservice</string>
+    <string name="feature5_text">Helemaal reclamevrij</string>
+
+    <!-- Go Premium paywall (LocalIapScreen) -->
+    <string name="goprem_restore">Herstellen</string>
+    <string name="goprem_subtitle">Ontgrendel elke audiotool\nen verwijder alle advertenties</string>
+    <string name="goprem_feat1_title">Onbeperkt opnemen</string>
+    <string name="goprem_feat1_desc">Neem zo lang op als je wilt</string>
+    <string name="goprem_feat2_title">Volledige equalizer</string>
+    <string name="goprem_feat2_desc">Alle banden en presets ontgrendeld</string>
+    <string name="goprem_feat3_title">Max. versterking &amp; ruisfilter</string>
+    <string name="goprem_feat3_desc">Haal meer uit je mic, filter de ruis weg</string>
+    <string name="goprem_feat4_title">VIP-klantenservice</string>
+    <string name="goprem_feat4_desc">Prioriteitshulp wanneer je die nodig hebt</string>
+    <string name="goprem_feat5_title">Advertenties verwijderen</string>
+    <string name="goprem_feat5_desc">Nooit meer banners of tussentijdse advertenties</string>
+    <string name="goprem_most_popular">MEEST GEKOZEN</string>
+    <string name="goprem_plan_name">1 week Premium</string>
+    <string name="goprem_plan_sub">Onbeperkte toegang</string>
+    <string name="goprem_continue">Doorgaan</string>
+    <string name="goprem_footer">Wordt wekelijks automatisch verlengd. Op elk moment opzegbaar.</string>
+    <string name="goprem_cd_close">Sluiten</string>
+</resources>

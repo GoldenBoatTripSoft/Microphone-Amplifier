@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main: transport -->
+    <string name="listen">Écouter</string>
+    <string name="pause">Arrêter</string>
+    <string name="record">Enregistrer</string>
+
+    <!-- Main: sections -->
+    <string name="microphone">Microphone</string>
+    <string name="phone_mic">Micro du téléphone</string>
+    <string name="headset_mic">Micro du casque</string>
+    <string name="bluetooth_mic">Micro Bluetooth</string>
+    <string name="boost">Amplification</string>
+    <string name="equalizer">Égaliseur</string>
+    <string name="noise_reduction">Antibruit</string>
+    <string name="balance">Balance</string>
+    <string name="off">DÉSACTIVÉ</string>
+
+    <!-- Main: profiles -->
+    <string name="save_current_settings">Sauvegarder ces réglages</string>
+    <string name="ph_settings">Paramètres</string>
+    <string name="save">Sauvegarder</string>
+    <string name="cancel">ANNULER</string>
+    <string name="load_profile">CHARGER</string>
+    <string name="rename_profile">RENOMMER</string>
+    <string name="delete_profile">SUPPRIMER</string>
+    <string name="delete_profile_question">Supprimer les réglages?</string>
+    <!-- Prefilled name in the save dialog: "RÉGLAGES 1", "RÉGLAGES 2", … -->
+    <string name="default_profile_name">RÉGLAGES %1$d</string>
+    <string name="enter_settings_name">Entrez le nom des réglages</string>
+
+    <!-- Recordings -->
+    <string name="recordings">ENREGISTREMENTS</string>
+    <string name="no_recordings">AUCUN ENREGISTREMENT</string>
+    <!-- RecordingsActivity action bar (menu_main) -->
+    <string name="menu_select">Sélectionner</string>
+    <string name="menu_cancel">Annuler</string>
+    <string name="menu_delete">Supprimer</string>
+    <string name="share_recording">Partager l\'enregistrement</string>
+
+    <!-- Permissions -->
+    <string name="dialog_permission_title">Autorisations requises</string>
+    <string name="rationale_permission">L\'application a besoin d\'autorisations pour cette fonction.</string>
+
+    <!-- Settings screen rows -->
+    <string name="settings_remove_ads">Supprimer les publicités</string>
+    <string name="settings_remove_ads_sub">Supprimez toutes les publicités de l\'application.</string>
+    <string name="settings_language">Langue</string>
+    <string name="settings_language_sub">Choisissez la langue d\'affichage de l\'application.</string>
+    <string name="settings_support">Service à la clientèle</string>
+    <string name="settings_support_sub">Dites-nous les changements que vous aimeriez voir ou les bogues que vous avez trouvés.</string>
+    <string name="settings_rate">Évaluez-nous</string>
+    <string name="settings_rate_sub">Vous aimez cette application? Soutenez-la avec 5 étoiles.</string>
+    <string name="settings_share">Partager</string>
+    <string name="settings_share_sub">Voulez-vous partager cette application avec vos amis?</string>
+    <string name="settings_privacy">Politique de confidentialité</string>
+    <string name="settings_privacy_sub">Lire la politique de confidentialité.</string>
+    <string name="settings_terms">Conditions d\'utilisation</string>
+    <string name="settings_terms_sub">Lire les conditions générales.</string>
+    <string name="settings_version">Version : %1$s</string>
+
+    <!-- Foreground service -->
+    <string name="notif_channel_audio">Audio</string>
+    <string name="notif_listening">Écoute en cours…</string>
+    <string name="notif_recording">Enregistrement en cours…</string>
+</resources>

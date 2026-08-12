@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reward_gate_close">閉じる</string>
+    <string name="reward_gate_count">無料利用：%1$d/%2$d</string>
+    <string name="reward_gate_premium">Premium に登録</string>
+    <string name="reward_gate_sub">短い動画を見ると、この機能を1回無料で利用できます。無制限に使うにはPremiumにアップグレードしてください。</string>
+    <string name="reward_gate_title">無料で利用しますか？</string>
+    <string name="reward_gate_used_today">利用済み</string>
+    <string name="reward_gate_watch">動画を視聴</string>
+</resources>

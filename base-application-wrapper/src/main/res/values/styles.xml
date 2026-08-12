@@ -1,0 +1,19 @@
+<resources>
+    <!-- Host theme for IapActivity (AppCompat + edge-to-edge, dark window bg). -->
+    <style name="Theme.LocalIap" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">#111118</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <!-- Host theme for LanguageActivity. The host app (Mic Amplifier) is pure-black dark-only, so
+         the window starts black instead of Theme.LocalIap's #111118 — otherwise the first frame
+         flashes navy before Compose paints. Status bar stays transparent so the screen's red
+         TopAppBar bleeds up behind it, the way SettingsActivity's toolbar does. -->
+    <style name="Theme.LocalLanguage" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

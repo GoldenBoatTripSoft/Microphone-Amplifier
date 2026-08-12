@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reward_gate_close">סגור</string>
+    <string name="reward_gate_count">שימוש חינם: %1$d/%2$d</string>
+    <string name="reward_gate_premium">שדרג ל-Premium</string>
+    <string name="reward_gate_sub">צפו בסרטון קצר כדי להשתמש בתכונה זו בחינם פעם אחת, או שדרגו ל-Premium לשימוש ללא הגבלה.</string>
+    <string name="reward_gate_title">להשתמש בחינם?</string>
+    <string name="reward_gate_used_today">נוצל</string>
+    <string name="reward_gate_watch">צפה בסרטון</string>
+</resources>

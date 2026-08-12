@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- RecordingsActivity action bar. The sample hardcodes these titles; this clone ships 29
+     locales, so they are @string refs instead. All three are declared always; visibility is driven
+     in code: SELECT at rest -> CANCEL (+ DELETE once at least one row is checked). -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/select"
+        android:title="@string/menu_select"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/cancel"
+        android:title="@string/menu_cancel"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/delete"
+        android:title="@string/menu_delete"
+        app:showAsAction="always" />
+</menu>

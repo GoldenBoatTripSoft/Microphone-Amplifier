@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main: transport -->
+    <string name="listen">聴く</string>
+    <string name="pause">停止</string>
+    <string name="record">録音</string>
+
+    <!-- Main: sections -->
+    <string name="microphone">マイク</string>
+    <string name="phone_mic">本体マイク</string>
+    <string name="headset_mic">ヘッドセットマイク</string>
+    <string name="bluetooth_mic">Bluetoothマイク</string>
+    <string name="boost">ブースト</string>
+    <string name="equalizer">イコライザー</string>
+    <string name="noise_reduction">ノイズキャンセル</string>
+    <string name="balance">バランス</string>
+    <string name="off">オフ</string>
+
+    <!-- Main: profiles -->
+    <string name="save_current_settings">現在の設定を保存</string>
+    <string name="ph_settings">設定</string>
+    <string name="save">保存</string>
+    <string name="cancel">キャンセル</string>
+    <string name="load_profile">読み込み</string>
+    <string name="rename_profile">名前を変更</string>
+    <string name="delete_profile">削除</string>
+    <string name="delete_profile_question">設定を削除しますか？</string>
+    <!-- Prefilled name in the save dialog: "設定 1", "設定 2", … -->
+    <string name="default_profile_name">設定 %1$d</string>
+    <string name="enter_settings_name">設定の名前を入力</string>
+
+    <!-- Recordings -->
+    <string name="recordings">録音一覧</string>
+    <string name="no_recordings">録音がありません</string>
+    <!-- RecordingsActivity action bar (menu_main) -->
+    <string name="menu_select">選択</string>
+    <string name="menu_cancel">キャンセル</string>
+    <string name="menu_delete">削除</string>
+    <string name="share_recording">録音を共有</string>
+
+    <!-- Permissions -->
+    <string name="dialog_permission_title">権限が必要です</string>
+    <string name="rationale_permission">この機能を使用するには権限が必要です。</string>
+
+    <!-- Settings screen rows -->
+    <string name="settings_remove_ads">広告を削除</string>
+    <string name="settings_remove_ads_sub">アプリ内のすべての広告を削除します。</string>
+    <string name="settings_language">言語</string>
+    <string name="settings_language_sub">アプリで使用する言語を選択してください。</string>
+    <string name="settings_support">カスタマーサポート</string>
+    <string name="settings_support_sub">ご要望や見つかった不具合をお知らせください。</string>
+    <string name="settings_rate">評価する</string>
+    <string name="settings_rate_sub">このアプリは気に入りましたか？星5つで応援してください。</string>
+    <string name="settings_share">共有</string>
+    <string name="settings_share_sub">このアプリを友だちに共有しませんか？</string>
+    <string name="settings_privacy">プライバシーポリシー</string>
+    <string name="settings_privacy_sub">プライバシーポリシーをご覧ください。</string>
+    <string name="settings_terms">利用規約</string>
+    <string name="settings_terms_sub">利用規約をご覧ください。</string>
+    <string name="settings_version">バージョン: %1$s</string>
+
+    <!-- Foreground service -->
+    <string name="notif_channel_audio">オーディオ</string>
+    <string name="notif_listening">聴取中…</string>
+    <string name="notif_recording">録音中…</string>
+</resources>

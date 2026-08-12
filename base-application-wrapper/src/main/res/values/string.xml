@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wrapper's TRANSLATION SOURCE. Every values-XX/strings.xml in this module is translated from this
+     file, so the two must stay key-for-key identical.
+
+     House rule for this file: the copy describes THE HOST APP, never whichever app the wrapper was
+     last skinned for. It arrived carrying WakeBeat (a music-alarm app) wording — notifications about
+     oversleeping, a paywall selling alarm sounds — while the host here is Mic Amplifier. All of it is
+     wired (BaseLibApplication feeds most of these straight to the AAR), so it is rewritten, not
+     deleted; only genuinely dead keys were dropped. -->
+<resources>
+    <!-- Fallback only: the app module defines its own app_name, and BaseLibApplication takes the
+         host's via getAppNameRes(). Kept so the library still resolves standalone. -->
+    <string name="app_name" translatable="false">Mic Amplifier</string>
+
+    <!-- Language selection screen (LanguageScreen / LanguageActivity) -->
+    <string name="language_title">Language</string>
+    <string name="apply">Apply</string>
+    <string name="search_language_placeholder">Search language...</string>
+    <string name="selected_section_title">SELECTED</string>
+    <string name="system_default">System default</string>
+    <string name="all_languages_section_title">ALL LANGUAGES</string>
+
+    <string name="back_content_description">Back</string>
+    <string name="search_content_description">Search</string>
+
+    <!-- Re-engagement / notification copy. Consumed by BaseLibApplication's getNotification*/getNoti*
+         overrides, which is why none of it may be deleted even when a given notification is dormant. -->
+    <string name="you_have_unfinished_file">Your recording is waiting 🎙️</string>
+    <string name="click_to_see_more">Tap to listen back</string>
+    <string name="noti_title">Allow %s to send notifications?</string>
+    <string name="noti_content">Turn on notifications so you never miss a finished recording or a new audio tool.</string>
+    <string name="your_recent_documents">Your Recent Recordings</string>
+    <string name="new_file_content_notification">Your new recording is ready!</string>
+    <string name="check_now">Check Now</string>
+    <string name="full_screen_noti">Can\'t hear clearly? Boost your microphone now.</string>
+    <string name="full_screen_noti2">Amplify the mic, tune the equalizer, record in one tap.</string>
+    <string name="daily_call_open_app_content">Want to hear every word? Turn up your microphone now.</string>
+    <string name="open">Open</string>
+    <string name="notification_description_11">Boost Your Mic Now</string>
+    <string name="clean_files">Start Listening</string>
+
+    <!-- 5 notifications (mockup 2) -->
+    <string-array name="notification_title2">
+        <item>Crystal-Clear Sound</item>
+        <item>Your Mic, Amplified</item>
+        <item>Equalizer Ready</item>
+        <item>Record In One Tap</item>
+        <item>Noise Cancel On</item>
+    </string-array>
+    <string-array name="notification_message2">
+        <item>Hear the whole room, loud and clear.</item>
+        <item>Boost every word you speak.</item>
+        <item>Shape your sound in seconds.</item>
+        <item>Save what you hear, instantly.</item>
+        <item>Cut background hiss while you listen.</item>
+    </string-array>
+    <string-array name="notification_button2">
+        <item>Listen</item>
+        <item>Boost</item>
+        <item>Tune</item>
+        <item>Record</item>
+        <item>Open</item>
+    </string-array>
+
+    <!-- Feature highlights — the 5 bullets rendered by the AAR paywall (base_iap FullScreenActivity),
+         which is what LibPaywall.open() shows. Fed through BaseLibApplication.getFeatureNTextRes /
+         getFeatureNIconRes. These are USER-VISIBLE: keep them about this app (mic amplifier), not
+         whichever app the wrapper was last skinned for. -->
+    <string name="feature1_text">Unlimited Recordings</string>
+    <string name="feature2_text">Full Equalizer Presets</string>
+    <string name="feature3_text">Max Boost &amp; Noise Cancel</string>
+    <string name="feature4_text">VIP Customer Support</string>
+    <string name="feature5_text">Ad-Free Experience</string>
+
+    <!-- Go Premium paywall (LocalIapScreen) — the wrapper's own fallback paywall, shown when the AAR
+         one fails to launch. Same product, so the bullets mirror the feature*_text set above. -->
+    <string name="goprem_restore">Restore</string>
+    <string name="goprem_title" translatable="false">Mic Amplifier Pro</string>
+    <string name="goprem_subtitle">Unlock every audio tool\nand remove all ads</string>
+    <string name="goprem_feat1_title">Unlimited Recordings</string>
+    <string name="goprem_feat1_desc">Record for as long as you need</string>
+    <string name="goprem_feat2_title">Full Equalizer</string>
+    <string name="goprem_feat2_desc">Every band and preset unlocked</string>
+    <string name="goprem_feat3_title">Max Boost &amp; Noise Cancel</string>
+    <string name="goprem_feat3_desc">Push the mic further, cut the hiss</string>
+    <string name="goprem_feat4_title">VIP Customer Support</string>
+    <string name="goprem_feat4_desc">Priority help whenever you need it</string>
+    <string name="goprem_feat5_title">Remove Ads</string>
+    <string name="goprem_feat5_desc">No banners, no interstitials, ever</string>
+    <string name="goprem_most_popular">MOST POPULAR</string>
+    <string name="goprem_plan_name">1 Week Premium</string>
+    <string name="goprem_plan_sub">Unlimited Access</string>
+    <string name="goprem_continue">Continue</string>
+    <string name="goprem_footer">Auto-renews weekly. Cancel anytime.</string>
+    <string name="goprem_cd_close">Close</string>
+</resources>

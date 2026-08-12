@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  One Settings row, measured off the sample (shots/22_ph_settings.xml):
+    icon      24dp square at x=45px (16dp padding), vertically centred on the whole row
+    title     x=203px  -> icon end (113) + 32dp; 57px line  -> 16sp
+    subtitle  directly under the title, 49px line -> 14sp, wrapping out to x=1035 (16dp end padding)
+    row pitch 196px for a 1-line subtitle -> 16dp padding top and bottom
+-->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?attr/selectableItemBackground"
+    android:paddingStart="16dp"
+    android:paddingTop="16dp"
+    android:paddingEnd="16dp"
+    android:paddingBottom="16dp">
+
+    <ImageView
+        android:id="@+id/rowIcon"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_alignParentStart="true"
+        android:layout_centerVertical="true"
+        android:contentDescription="@null"
+        android:scaleType="fitCenter"
+        app:tint="@android:color/white" />
+
+    <TextView
+        android:id="@+id/rowTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="32dp"
+        android:layout_toEndOf="@+id/rowIcon"
+        android:textColor="@android:color/white"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/rowSubtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/rowTitle"
+        android:layout_alignStart="@+id/rowTitle"
+        android:textColor="@android:color/white"
+        android:textSize="14sp" />
+</RelativeLayout>

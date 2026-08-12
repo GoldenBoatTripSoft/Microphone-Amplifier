@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main: transport -->
+    <string name="listen">Dinle</string>
+    <string name="pause">Durdur</string>
+    <string name="record">Kayıt</string>
+
+    <!-- Main: sections -->
+    <string name="microphone">Mikrofon</string>
+    <string name="phone_mic">Telefon mikrofonu</string>
+    <string name="headset_mic">Kulaklık mikrofonu</string>
+    <string name="bluetooth_mic">Bluetooth mikrofonu</string>
+    <string name="boost">Yükseltme</string>
+    <string name="equalizer">Ekolayzer</string>
+    <string name="noise_reduction">Gürültü Engelle</string>
+    <string name="balance">Denge</string>
+    <string name="off">KAPALI</string>
+
+    <!-- Main: profiles -->
+    <string name="save_current_settings">Mevcut Ayarları Kaydet</string>
+    <string name="ph_settings">Ayarlar</string>
+    <string name="save">Kaydet</string>
+    <string name="cancel">İPTAL</string>
+    <string name="load_profile">YÜKLE</string>
+    <string name="rename_profile">AD DEĞİŞTİR</string>
+    <string name="delete_profile">SİL</string>
+    <string name="delete_profile_question">Ayar silinsin mi?</string>
+    <!-- Prefilled name in the save dialog: "AYAR 1", "AYAR 2", … -->
+    <string name="default_profile_name">AYAR %1$d</string>
+    <string name="enter_settings_name">Ayar adını girin</string>
+
+    <!-- Recordings -->
+    <string name="recordings">KAYITLAR</string>
+    <string name="no_recordings">KAYIT YOK</string>
+    <!-- RecordingsActivity action bar (menu_main) -->
+    <string name="menu_select">Seç</string>
+    <string name="menu_cancel">İptal</string>
+    <string name="menu_delete">Sil</string>
+    <string name="share_recording">Kaydı paylaş</string>
+
+    <!-- Permissions -->
+    <string name="dialog_permission_title">İzin Gerekli</string>
+    <string name="rationale_permission">Bu özelliğin çalışması için uygulamanın izinlere ihtiyacı var.</string>
+
+    <!-- Settings screen rows -->
+    <string name="settings_remove_ads">Reklamları Kaldır</string>
+    <string name="settings_remove_ads_sub">Uygulamadaki tüm reklamları kaldır.</string>
+    <string name="settings_language">Dil</string>
+    <string name="settings_language_sub">Uygulamanın kullanmasını istediğiniz dili seçin.</string>
+    <string name="settings_support">Müşteri Desteği</string>
+    <string name="settings_support_sub">Görmek istediğiniz değişiklikleri veya bulduğunuz hataları bize bildirin.</string>
+    <string name="settings_rate">Bizi Değerlendirin</string>
+    <string name="settings_rate_sub">Bu uygulamayı beğendiniz mi? Lütfen 5 yıldızla destekleyin.</string>
+    <string name="settings_share">Paylaş</string>
+    <string name="settings_share_sub">Bu uygulamayı arkadaşlarınızla paylaşmak ister misiniz?</string>
+    <string name="settings_privacy">Gizlilik Politikası</string>
+    <string name="settings_privacy_sub">Gizlilik Politikasını okuyun.</string>
+    <string name="settings_terms">Hizmet Şartları</string>
+    <string name="settings_terms_sub">Şartlar ve Koşulları okuyun.</string>
+    <string name="settings_version">Sürüm: %1$s</string>
+
+    <!-- Foreground service -->
+    <string name="notif_channel_audio">Ses</string>
+    <string name="notif_listening">Dinleniyor…</string>
+    <string name="notif_recording">Kaydediliyor…</string>
+</resources>

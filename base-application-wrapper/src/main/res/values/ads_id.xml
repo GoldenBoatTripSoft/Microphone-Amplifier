@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="facebook_app_id" translatable="false">1684023799627327</string>
+    <string name="facebook_client_token" translatable="false">68b3712cb17a1da1ee6a3ee62068fab8</string>
+    <!-- AdMob APP id của Mic Amplifier (khác unit id) — wrapper manifest gắn nó vào meta-data
+         com.google.android.gms.ads.APPLICATION_ID.
+         KHÔNG được để placeholder ca-app-pub-XXXX~XXXX ở đây: AdMob SDK validate format ngay trong
+         MobileAdsInitProvider, tức TRƯỚC Application.onCreate, nên id sai = crash cứng lúc mở app
+         ("Invalid application ID"), không phải chỉ mất ads.
+         Unit id của từng placement KHÔNG nằm ở đây — chúng đi theo key trong
+         assets/default_ads_config.json + Firebase Remote Config (xem docs/AD_PLACEMENTS.md). -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-2857599586325936~5728486707</string>
+    <string name="app_flyer_id" translatable="false">Qhno4yJY6KHmZp9uS9DRe4</string>
+    <string name="public_license_key" translatable="false">MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtz2jupepOIqhSE9FLKOf2/MvIpsS6TjDxJUdo947aa2ByRhaw0wOHTnkSnnpLGugjKpJnrvd0Izedu9FGvsY6m1tFIaqjBXq1Ae/t/E1wxj5Ys46Jsgbc1m8HAvp5q6/ZNCa1WcveuRKoUnzu2ET7n+ICMVK3jcESqsJaaajRox3KXUCztMoW5YjouIadYEUHHdtLI8XqrutbFR/Yml+Ye157iPczDvKpnd3MaQxVLTufQaUwh71wkLOvhUmQOWZh2MOU+CxrTLp+vEiVOfpdeNKv4ZGCsuDgiPrLbDA2OJxDkPwUgY+07wOc0sYwYdaSHUTZMgoab2a9bgV70iHfQIDAQAB</string>
+
+</resources>

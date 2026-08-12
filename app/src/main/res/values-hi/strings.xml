@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main: transport -->
+    <string name="listen">सुनें</string>
+    <string name="pause">रोकें</string>
+    <string name="record">रिकॉर्ड</string>
+
+    <!-- Main: sections -->
+    <string name="microphone">माइक्रोफ़ोन</string>
+    <string name="phone_mic">फ़ोन माइक</string>
+    <string name="headset_mic">हेडसेट माइक</string>
+    <string name="bluetooth_mic">ब्लूटूथ माइक</string>
+    <string name="boost">बूस्ट</string>
+    <string name="equalizer">इक्वलाइज़र</string>
+    <string name="noise_reduction">नॉइज़ कैंसल</string>
+    <string name="balance">बैलेंस</string>
+    <string name="off">बंद</string>
+
+    <!-- Main: profiles -->
+    <string name="save_current_settings">मौजूदा सेटिंग सहेजें</string>
+    <string name="ph_settings">सेटिंग</string>
+    <string name="save">सहेजें</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="load_profile">लोड करें</string>
+    <string name="rename_profile">नाम बदलें</string>
+    <string name="delete_profile">हटाएं</string>
+    <string name="delete_profile_question">सेटिंग हटाएं?</string>
+    <!-- Prefilled name in the save dialog: "SETTINGS 1", "SETTINGS 2", … -->
+    <string name="default_profile_name">सेटिंग %1$d</string>
+    <string name="enter_settings_name">सेटिंग का नाम डालें</string>
+
+    <!-- Recordings -->
+    <string name="recordings">रिकॉर्डिंग</string>
+    <string name="no_recordings">कोई रिकॉर्डिंग नहीं</string>
+    <!-- RecordingsActivity action bar (menu_main) -->
+    <string name="menu_select">चुनें</string>
+    <string name="menu_cancel">रद्द करें</string>
+    <string name="menu_delete">हटाएं</string>
+    <string name="share_recording">रिकॉर्डिंग शेयर करें</string>
+
+    <!-- Permissions -->
+    <string name="dialog_permission_title">अनुमतियां आवश्यक</string>
+    <string name="rationale_permission">इस सुविधा के काम करने के लिए ऐप को अनुमतियों की ज़रूरत है।</string>
+
+    <!-- Settings screen rows -->
+    <string name="settings_remove_ads">विज्ञापन हटाएं</string>
+    <string name="settings_remove_ads_sub">ऐप के सभी विज्ञापन हटाएं।</string>
+    <string name="settings_language">भाषा</string>
+    <string name="settings_language_sub">वह भाषा चुनें जिसमें आप ऐप इस्तेमाल करना चाहते हैं।</string>
+    <string name="settings_support">ग्राहक सहायता</string>
+    <string name="settings_support_sub">हमें बताएं कि आप क्या बदलाव चाहते हैं, या कौन-सी गड़बड़ियां मिलीं।</string>
+    <string name="settings_rate">हमें रेट करें</string>
+    <string name="settings_rate_sub">क्या आपको यह ऐप पसंद है? कृपया 5 स्टार देकर समर्थन करें।</string>
+    <string name="settings_share">शेयर करें</string>
+    <string name="settings_share_sub">क्या आप यह ऐप अपने दोस्तों के साथ शेयर करना चाहते हैं?</string>
+    <string name="settings_privacy">गोपनीयता नीति</string>
+    <string name="settings_privacy_sub">गोपनीयता नीति पढ़ें।</string>
+    <string name="settings_terms">सेवा की शर्तें</string>
+    <string name="settings_terms_sub">नियम और शर्तें पढ़ें।</string>
+    <string name="settings_version">वर्शन: %1$s</string>
+
+    <!-- Foreground service -->
+    <string name="notif_channel_audio">ऑडियो</string>
+    <string name="notif_listening">सुन रहे हैं…</string>
+    <string name="notif_recording">रिकॉर्ड हो रहा है…</string>
+</resources>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mornify "Go Premium" hero: a dawn wake-up scene (sunrise sky + sun glow + horizon hills).
+     The alarm clock + music-note motif is overlaid in Compose (LocalIapScreen). The bottom
+     fades into #01060F so it melts into the paywall background under the title/features. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="1080dp"
+    android:height="1440dp"
+    android:viewportWidth="1080"
+    android:viewportHeight="1440">
+
+    <!-- Dawn sky gradient (warm peach -> rose -> purple -> deep navy, blends into paywall bg) -->
+    <path android:pathData="M0,0 H1080 V1440 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="540" android:startY="0"
+                android:endX="540" android:endY="1440">
+                <item android:offset="0.0" android:color="#FFB884" />
+                <item android:offset="0.14" android:color="#FF8CA2" />
+                <item android:offset="0.33" android:color="#8A5FB0" />
+                <item android:offset="0.51" android:color="#4B4677" />
+                <item android:offset="0.67" android:color="#1E2A49" />
+                <item android:offset="0.82" android:color="#0B1E3E" />
+                <item android:offset="1.0" android:color="#01060F" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Rising-sun glow -->
+    <path android:pathData="M160,440 a380,380 0 1,0 760,0 a380,380 0 1,0 -760,0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="540" android:centerY="440"
+                android:gradientRadius="380">
+                <item android:offset="0.0" android:color="#FFFDF0D8" />
+                <item android:offset="0.42" android:color="#99FFD590" />
+                <item android:offset="0.74" android:color="#33FF9E6E" />
+                <item android:offset="1.0" android:color="#00FF9E6E" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Back horizon hill -->
+    <path
+        android:fillColor="#1B2545"
+        android:fillAlpha="0.95"
+        android:pathData="M0,930 C 220,850 430,950 620,905 C 800,862 960,940 1080,905 L1080,1440 L0,1440 Z" />
+    <!-- Front horizon hill -->
+    <path
+        android:fillColor="#0C1730"
+        android:pathData="M0,1015 C 250,958 470,1040 700,998 C 880,965 990,1028 1080,1002 L1080,1440 L0,1440 Z" />
+</vector>

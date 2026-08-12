@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Language selection screen (LanguageScreen / LanguageActivity) -->
+    <string name="language_title">Bahasa</string>
+    <string name="apply">Terapkan</string>
+    <string name="search_language_placeholder">Cari bahasa...</string>
+    <string name="selected_section_title">DIPILIH</string>
+    <string name="system_default">Default sistem</string>
+    <string name="all_languages_section_title">SEMUA BAHASA</string>
+
+    <string name="back_content_description">Kembali</string>
+    <string name="search_content_description">Cari</string>
+
+    <!-- Re-engagement / notification copy -->
+    <string name="you_have_unfinished_file">Rekaman Anda sudah menunggu 🎙️</string>
+    <string name="click_to_see_more">Ketuk untuk mendengarkan</string>
+    <string name="noti_title">Izinkan %s mengirim notifikasi?</string>
+    <string name="noti_content">Aktifkan notifikasi agar Anda tidak melewatkan rekaman yang selesai atau alat audio baru.</string>
+    <string name="your_recent_documents">Rekaman Terbaru Anda</string>
+    <string name="new_file_content_notification">Rekaman baru Anda sudah siap!</string>
+    <string name="check_now">Cek Sekarang</string>
+    <string name="full_screen_noti">Kurang terdengar jelas? Perkuat mikrofon Anda sekarang.</string>
+    <string name="full_screen_noti2">Perkuat mikrofon, atur ekualiser, rekam sekali ketuk.</string>
+    <string name="daily_call_open_app_content">Ingin mendengar setiap kata? Perkuat mikrofon Anda sekarang.</string>
+    <string name="open">Buka</string>
+    <string name="notification_description_11">Perkuat Mikrofon Sekarang</string>
+    <string name="clean_files">Mulai Mendengarkan</string>
+
+    <!-- 5 notifications (mockup 2) -->
+    <string-array name="notification_title2">
+        <item>Suara Jernih Sempurna</item>
+        <item>Mikrofon Anda, Diperkuat</item>
+        <item>Ekualiser Siap</item>
+        <item>Rekam Sekali Ketuk</item>
+        <item>Peredam Bising Aktif</item>
+    </string-array>
+    <string-array name="notification_message2">
+        <item>Dengar seisi ruangan, keras dan jernih.</item>
+        <item>Perkuat setiap kata yang Anda ucapkan.</item>
+        <item>Atur suara Anda dalam hitungan detik.</item>
+        <item>Simpan yang Anda dengar, seketika.</item>
+        <item>Redam desis latar saat Anda mendengarkan.</item>
+    </string-array>
+    <string-array name="notification_button2">
+        <item>Dengarkan</item>
+        <item>Perkuat</item>
+        <item>Atur</item>
+        <item>Rekam</item>
+        <item>Buka</item>
+    </string-array>
+
+    <!-- Feature highlights — the 5 bullets rendered by the AAR paywall -->
+    <string name="feature1_text">Rekaman Tanpa Batas</string>
+    <string name="feature2_text">Semua Preset Ekualiser</string>
+    <string name="feature3_text">Penguat Maks &amp; Redam Bising</string>
+    <string name="feature4_text">Dukungan Pelanggan VIP</string>
+    <string name="feature5_text">Pengalaman Bebas Iklan</string>
+
+    <!-- Go Premium paywall (LocalIapScreen) -->
+    <string name="goprem_restore">Pulihkan</string>
+    <string name="goprem_subtitle">Buka semua alat audio\ndan hapus semua iklan</string>
+    <string name="goprem_feat1_title">Rekaman Tanpa Batas</string>
+    <string name="goprem_feat1_desc">Rekam selama yang Anda butuhkan</string>
+    <string name="goprem_feat2_title">Ekualiser Lengkap</string>
+    <string name="goprem_feat2_desc">Semua band dan preset terbuka</string>
+    <string name="goprem_feat3_title">Penguat Maks &amp; Redam Bising</string>
+    <string name="goprem_feat3_desc">Dorong mikrofon lebih jauh, redam desis</string>
+    <string name="goprem_feat4_title">Dukungan Pelanggan VIP</string>
+    <string name="goprem_feat4_desc">Bantuan prioritas kapan pun Anda butuh</string>
+    <string name="goprem_feat5_title">Hapus Iklan</string>
+    <string name="goprem_feat5_desc">Tidak ada banner, tidak ada interstisial, selamanya</string>
+    <string name="goprem_most_popular">PALING POPULER</string>
+    <string name="goprem_plan_name">Premium 1 Minggu</string>
+    <string name="goprem_plan_sub">Akses Tanpa Batas</string>
+    <string name="goprem_continue">Lanjutkan</string>
+    <string name="goprem_footer">Diperpanjang otomatis tiap minggu. Batalkan kapan saja.</string>
+    <string name="goprem_cd_close">Tutup</string>
+</resources>

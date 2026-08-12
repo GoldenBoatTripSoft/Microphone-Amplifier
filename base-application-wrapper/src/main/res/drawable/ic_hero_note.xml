@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Eighth-note motif for the Go Premium hero (tinted teal/white in Compose). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp" android:height="64dp"
+    android:viewportWidth="64" android:viewportHeight="64">
+    <path android:fillColor="#FFFFFF" android:pathData="M8,48 a16,12 0 1,0 32,0 a16,12 0 1,0 -32,0 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M40,49 V11 h6 V49 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M46,10 C 62,14 64,31 53,41 C 60,28 56,18 46,21 Z" />
+</vector>

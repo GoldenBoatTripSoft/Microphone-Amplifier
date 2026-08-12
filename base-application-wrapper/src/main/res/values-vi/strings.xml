@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Language selection screen (LanguageScreen / LanguageActivity) -->
+    <string name="language_title">Ngôn ngữ</string>
+    <string name="apply">Áp dụng</string>
+    <string name="search_language_placeholder">Tìm ngôn ngữ...</string>
+    <string name="selected_section_title">ĐÃ CHỌN</string>
+    <string name="system_default">Mặc định hệ thống</string>
+    <string name="all_languages_section_title">TẤT CẢ NGÔN NGỮ</string>
+
+    <string name="back_content_description">Quay lại</string>
+    <string name="search_content_description">Tìm kiếm</string>
+
+    <!-- Re-engagement / notification copy -->
+    <string name="you_have_unfinished_file">Bản ghi âm của bạn đang chờ 🎙️</string>
+    <string name="click_to_see_more">Chạm để nghe lại</string>
+    <string name="noti_title">Cho phép %s gửi thông báo?</string>
+    <string name="noti_content">Bật thông báo để không bỏ lỡ bản ghi âm vừa hoàn tất hay công cụ âm thanh mới.</string>
+    <string name="your_recent_documents">Bản ghi âm gần đây</string>
+    <string name="new_file_content_notification">Bản ghi âm mới của bạn đã sẵn sàng!</string>
+    <string name="check_now">Xem ngay</string>
+    <string name="full_screen_noti">Nghe không rõ? Tăng âm micrô ngay bây giờ.</string>
+    <string name="full_screen_noti2">Khuếch đại micrô, chỉnh âm và ghi âm chỉ với một chạm.</string>
+    <string name="daily_call_open_app_content">Muốn nghe rõ từng lời? Tăng âm micrô ngay bây giờ.</string>
+    <string name="open">Mở</string>
+    <string name="notification_description_11">Tăng âm micrô ngay</string>
+    <string name="clean_files">Bắt đầu nghe</string>
+
+    <!-- 5 notifications (mockup 2) -->
+    <string-array name="notification_title2">
+        <item>Âm thanh trong trẻo</item>
+        <item>Micrô được khuếch đại</item>
+        <item>Bộ chỉnh âm sẵn sàng</item>
+        <item>Ghi âm chỉ một chạm</item>
+        <item>Đã bật khử ồn</item>
+    </string-array>
+    <string-array name="notification_message2">
+        <item>Nghe rõ cả căn phòng, to và rõ.</item>
+        <item>Tăng âm từng lời bạn nói.</item>
+        <item>Tinh chỉnh âm thanh trong vài giây.</item>
+        <item>Lưu lại ngay điều bạn nghe được.</item>
+        <item>Cắt tiếng ồn nền khi bạn đang nghe.</item>
+    </string-array>
+    <string-array name="notification_button2">
+        <item>Nghe</item>
+        <item>Tăng âm</item>
+        <item>Chỉnh âm</item>
+        <item>Ghi âm</item>
+        <item>Mở</item>
+    </string-array>
+
+    <!-- Feature highlights — the 5 bullets rendered by the AAR paywall (base_iap FullScreenActivity) -->
+    <string name="feature1_text">Ghi âm không giới hạn</string>
+    <string name="feature2_text">Đầy đủ cài đặt chỉnh âm</string>
+    <string name="feature3_text">Tăng âm tối đa &amp; khử ồn</string>
+    <string name="feature4_text">Hỗ trợ khách hàng VIP</string>
+    <string name="feature5_text">Trải nghiệm không quảng cáo</string>
+
+    <!-- Go Premium paywall (LocalIapScreen) -->
+    <string name="goprem_restore">Khôi phục</string>
+    <string name="goprem_subtitle">Mở khóa mọi công cụ âm thanh\nvà xóa toàn bộ quảng cáo</string>
+    <string name="goprem_feat1_title">Ghi âm không giới hạn</string>
+    <string name="goprem_feat1_desc">Ghi âm lâu tùy theo bạn cần</string>
+    <string name="goprem_feat2_title">Bộ chỉnh âm đầy đủ</string>
+    <string name="goprem_feat2_desc">Mở khóa mọi dải tần và cài đặt sẵn</string>
+    <string name="goprem_feat3_title">Tăng âm tối đa &amp; khử ồn</string>
+    <string name="goprem_feat3_desc">Đẩy micrô mạnh hơn, cắt tiếng rít</string>
+    <string name="goprem_feat4_title">Hỗ trợ khách hàng VIP</string>
+    <string name="goprem_feat4_desc">Được ưu tiên hỗ trợ bất cứ khi nào bạn cần</string>
+    <string name="goprem_feat5_title">Xóa quảng cáo</string>
+    <string name="goprem_feat5_desc">Không banner, không quảng cáo xen kẽ, mãi mãi</string>
+    <string name="goprem_most_popular">PHỔ BIẾN NHẤT</string>
+    <string name="goprem_plan_name">Premium 1 tuần</string>
+    <string name="goprem_plan_sub">Truy cập không giới hạn</string>
+    <string name="goprem_continue">Tiếp tục</string>
+    <string name="goprem_footer">Tự động gia hạn hằng tuần. Hủy bất cứ lúc nào.</string>
+    <string name="goprem_cd_close">Đóng</string>
+</resources>

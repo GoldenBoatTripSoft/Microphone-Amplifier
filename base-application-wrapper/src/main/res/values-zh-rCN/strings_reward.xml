@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reward_gate_close">关闭</string>
+    <string name="reward_gate_count">免费使用：%1$d/%2$d</string>
+    <string name="reward_gate_premium">升级 Premium</string>
+    <string name="reward_gate_sub">观看短视频即可免费使用此功能一次，或升级 Premium 畅享无限次使用。</string>
+    <string name="reward_gate_title">免费使用？</string>
+    <string name="reward_gate_used_today">已用完</string>
+    <string name="reward_gate_watch">观看视频</string>
+</resources>

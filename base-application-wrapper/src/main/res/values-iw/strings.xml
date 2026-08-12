@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Language selection screen (LanguageScreen / LanguageActivity) -->
+    <string name="language_title">שפה</string>
+    <string name="apply">החל</string>
+    <string name="search_language_placeholder">חיפוש שפה...</string>
+    <string name="selected_section_title">נבחרה</string>
+    <string name="system_default">ברירת המחדל של המערכת</string>
+    <string name="all_languages_section_title">כל השפות</string>
+
+    <string name="back_content_description">חזרה</string>
+    <string name="search_content_description">חיפוש</string>
+
+    <!-- Re-engagement / notification copy. Consumed by BaseLibApplication's getNotification*/getNoti*
+         overrides, which is why none of it may be deleted even when a given notification is dormant. -->
+    <string name="you_have_unfinished_file">ההקלטה שלכם מחכה 🎙️</string>
+    <string name="click_to_see_more">הקישו כדי להאזין</string>
+    <string name="noti_title">לאשר ל-%s לשלוח התראות?</string>
+    <string name="noti_content">הפעילו התראות כדי לא לפספס הקלטה שהסתיימה או כלי אודיו חדש.</string>
+    <string name="your_recent_documents">ההקלטות האחרונות שלכם</string>
+    <string name="new_file_content_notification">ההקלטה החדשה שלכם מוכנה!</string>
+    <string name="check_now">בדקו עכשיו</string>
+    <string name="full_screen_noti">לא שומעים טוב? הגבירו עכשיו את המיקרופון.</string>
+    <string name="full_screen_noti2">הגבירו את המיקרופון, כווננו את האקולייזר והקליטו בהקשה אחת.</string>
+    <string name="daily_call_open_app_content">רוצים לשמוע כל מילה? הגבירו עכשיו את המיקרופון.</string>
+    <string name="open">פתיחה</string>
+    <string name="notification_description_11">הגבירו עכשיו את המיקרופון</string>
+    <string name="clean_files">התחילו להאזין</string>
+
+    <!-- 5 notifications (mockup 2) -->
+    <string-array name="notification_title2">
+        <item>צליל צלול לחלוטין</item>
+        <item>המיקרופון שלכם, מוגבר</item>
+        <item>האקולייזר מוכן</item>
+        <item>הקלטה בהקשה אחת</item>
+        <item>ביטול רעש פעיל</item>
+    </string-array>
+    <string-array name="notification_message2">
+        <item>שמעו את כל החדר, חזק וברור.</item>
+        <item>הגבירו כל מילה שאתם אומרים.</item>
+        <item>עצבו את הצליל שלכם תוך שניות.</item>
+        <item>שמרו מיד את מה שאתם שומעים.</item>
+        <item>חתכו את רעש הרקע בזמן ההאזנה.</item>
+    </string-array>
+    <string-array name="notification_button2">
+        <item>האזנה</item>
+        <item>הגברה</item>
+        <item>כוונון</item>
+        <item>הקלטה</item>
+        <item>פתיחה</item>
+    </string-array>
+
+    <!-- Feature highlights — the 5 bullets rendered by the AAR paywall (base_iap FullScreenActivity),
+         which is what LibPaywall.open() shows. Fed through BaseLibApplication.getFeatureNTextRes /
+         getFeatureNIconRes. These are USER-VISIBLE: keep them about this app (mic amplifier), not
+         whichever app the wrapper was last skinned for. -->
+    <string name="feature1_text">הקלטות ללא הגבלה</string>
+    <string name="feature2_text">כל ערכות האקולייזר</string>
+    <string name="feature3_text">הגברה מרבית וביטול רעש</string>
+    <string name="feature4_text">תמיכת לקוחות VIP</string>
+    <string name="feature5_text">חוויה נטולת פרסומות</string>
+
+    <!-- Go Premium paywall (LocalIapScreen) — the wrapper's own fallback paywall, shown when the AAR
+         one fails to launch. Same product, so the bullets mirror the feature*_text set above. -->
+    <string name="goprem_restore">שחזור</string>
+    <string name="goprem_subtitle">פתחו כל כלי אודיו\nוהסירו את כל הפרסומות</string>
+    <string name="goprem_feat1_title">הקלטות ללא הגבלה</string>
+    <string name="goprem_feat1_desc">הקליטו כמה זמן שתצטרכו</string>
+    <string name="goprem_feat2_title">אקולייזר מלא</string>
+    <string name="goprem_feat2_desc">כל התדרים והערכות פתוחים</string>
+    <string name="goprem_feat3_title">הגברה מרבית וביטול רעש</string>
+    <string name="goprem_feat3_desc">דחפו את המיקרופון רחוק יותר, חתכו את הרעש</string>
+    <string name="goprem_feat4_title">תמיכת לקוחות VIP</string>
+    <string name="goprem_feat4_desc">עזרה בעדיפות בכל עת שתצטרכו</string>
+    <string name="goprem_feat5_title">הסרת פרסומות</string>
+    <string name="goprem_feat5_desc">בלי באנרים, בלי מודעות מעבר, אף פעם</string>
+    <string name="goprem_most_popular">הכי פופולרי</string>
+    <string name="goprem_plan_name">Premium לשבוע</string>
+    <string name="goprem_plan_sub">גישה ללא הגבלה</string>
+    <string name="goprem_continue">המשך</string>
+    <string name="goprem_footer">מתחדש אוטומטית מדי שבוע. ניתן לבטל בכל עת.</string>
+    <string name="goprem_cd_close">סגירה</string>
+</resources>

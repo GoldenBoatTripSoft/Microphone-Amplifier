@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permission set mirrors the sample: mic capture, a mic-typed foreground service so the
+         amplifier keeps running, and Bluetooth/wired routing for the HEADSET/BLUETOOTH mic sources. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission
+        android:name="android.permission.BLUETOOTH"
+        android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <uses-feature
+        android:name="android.hardware.microphone"
+        android:required="true" />
+    <!-- The sample declares portrait-only at the manifest level too. -->
+    <uses-feature
+        android:name="android.hardware.screen.portrait"
+        android:required="false" />
+
+    <application
+        android:name=".App"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_mic_amplifier"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_mic_amplifier"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme"
+        tools:replace="android:name,android:allowBackup,android:theme,android:fullBackupContent,android:dataExtractionRules,android:icon,android:roundIcon">
+
+        <!-- The amplifier screen. PORTRAIT-locked; no auto-rotation anywhere in this app. -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Saved recordings. The sample gives this AppTheme2 (DarkActionBar with a BLACK
+             colorPrimary) and labels it @string/recordings, so its action bar reads "RECORDINGS". -->
+        <activity
+            android:name=".RecordingsActivity"
+            android:configChanges="orientation|screenSize"
+            android:exported="false"
+            android:label="@string/recordings"
+            android:parentActivityName=".MainActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme2">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value="com.ronasoftstudios.earmaxfxpro.MainActivity" />
+        </activity>
+
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/SettingsActivityTheme" />
+
+        <!-- Keeps capture alive while the user leaves the screen. -->
+        <service
+            android:name=".AudioService"
+            android:exported="false"
+            android:foregroundServiceType="microphone" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <service
+            android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"
+            android:enabled="false"
+            android:exported="false">
+            <meta-data
+                android:name="autoStoreLocales"
+                android:value="true" />
+        </service>
+
+        <!-- ================= base-application AAR manifest clean-up =================
+             The ads AAR (pulled in transitively by :base-application-wrapper) ships a manifest built
+             for the vendor's PDF-reader template. Two parts of it must not reach this app.
+
+             1. Its own LAUNCHER splash. Left alone the app shows up TWICE in the launcher, with the
+                AAR's funnel as one of the entries. This app's entry point is MainActivity.
+                Keeping it removed also means the AAR's Splash -> Language -> Home funnel never runs,
+                so open_splash / inter_splash / native_language stay dormant (they are still declared:
+                the AAR reads those key strings directly, and open_splash doubles as the resume-ad
+                unit, which DOES serve — see BaseLibApplication.getResumeAdId). Dropping this
+                `tools:node="remove"` is the one-line change that turns the funnel back on. -->
+        <activity
+            android:name="com.brian.base_application.start.SplashActivity"
+            tools:node="remove" />
+
+        <!--  2. ~20 <activity-alias> entries that register the app as a VIEW/EDIT handler for
+                 pdf / doc / xls / ppt. A microphone amplifier must not advertise itself as an Office
+                 suite, and every one of them targets the removed SplashActivity anyway (an alias
+                 whose targetActivity is gone fails to install). -->
+        <activity-alias android:name="com.brian.base_application.PdfAlias" tools:node="remove" />
+        <activity-alias android:name="com.brian.base_application.PdfReaderAlias" tools:node="remove" />
+        <activity-alias android:name="com.brian.base_application.EditPdfAlias" tools:node="remove" />
+        <activity-alias android:name="com.brian.base_application.DocReaderAlias" tools:node="remove" />
+        <activity-alias android:name="com.brian.base_application.DocPdfAlias" tools:node="remove" />
+        <activity-alias android:name="com.brian.base_application.PdfDocAlias" tools:node="remove" />
+        <activity-alias android:name="com.brian.base_application.DocSmartEditorAlias" tools:node="remove" />
+        <activity-alias android:name="com.brian.base_application.XlsmFileHandler" tools:node="remove" />
+        <activity-alias android:name="com.brian.base_application.ExcelReaderAlias" tools:node="remove" />
+        <activity-alias android:name="com.brian.base_application.PdfExcelAlias" tools:node="remove" />
+        <activity-alias android:name="com.brian.base_application.ExcelSmartEditorAlias" tools:node="remove" />
+        <activity-alias android:name="com.brian.base_application.PptReaderAlias" tools:node="remove" />
+        <activity-alias android:name="com.brian.base_application.PptPdfAlias" tools:node="remove" />
+        <activity-alias android:name="com.brian.base_application.PdfPptAlias" tools:node="remove" />
+        <activity-alias android:name="com.brian.base_application.PptSmartEditorAlias" tools:node="remove" />
+        <activity-alias android:name="com.brian.base_application.PdfToImagesAlias" tools:node="remove" />
+        <activity-alias android:name="com.brian.base_application.PdfToLongImages" tools:node="remove" />
+        <activity-alias android:name="com.brian.base_application.PdfToWordAlias" tools:node="remove" />
+
+        <!-- Same reasoning: the AAR's uninstall-survey screen is exported with its own intent filter
+             and has nothing to do with this app. -->
+        <activity
+            android:name="com.brian.base_application.uninstall.UninstallActivity"
+            tools:node="remove" />
+    </application>
+
+</manifest>

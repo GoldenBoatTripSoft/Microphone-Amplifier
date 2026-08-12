@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Alarm-clock motif for the Go Premium hero (white, teal hands). Overlaid in LocalIapScreen. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp" android:height="120dp"
+    android:viewportWidth="120" android:viewportHeight="120">
+    <!-- bells -->
+    <path android:fillColor="#FFFFFF" android:pathData="M16,30 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M68,30 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z" />
+    <!-- top knob -->
+    <path android:fillColor="#FFFFFF" android:pathData="M54,9 h12 a5,5 0 0 1 5,5 v3 a5,5 0 0 1 -5,5 h-12 a5,5 0 0 1 -5,-5 v-3 a5,5 0 0 1 5,-5 Z" />
+    <!-- legs -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="8" android:strokeLineCap="round" android:pathData="M44,98 L32,112" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="8" android:strokeLineCap="round" android:pathData="M76,98 L88,112" />
+    <!-- body ring -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="8" android:fillColor="#14FFFFFF"
+        android:pathData="M18,66 a42,42 0 1,0 84,0 a42,42 0 1,0 -84,0 Z" />
+    <!-- hands -->
+    <path android:strokeColor="#24D0B2" android:strokeWidth="7" android:strokeLineCap="round" android:pathData="M60,66 L60,42" />
+    <path android:strokeColor="#24D0B2" android:strokeWidth="7" android:strokeLineCap="round" android:pathData="M60,66 L80,74" />
+    <path android:fillColor="#24D0B2" android:pathData="M55,66 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 Z" />
+</vector>

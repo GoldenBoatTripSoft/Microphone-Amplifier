@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Every slider in the app looks identical (measured off the sample's screenshots):
+         7dp #21272B track, red fill, 32dp white circular thumb. The equalizer bands reuse this
+         via a -90° rotation. thumbOffset 0 keeps the thumb centred on its value the way the
+         sample's does. -->
+    <style name="MicAmp.SeekBar" parent="Widget.AppCompat.SeekBar">
+        <item name="android:progressDrawable">@drawable/seekbar_track</item>
+        <item name="android:thumb">@drawable/seekbar_thumb</item>
+        <item name="android:splitTrack">false</item>
+        <item name="android:thumbOffset">0dp</item>
+        <item name="android:maxHeight">7dp</item>
+        <item name="android:minHeight">7dp</item>
+    </style>
+
+    <!-- Balance is the one slider with NO red fill: scanning the sample at y=1778 shows plain
+         #21272B on BOTH sides of the thumb. Using the normal style would paint the left half red. -->
+    <style name="MicAmp.SeekBar.Balance" parent="MicAmp.SeekBar">
+        <item name="android:progressDrawable">@drawable/seekbar_track_nofill</item>
+    </style>
+
+    <!-- ==== Block UI (MainActivity) ==================================================
+         Every group on the amplifier screen is built from the same three pieces — Block > Header
+         (Icon + Label + trailing control) > body — so the screen reads as a set of zones instead of
+         one column. Defining them as styles rather than repeating attributes is what keeps the
+         repetition honest: a spacing or type change lands on all six blocks at once. -->
+
+    <!-- parent="" is required, not cosmetic: a dotted style name implicitly inherits from its
+         prefix, so "MicAmp.Block" would look for a style called "MicAmp" and fail to link. The
+         MicAmp.Block.* children below DO want that implicit inheritance and so declare no parent. -->
+    <style name="MicAmp.Block" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:background">@drawable/bg_block</item>
+        <item name="android:padding">@dimen/space_block_padding</item>
+    </style>
+
+    <style name="MicAmp.Block.Header">
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:background">@null</item>
+        <item name="android:padding">0dp</item>
+        <!-- Tall enough that the switch parked at the end of the row keeps a 48dp target. -->
+        <item name="android:minHeight">48dp</item>
+    </style>
+
+    <style name="MicAmp.Block.Icon">
+        <item name="android:layout_width">@dimen/section_icon</item>
+        <item name="android:layout_height">@dimen/section_icon</item>
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:background">@null</item>
+        <item name="android:padding">0dp</item>
+        <item name="android:scaleType">fitCenter</item>
+    </style>
+
+    <!-- 15sp + letterSpacing, not the sample's 22sp textAppearanceLarge: at 22sp the six labels
+         competed with the LISTEN/RECORD buttons for attention. Uppercase + tracking keeps them
+         legible as *labels* while letting the controls be the loudest thing in each block. -->
+    <style name="MicAmp.Block.Label">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:layout_marginStart">10dp</item>
+        <item name="android:background">@null</item>
+        <item name="android:padding">0dp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.06</item>
+    </style>
+
+    <!-- Trailing read-out on a header row (currently only BOOST's percentage). -->
+    <style name="MicAmp.Block.Value">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:background">@null</item>
+        <item name="android:padding">0dp</item>
+        <item name="android:textColor">@color/brandColor</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="MicAmp.IconButton" parent="">
+        <item name="android:layout_width">@dimen/icon_button</item>
+        <item name="android:layout_height">@dimen/icon_button</item>
+        <item name="android:background">@drawable/bg_icon_button</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:scaleType">fitCenter</item>
+    </style>
+
+    <style name="MicAmp.Block.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">52dp</item>
+        <item name="android:background">@drawable/selector_btn_save_settings</item>
+        <item name="android:padding">0dp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textColor">@color/btn_block_text</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:letterSpacing">0.04</item>
+    </style>
+</resources>

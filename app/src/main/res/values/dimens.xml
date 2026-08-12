@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dimensions decoded from the sample's compiled layouts (complex dimension words -> dp). -->
+<resources>
+    <!-- dimen/spinner_height = 0x3401 -> 52dp -->
+    <dimen name="spinner_height">52dp</dimen>
+    <!-- layout_equalizer_bands height = 0xf001 -> 240dp -->
+    <dimen name="equalizer_bands_height">240dp</dimen>
+    <!-- listen/record pill radius + stroke (background_recorder) -->
+    <dimen name="recorder_radius">30dp</dimen>
+    <dimen name="recorder_stroke">4dp</dimen>
+
+    <!-- ==== Block-UI spacing scale (MainActivity) ====
+         One 4dp-based scale for the whole screen, so every gap is a multiple of the same unit
+         instead of the sample's ad-hoc 3/5/7/10/13/17/22dp values. -->
+    <dimen name="block_radius">18dp</dimen>
+    <dimen name="space_gutter">16dp</dimen>
+    <dimen name="space_block_gap">12dp</dimen>
+    <dimen name="space_block_padding">16dp</dimen>
+    <dimen name="space_inline">8dp</dimen>
+
+    <!-- 48dp is the Android minimum touch target; the icon-only crown/files buttons sit exactly on
+         it, and the 8dp gap rule is satisfied by them being at opposite ends of the row. -->
+    <dimen name="icon_button">48dp</dimen>
+    <dimen name="section_icon">22dp</dimen>
+</resources>

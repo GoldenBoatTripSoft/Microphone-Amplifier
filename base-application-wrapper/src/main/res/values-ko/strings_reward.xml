@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reward_gate_close">닫기</string>
+    <string name="reward_gate_count">무료 사용: %1$d/%2$d</string>
+    <string name="reward_gate_premium">프리미엄 이용하기</string>
+    <string name="reward_gate_sub">짧은 영상을 시청하면 이 기능을 한 번 무료로 사용할 수 있어요. 무제한으로 사용하려면 Premium으로 업그레이드하세요.</string>
+    <string name="reward_gate_title">무료로 사용할까요?</string>
+    <string name="reward_gate_used_today">사용 완료</string>
+    <string name="reward_gate_watch">동영상 시청</string>
+</resources>

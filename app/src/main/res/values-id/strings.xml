@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main: transport -->
+    <string name="listen">Dengarkan</string>
+    <string name="pause">Berhenti</string>
+    <string name="record">Rekam</string>
+
+    <!-- Main: sections -->
+    <string name="microphone">Mikrofon</string>
+    <string name="phone_mic">Mikrofon ponsel</string>
+    <string name="headset_mic">Mikrofon headset</string>
+    <string name="bluetooth_mic">Mikrofon Bluetooth</string>
+    <string name="boost">Penguat</string>
+    <string name="equalizer">Ekualiser</string>
+    <string name="noise_reduction">Redam Bising</string>
+    <string name="balance">Keseimbangan</string>
+    <string name="off">MATI</string>
+
+    <!-- Main: profiles -->
+    <string name="save_current_settings">Simpan Pengaturan Saat Ini</string>
+    <string name="ph_settings">Setelan</string>
+    <string name="save">Simpan</string>
+    <string name="cancel">BATAL</string>
+    <string name="load_profile">MUAT</string>
+    <string name="rename_profile">GANTI NAMA</string>
+    <string name="delete_profile">HAPUS</string>
+    <string name="delete_profile_question">Hapus Pengaturan?</string>
+    <!-- Prefilled name in the save dialog: "PENGATURAN 1", "PENGATURAN 2", … -->
+    <string name="default_profile_name">PENGATURAN %1$d</string>
+    <string name="enter_settings_name">Masukkan nama Pengaturan</string>
+
+    <!-- Recordings -->
+    <string name="recordings">REKAMAN</string>
+    <string name="no_recordings">TIDAK ADA REKAMAN</string>
+    <!-- RecordingsActivity action bar (menu_main) -->
+    <string name="menu_select">Pilih</string>
+    <string name="menu_cancel">Batal</string>
+    <string name="menu_delete">Hapus</string>
+    <string name="share_recording">Bagikan rekaman</string>
+
+    <!-- Permissions -->
+    <string name="dialog_permission_title">Izin Diperlukan</string>
+    <string name="rationale_permission">Aplikasi memerlukan izin agar fitur ini berfungsi.</string>
+
+    <!-- Settings screen rows -->
+    <string name="settings_remove_ads">Hapus Iklan</string>
+    <string name="settings_remove_ads_sub">Hapus semua iklan di dalam aplikasi.</string>
+    <string name="settings_language">Bahasa</string>
+    <string name="settings_language_sub">Pilih bahasa yang ingin Anda gunakan di aplikasi.</string>
+    <string name="settings_support">Dukungan Pelanggan</string>
+    <string name="settings_support_sub">Beri tahu kami perubahan yang Anda inginkan atau bug yang Anda temukan.</string>
+    <string name="settings_rate">Beri Rating</string>
+    <string name="settings_rate_sub">Suka dengan aplikasi ini? Dukung dengan 5 bintang.</string>
+    <string name="settings_share">Bagikan</string>
+    <string name="settings_share_sub">Ingin membagikan aplikasi ini ke teman Anda?</string>
+    <string name="settings_privacy">Kebijakan Privasi</string>
+    <string name="settings_privacy_sub">Baca Kebijakan Privasi.</string>
+    <string name="settings_terms">Persyaratan Layanan</string>
+    <string name="settings_terms_sub">Baca Syarat dan Ketentuan.</string>
+    <string name="settings_version">Versi: %1$s</string>
+
+    <!-- Foreground service -->
+    <string name="notif_channel_audio">Audio</string>
+    <string name="notif_listening">Mendengarkan…</string>
+    <string name="notif_recording">Merekam…</string>
+</resources>

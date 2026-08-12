@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  In-list native ad row (no media) — used by both lists that inject natives: the saved-profile chips on
+  MainActivity (key native_home) and the recordings list (key native_files).
+
+  Every card in both lists is tappable and carries buttons/menus right at its edges (LOAD/RENAME/DELETE
+  on a profile chip; play/share/delete on a recording), so the ad is fenced off by a 24dp gap above and
+  below to keep a scroll-and-tap from landing on the creative.
+
+  The row root is what gets collapsed when there is no ad to show (failed load, premium user, or an
+  empty unit id in the ship-dark config) — that way the mis-click spacers disappear with it instead of
+  leaving a 48dp hole in the list.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/nativeAdRow"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="24dp" />
+
+    <FrameLayout
+        android:id="@+id/nativeAdContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="24dp" />
+</LinearLayout>

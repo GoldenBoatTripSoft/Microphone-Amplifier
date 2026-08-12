@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Themes transcribed 1:1 from the sample APK. Note: `aapt2 dump resources` prints style bodies,
+     whereas plain `aapt dump` with the values flag only prints the spec lines. -->
+<resources>
+
+    <!--
+      Sample: style/AppTheme, parent=Theme.AppCompat.NoActionBar
+        android:windowBackground   = @color/deepAshColor
+        android:popupBackground    = @android:color/black
+        android:statusBarColor     = @color/deepAshColor
+        android:navigationBarColor = @color/deepAshColor
+        colorAccent                = @color/brandColor
+        colorPrimary               = @color/brandColor
+        colorPrimaryDark           = @color/deepAshColor
+        fontFamily                 = @font/bahnschrift   <- the condensed face seen in every capture
+        popupMenuBackground        = @color/deepAshColor
+      Applied on <application>, so MainActivity gets it.
+    -->
+    <style name="AppTheme" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/deepAshColor</item>
+        <item name="android:popupBackground">@android:color/black</item>
+        <item name="android:statusBarColor">@color/deepAshColor</item>
+        <item name="android:navigationBarColor">@color/deepAshColor</item>
+        <item name="colorAccent">@color/brandColor</item>
+        <item name="colorPrimary">@color/brandColor</item>
+        <item name="colorPrimaryDark">@color/deepAshColor</item>
+        <item name="android:fontFamily">@font/bahnschrift</item>
+        <item name="fontFamily">@font/bahnschrift</item>
+        <item name="popupMenuBackground">@color/deepAshColor</item>
+    </style>
+
+    <!--
+      Sample: style/AppTheme2, parent=Theme.AppCompat.Light.DarkActionBar
+        colorPrimary = @color/deepAshColor  <- why the RECORDINGS action bar is black, not red
+        colorAccent  = @color/brandColor
+      Used by RecordingsActivity (android:theme in the sample manifest).
+
+      `aapt2 dump resources` shows this style has exactly 5 items and sets **no fontFamily** — so the
+      RECORDINGS toolbar title and every row's duration/date render in the platform font, NOT the
+      condensed @font/bahnschrift that AppTheme applies to MainActivity. Setting bahnschrift here
+      shrank the title to 70px (sample: 76) and dateView to 205px wide (sample: 228). The screen's
+      black comes from layout_recordings' own background, which is why the sample can leave
+      windowBackground on the Light parent.
+    -->
+    <style name="AppTheme2" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="android:navigationBarColor">@color/material_blue_grey_950</item>
+        <item name="colorAccent">@color/brandColor</item>
+        <item name="colorPrimary">@color/deepAshColor</item>
+        <item name="colorPrimaryDark">@color/deepAshColor</item>
+        <item name="android:windowBackground">@color/deepAshColor</item>
+    </style>
+
+    <!--
+      Sample: style/SwitchTheme, parent=Theme.AppCompat.NoActionBar, colorAccent=@color/brandColor.
+      Applied via android:theme on each SwitchMaterial so the checked track/thumb is red.
+    -->
+    <style name="SwitchTheme" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:navigationBarColor">@color/deepAshColor</item>
+        <item name="colorAccent">@color/brandColor</item>
+        <item name="colorPrimary">@color/deepAshColor</item>
+        <item name="colorPrimaryDark">@color/deepAshColor</item>
+    </style>
+
+    <!-- Settings screen: red toolbar (colorPrimary=red, as the sample's PHSettingsActivity renders). -->
+    <style name="SettingsActivityTheme" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/deepAshColor</item>
+        <item name="android:statusBarColor">@color/brandColor</item>
+        <item name="android:navigationBarColor">@color/deepAshColor</item>
+        <item name="colorAccent">@color/brandColor</item>
+        <item name="colorPrimary">@color/brandColor</item>
+        <item name="colorPrimaryDark">@color/brandColor</item>
+        <item name="android:fontFamily">@font/bahnschrift</item>
+        <item name="fontFamily">@font/bahnschrift</item>
+    </style>
+
+    <!-- Save/rename profile dialog: no panel background, red buttons + red EditText underline
+         (matches shots/18_save_dialog.png — the dialog floats with no visible surface). -->
+    <style name="Theme.MicAmp.Dialog" parent="Theme.AppCompat.Dialog.Alert">
+        <!-- Tint the panel away rather than replacing windowBackground with a flat transparent
+             colour. AppCompat's abc_dialog_material_background is a 9-patch, and the window takes
+             both its padding and the standard alert width from it; swapping in a ColorDrawable lost
+             them, so the dialog ballooned to 1026px where the sample measures 810px of content
+             inside a 900px window. -->
+        <item name="colorBackgroundFloating">@android:color/transparent</item>
+        <item name="android:colorBackgroundFloating">@android:color/transparent</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="colorAccent">@color/brandColor</item>
+        <item name="android:textColorPrimary">@color/white</item>
+        <item name="android:fontFamily">@font/bahnschrift</item>
+        <item name="fontFamily">@font/bahnschrift</item>
+        <item name="buttonBarPositiveButtonStyle">@style/MicAmp.DialogButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/MicAmp.DialogButton</item>
+    </style>
+
+    <!--
+      Same dialog, but with the panel painted back in.
+
+      Theme.MicAmp.Dialog above is transparent ON PURPOSE, and that is correct for the save/rename
+      dialogs: their body is layout_dialog.xml, whose root RelativeLayout paints deepAshColor itself,
+      so the panel is really there — it just happens to be the same black as the screen behind it.
+
+      A plain AlertDialog (setTitle/setMessage + buttons, no custom view) paints nothing, so with a
+      transparent panel its text renders straight onto the live amplifier UI: the permission rationale
+      landed across the EQUALIZER row and its spinner, and "Delete Settings?" across the BALANCE
+      slider. Use this variant for those — same red buttons, same font, opaque surface.
+    -->
+    <style name="Theme.MicAmp.Dialog.Solid" parent="Theme.MicAmp.Dialog">
+        <item name="colorBackgroundFloating">@color/deepAshColor</item>
+        <item name="android:colorBackgroundFloating">@color/deepAshColor</item>
+    </style>
+
+    <style name="MicAmp.DialogButton" parent="Widget.AppCompat.Button.ButtonBar.AlertDialog">
+        <item name="android:textColor">@color/brandColor</item>
+    </style>
+</resources>

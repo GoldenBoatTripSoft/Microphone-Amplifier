@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Language selection screen (LanguageScreen / LanguageActivity) -->
+    <string name="language_title">언어</string>
+    <string name="apply">적용</string>
+    <string name="search_language_placeholder">언어 검색...</string>
+    <string name="selected_section_title">선택됨</string>
+    <string name="system_default">시스템 기본값</string>
+    <string name="all_languages_section_title">모든 언어</string>
+
+    <string name="back_content_description">뒤로</string>
+    <string name="search_content_description">검색</string>
+
+    <!-- Re-engagement / notification copy -->
+    <string name="you_have_unfinished_file">녹음이 기다리고 있어요 🎙️</string>
+    <string name="click_to_see_more">탭하여 다시 듣기</string>
+    <string name="noti_title">%s의 알림을 허용할까요?</string>
+    <string name="noti_content">알림을 켜면 완료된 녹음이나 새로운 오디오 기능을 놓치지 않아요.</string>
+    <string name="your_recent_documents">최근 녹음</string>
+    <string name="new_file_content_notification">새 녹음이 준비됐어요!</string>
+    <string name="check_now">지금 확인</string>
+    <string name="full_screen_noti">잘 안 들리나요? 지금 마이크를 증폭하세요.</string>
+    <string name="full_screen_noti2">마이크를 키우고 이퀄라이저를 맞춰 한 번에 녹음하세요.</string>
+    <string name="daily_call_open_app_content">모든 말을 또렷이 듣고 싶나요? 지금 마이크 소리를 키우세요.</string>
+    <string name="open">열기</string>
+    <string name="notification_description_11">지금 마이크 증폭하기</string>
+    <string name="clean_files">듣기 시작</string>
+
+    <!-- 5 notifications (mockup 2) -->
+    <string-array name="notification_title2">
+        <item>선명한 소리</item>
+        <item>증폭된 내 마이크</item>
+        <item>이퀄라이저 준비 완료</item>
+        <item>한 번에 녹음</item>
+        <item>노이즈 제거 켜짐</item>
+    </string-array>
+    <string-array name="notification_message2">
+        <item>방 안 소리를 크고 선명하게 들어보세요.</item>
+        <item>말하는 모든 소리를 증폭하세요.</item>
+        <item>몇 초 만에 소리를 다듬어 보세요.</item>
+        <item>들리는 소리를 바로 저장하세요.</item>
+        <item>들으면서 배경 잡음을 줄이세요.</item>
+    </string-array>
+    <string-array name="notification_button2">
+        <item>듣기</item>
+        <item>증폭</item>
+        <item>조절</item>
+        <item>녹음</item>
+        <item>열기</item>
+    </string-array>
+
+    <!-- Feature highlights (shared) -->
+    <string name="feature1_text">무제한 녹음</string>
+    <string name="feature2_text">전체 이퀄라이저 프리셋</string>
+    <string name="feature3_text">최대 증폭 &amp; 노이즈 제거</string>
+    <string name="feature4_text">VIP 고객 지원</string>
+    <string name="feature5_text">광고 없는 경험</string>
+
+    <!-- Go Premium paywall (LocalIapScreen) -->
+    <string name="goprem_restore">복원</string>
+    <string name="goprem_subtitle">모든 오디오 기능을 잠금 해제하고\n광고를 모두 제거하세요</string>
+    <string name="goprem_feat1_title">무제한 녹음</string>
+    <string name="goprem_feat1_desc">필요한 만큼 오래 녹음하세요</string>
+    <string name="goprem_feat2_title">전체 이퀄라이저</string>
+    <string name="goprem_feat2_desc">모든 밴드와 프리셋 잠금 해제</string>
+    <string name="goprem_feat3_title">최대 증폭 &amp; 노이즈 제거</string>
+    <string name="goprem_feat3_desc">마이크는 더 강하게, 잡음은 줄이세요</string>
+    <string name="goprem_feat4_title">VIP 고객 지원</string>
+    <string name="goprem_feat4_desc">필요할 때 언제든 우선 지원해 드립니다</string>
+    <string name="goprem_feat5_title">광고 제거</string>
+    <string name="goprem_feat5_desc">배너도 전면 광고도 영원히 없습니다</string>
+    <string name="goprem_most_popular">가장 인기 있음</string>
+    <string name="goprem_plan_name">1주 프리미엄</string>
+    <string name="goprem_plan_sub">무제한 이용</string>
+    <string name="goprem_continue">계속</string>
+    <string name="goprem_footer">매주 자동 갱신됩니다. 언제든지 취소할 수 있습니다.</string>
+    <string name="goprem_cd_close">닫기</string>
+</resources>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main: transport -->
+    <string name="listen">Escuchar</string>
+    <!-- The listen button's ACTIVE label. The sample really does key this off string/pause. -->
+    <string name="pause">Detener</string>
+    <string name="record">Grabar</string>
+
+    <!-- Main: sections -->
+    <string name="microphone">Micrófono</string>
+    <string name="phone_mic">Micro del móvil</string>
+    <string name="headset_mic">Micro de auriculares</string>
+    <string name="bluetooth_mic">Micro Bluetooth</string>
+    <string name="boost">Ganancia</string>
+    <string name="equalizer">Ecualizador</string>
+    <string name="noise_reduction">Anti-ruido</string>
+    <string name="balance">Balance</string>
+    <string name="off">APAGADO</string>
+
+    <!-- Main: profiles -->
+    <string name="save_current_settings">Guardar ajustes actuales</string>
+    <string name="ph_settings">Ajustes</string>
+    <string name="save">Guardar</string>
+    <string name="cancel">CANCELAR</string>
+    <string name="load_profile">CARGAR</string>
+    <string name="rename_profile">RENOMBRAR</string>
+    <string name="delete_profile">ELIMINAR</string>
+    <string name="delete_profile_question">¿Eliminar ajustes?</string>
+    <!-- Prefilled name in the save dialog: "SETTINGS 1", "SETTINGS 2", … -->
+    <string name="default_profile_name">AJUSTES %1$d</string>
+    <string name="enter_settings_name">Nombre de los ajustes</string>
+
+    <!-- Recordings -->
+    <string name="recordings">GRABACIONES</string>
+    <string name="no_recordings">SIN GRABACIONES</string>
+    <!-- RecordingsActivity action bar (menu_main). The sample hardcodes these in the menu XML. -->
+    <string name="menu_select">Seleccionar</string>
+    <string name="menu_cancel">Cancelar</string>
+    <string name="menu_delete">Eliminar</string>
+    <string name="share_recording">Compartir grabación</string>
+
+    <!-- Permissions -->
+    <string name="dialog_permission_title">Permisos necesarios</string>
+    <string name="rationale_permission">La app necesita permisos para usar esta función.</string>
+
+    <!-- Settings screen rows -->
+    <string name="settings_remove_ads">Eliminar anuncios</string>
+    <string name="settings_remove_ads_sub">Elimina todos los anuncios de la app.</string>
+    <string name="settings_language">Idioma</string>
+    <string name="settings_language_sub">Elige el idioma que quieres que use la app.</string>
+    <string name="settings_support">Atención al cliente</string>
+    <string name="settings_support_sub">Cuéntanos qué cambios te gustaría ver o los errores que hayas encontrado.</string>
+    <string name="settings_rate">Valóranos</string>
+    <string name="settings_rate_sub">¿Te gusta la app? Apóyala con 5 estrellas.</string>
+    <string name="settings_share">Compartir</string>
+    <string name="settings_share_sub">¿Quieres compartir esta app con tus amigos?</string>
+    <string name="settings_privacy">Política de privacidad</string>
+    <string name="settings_privacy_sub">Lee la Política de privacidad.</string>
+    <string name="settings_terms">Términos del servicio</string>
+    <string name="settings_terms_sub">Lee los términos y condiciones.</string>
+    <string name="settings_version">Versión: %1$s</string>
+
+    <!-- Foreground service -->
+    <string name="notif_channel_audio">Audio</string>
+    <string name="notif_listening">Escuchando…</string>
+    <string name="notif_recording">Grabando…</string>
+</resources>

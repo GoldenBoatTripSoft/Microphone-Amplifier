@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The sample defines ph_dark_gray twice (flags=0x1000 => config-varying). The device used for the
+     comparison has night mode OFF and renders #D5DADD, so that is the default (values/colors.xml)
+     and this darker grey is the night variant. -->
+<resources>
+    <color name="ph_dark_gray">#FFAAAAAA</color>
+</resources>

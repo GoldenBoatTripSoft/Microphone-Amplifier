@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Theme-aware tokens for the shared reward-gate dialog (light values; see values-night). -->
+<resources>
+    <color name="reward_card_bg">#FFFFFF</color>
+    <color name="reward_text">#1B1B1F</color>
+    <color name="reward_text_2">#5F6368</color>
+</resources>

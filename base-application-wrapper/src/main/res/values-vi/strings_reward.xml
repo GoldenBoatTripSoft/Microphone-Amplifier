@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reward_gate_title">Dùng miễn phí?</string>
+    <string name="reward_gate_sub">Xem một quảng cáo ngắn để dùng miễn phí tính năng này một lần, hoặc nâng cấp Premium để dùng không giới hạn.</string>
+    <string name="reward_gate_watch">Xem quảng cáo</string>
+    <string name="reward_gate_premium">Nâng cấp Premium</string>
+    <string name="reward_gate_close">Đóng</string>
+    <string name="reward_gate_count">Lượt miễn phí: %1$d/%2$d</string>
+    <string name="reward_gate_used_today">Đã dùng hết</string>
+</resources>

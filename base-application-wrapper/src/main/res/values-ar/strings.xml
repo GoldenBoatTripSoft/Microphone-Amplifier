@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Language selection screen (LanguageScreen / LanguageActivity) -->
+    <string name="language_title">اللغة</string>
+    <string name="apply">تطبيق</string>
+    <string name="search_language_placeholder">ابحث عن لغة...</string>
+    <string name="selected_section_title">المحددة</string>
+    <string name="system_default">افتراضي النظام</string>
+    <string name="all_languages_section_title">جميع اللغات</string>
+
+    <string name="back_content_description">رجوع</string>
+    <string name="search_content_description">بحث</string>
+
+    <!-- Re-engagement / notification copy -->
+    <string name="you_have_unfinished_file">تسجيلك في انتظارك 🎙️</string>
+    <string name="click_to_see_more">اضغط للاستماع إليه</string>
+    <string name="noti_title">هل تسمح لتطبيق %s بإرسال الإشعارات؟</string>
+    <string name="noti_content">فعّل الإشعارات حتى لا يفوتك أي تسجيل مكتمل أو أداة صوتية جديدة.</string>
+    <string name="your_recent_documents">تسجيلاتك الأخيرة</string>
+    <string name="new_file_content_notification">تسجيلك الجديد جاهز!</string>
+    <string name="check_now">تحقّق الآن</string>
+    <string name="full_screen_noti">لا تسمع بوضوح؟ ضخّم صوت الميكروفون الآن.</string>
+    <string name="full_screen_noti2">ضخّم الميكروفون، اضبط المعادل، وسجّل بضغطة واحدة.</string>
+    <string name="daily_call_open_app_content">تريد سماع كل كلمة؟ ارفع صوت الميكروفون الآن.</string>
+    <string name="open">افتح</string>
+    <string name="notification_description_11">ضخّم ميكروفونك الآن</string>
+    <string name="clean_files">ابدأ الاستماع</string>
+
+    <!-- 5 notifications (mockup 2) -->
+    <string-array name="notification_title2">
+        <item>صوت نقي تمامًا</item>
+        <item>ميكروفونك بصوت أقوى</item>
+        <item>المعادل جاهز</item>
+        <item>سجّل بضغطة واحدة</item>
+        <item>إلغاء الضوضاء مفعّل</item>
+    </string-array>
+    <string-array name="notification_message2">
+        <item>اسمع الغرفة كلها بوضوح تام.</item>
+        <item>ضخّم كل كلمة تنطق بها.</item>
+        <item>اضبط صوتك في ثوانٍ.</item>
+        <item>احفظ ما تسمعه على الفور.</item>
+        <item>أزل ضجيج الخلفية أثناء الاستماع.</item>
+    </string-array>
+    <string-array name="notification_button2">
+        <item>استماع</item>
+        <item>تضخيم</item>
+        <item>ضبط</item>
+        <item>تسجيل</item>
+        <item>افتح</item>
+    </string-array>
+
+    <!-- Feature highlights — the 5 bullets rendered by the AAR paywall -->
+    <string name="feature1_text">تسجيلات بلا حدود</string>
+    <string name="feature2_text">جميع إعدادات المعادل</string>
+    <string name="feature3_text">أقصى تضخيم وإلغاء ضوضاء</string>
+    <string name="feature4_text">دعم عملاء VIP</string>
+    <string name="feature5_text">تجربة بدون إعلانات</string>
+
+    <!-- Go Premium paywall (LocalIapScreen) -->
+    <string name="goprem_restore">استعادة</string>
+    <string name="goprem_subtitle">افتح جميع أدوات الصوت\nوأزِل كل الإعلانات</string>
+    <string name="goprem_feat1_title">تسجيلات بلا حدود</string>
+    <string name="goprem_feat1_desc">سجّل بالمدة التي تحتاجها</string>
+    <string name="goprem_feat2_title">معادل صوت كامل</string>
+    <string name="goprem_feat2_desc">جميع النطاقات والإعدادات مفتوحة</string>
+    <string name="goprem_feat3_title">أقصى تضخيم وإلغاء ضوضاء</string>
+    <string name="goprem_feat3_desc">ارفع الميكروفون أكثر وأزل الضجيج</string>
+    <string name="goprem_feat4_title">دعم عملاء VIP</string>
+    <string name="goprem_feat4_desc">مساعدة ذات أولوية متى احتجت إليها</string>
+    <string name="goprem_feat5_title">إزالة الإعلانات</string>
+    <string name="goprem_feat5_desc">بدون لافتات أو إعلانات بينية، أبدًا</string>
+    <string name="goprem_most_popular">الأكثر شيوعًا</string>
+    <string name="goprem_plan_name">أسبوع واحد مميز</string>
+    <string name="goprem_plan_sub">وصول غير محدود</string>
+    <string name="goprem_continue">متابعة</string>
+    <string name="goprem_footer">يتجدد تلقائيًا أسبوعيًا. ألغِ في أي وقت.</string>
+    <string name="goprem_cd_close">إغلاق</string>
+</resources>

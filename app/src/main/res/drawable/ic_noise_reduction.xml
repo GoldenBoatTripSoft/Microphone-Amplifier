@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NOISE CANCEL glyph. The sample's fillColor is BLACK (#FF000000) — on this app's black
+     background it is invisible unless tinted, so the layout applies app:tint="@color/brandColor".
+     Keep the black fill here so the asset stays 1:1 with the sample; the tint does the work. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="30dp"
+    android:height="30dp"
+    android:viewportWidth="30"
+    android:viewportHeight="30">
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="m29,15h-3v-6c0,-1.657 -1.343,-3 -3,-3 -1.657,0 -3,1.343 -3,3v11c0,0.553 -0.447,1 -1,1 -0.553,0 -1,-0.447 -1,-1v-14c0,-1.657 -1.343,-3 -3,-3 -1.657,0 -3,1.343 -3,3v18c0,0.553 -0.447,1 -1,1 -0.553,0 -1,-0.447 -1,-1v-12c0,-1.657 -1.343,-3 -3,-3 -1.657,0 -3,1.343 -3,3v3h-3c-0.553,0 -1,0.447 -1,1 0,0.553 0.447,1 1,1h4c0.553,0 1,-0.447 1,-1v-4c0,-0.553 0.447,-1 1,-1 0.553,0 1,0.447 1,1v12c0,1.657 1.343,3 3,3 1.657,0 3,-1.343 3,-3v-18c0,-0.553 0.447,-1 1,-1 0.553,0 1,0.447 1,1v14c0,1.657 1.343,3 3,3 1.657,0 3,-1.343 3,-3v-11c0,-0.553 0.447,-1 1,-1 0.553,0 1,0.447 1,1v7c0,0.553 0.447,1 1,1h4c0.553,0 1,-0.447 1,-1 0,-0.553 -0.447,-1 -1,-1z" />
+</vector>

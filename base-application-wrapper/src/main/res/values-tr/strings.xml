@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Language selection screen (LanguageScreen / LanguageActivity) -->
+    <string name="language_title">Dil</string>
+    <string name="apply">Uygula</string>
+    <string name="search_language_placeholder">Dil ara...</string>
+    <string name="selected_section_title">SEÇİLİ</string>
+    <string name="system_default">Sistem varsayılanı</string>
+    <string name="all_languages_section_title">TÜM DİLLER</string>
+
+    <string name="back_content_description">Geri</string>
+    <string name="search_content_description">Ara</string>
+
+    <!-- Re-engagement / notification copy -->
+    <string name="you_have_unfinished_file">Kaydın seni bekliyor 🎙️</string>
+    <string name="click_to_see_more">Dinlemek için dokun</string>
+    <string name="noti_title">%s bildirim göndersin mi?</string>
+    <string name="noti_content">Bildirimleri aç; tamamlanan bir kaydı ya da yeni bir ses aracını asla kaçırma.</string>
+    <string name="your_recent_documents">Son Kayıtların</string>
+    <string name="new_file_content_notification">Yeni kaydın hazır!</string>
+    <string name="check_now">Şimdi Bak</string>
+    <string name="full_screen_noti">Net duyamıyor musun? Mikrofonunu hemen yükselt.</string>
+    <string name="full_screen_noti2">Mikrofonu yükselt, ekolayzeri ayarla, tek dokunuşla kaydet.</string>
+    <string name="daily_call_open_app_content">Her kelimeyi duymak ister misin? Mikrofonunu şimdi güçlendir.</string>
+    <string name="open">Aç</string>
+    <string name="notification_description_11">Mikrofonunu Hemen Yükselt</string>
+    <string name="clean_files">Dinlemeye Başla</string>
+
+    <!-- 5 notifications (mockup 2) -->
+    <string-array name="notification_title2">
+        <item>Kristal Netliğinde Ses</item>
+        <item>Mikrofonun Güçlendi</item>
+        <item>Ekolayzer Hazır</item>
+        <item>Tek Dokunuşla Kayıt</item>
+        <item>Gürültü Engelleme Açık</item>
+    </string-array>
+    <string-array name="notification_message2">
+        <item>Tüm odayı net ve yüksek sesle duy.</item>
+        <item>Söylediğin her kelimeyi güçlendir.</item>
+        <item>Sesini saniyeler içinde şekillendir.</item>
+        <item>Duyduklarını anında kaydet.</item>
+        <item>Dinlerken arka plan gürültüsünü kes.</item>
+    </string-array>
+    <string-array name="notification_button2">
+        <item>Dinle</item>
+        <item>Yükselt</item>
+        <item>Ayarla</item>
+        <item>Kaydet</item>
+        <item>Aç</item>
+    </string-array>
+
+    <!-- Feature highlights — the 5 bullets rendered by the AAR paywall -->
+    <string name="feature1_text">Sınırsız Kayıt</string>
+    <string name="feature2_text">Tüm Ekolayzer Ayarları</string>
+    <string name="feature3_text">Maks. Yükseltme &amp; Gürültü Engelleme</string>
+    <string name="feature4_text">VIP Müşteri Desteği</string>
+    <string name="feature5_text">Reklamsız Deneyim</string>
+
+    <!-- Go Premium paywall (LocalIapScreen) -->
+    <string name="goprem_restore">Geri Yükle</string>
+    <string name="goprem_subtitle">Tüm ses araçlarının kilidini aç\nve tüm reklamları kaldır</string>
+    <string name="goprem_feat1_title">Sınırsız Kayıt</string>
+    <string name="goprem_feat1_desc">İhtiyacın olduğu kadar kaydet</string>
+    <string name="goprem_feat2_title">Tam Ekolayzer</string>
+    <string name="goprem_feat2_desc">Tüm bantlar ve hazır ayarlar açık</string>
+    <string name="goprem_feat3_title">Maks. Yükseltme &amp; Gürültü Engelleme</string>
+    <string name="goprem_feat3_desc">Mikrofonu daha ileri taşı, gürültüyü kes</string>
+    <string name="goprem_feat4_title">VIP Müşteri Desteği</string>
+    <string name="goprem_feat4_desc">İhtiyacın olduğunda öncelikli destek</string>
+    <string name="goprem_feat5_title">Reklamları Kaldır</string>
+    <string name="goprem_feat5_desc">Asla banner ya da tam ekran reklam yok</string>
+    <string name="goprem_most_popular">EN POPÜLER</string>
+    <string name="goprem_plan_name">1 Haftalık Premium</string>
+    <string name="goprem_plan_sub">Sınırsız Erişim</string>
+    <string name="goprem_continue">Devam et</string>
+    <string name="goprem_footer">Haftalık olarak otomatik yenilenir. İstediğin zaman iptal et.</string>
+    <string name="goprem_cd_close">Kapat</string>
+</resources>
