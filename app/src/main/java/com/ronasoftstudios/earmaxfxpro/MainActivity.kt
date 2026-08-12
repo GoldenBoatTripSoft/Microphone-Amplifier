@@ -275,17 +275,37 @@ class MainActivity : BaseActivity() {
             withMic { startRecording() }
             return
         }
-        if (recordGatePrefs.getBoolean(KEY_RECORD_REWARD_OFFER_SEEN, false)) {
+        val rewardOfferSeen = recordGatePrefs.getBoolean(KEY_RECORD_REWARD_OFFER_SEEN, false)
+        Logger.d("RECORD_GATE", "rewardOfferSeen=$rewardOfferSeen")
+        if (rewardOfferSeen) {
             openIap("record_repeat")
             return
         }
 
-        recordGatePrefs.edit().putBoolean(KEY_RECORD_REWARD_OFFER_SEEN, true).apply()
         RewardGateDialog.show(
             activity = this,
-            onWatchAd = { showRewardedAdThenRecord() },
-            onBuyPremium = { openIap("record_reward_dialog") }
+            onWatchAd = {
+                // Persist synchronously before launching full-screen ad/IAP activities. `apply()`
+                // can be delayed while their process/lifecycle transitions run, causing a return
+                // from IAP to show the reward prompt again.
+                markRecordRewardOfferSeen("watch_ad")
+                showRewardedAdThenRecord()
+            },
+            onBuyPremium = {
+                markRecordRewardOfferSeen("go_premium")
+                openIap("record_reward_dialog")
+            },
+            onCancel = {
+                // The offer is one-time from the moment it is presented, not from a successful
+                // recording. Closing it therefore still makes the next Record tap enter IAP.
+                markRecordRewardOfferSeen("dismiss")
+            }
         )
+    }
+
+    private fun markRecordRewardOfferSeen(reason: String) {
+        val saved = recordGatePrefs.edit().putBoolean(KEY_RECORD_REWARD_OFFER_SEEN, true).commit()
+        Logger.d("RECORD_GATE_MARK", "reason=$reason saved=$saved")
     }
 
     /** Show one rewarded creative, then grant the first recording attempt only after its reward. */

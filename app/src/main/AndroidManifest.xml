@@ -44,10 +44,7 @@
             android:launchMode="singleTop"
             android:screenOrientation="portrait"
             android:theme="@style/AppTheme">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
+
         </activity>
 
         <!-- Saved recordings. The sample gives this AppTheme2 (DarkActionBar with a BLACK
@@ -107,9 +104,6 @@
                 the AAR reads those key strings directly, and open_splash doubles as the resume-ad
                 unit, which DOES serve — see BaseLibApplication.getResumeAdId). Dropping this
                 `tools:node="remove"` is the one-line change that turns the funnel back on. -->
-        <activity
-            android:name="com.brian.base_application.start.SplashActivity"
-            tools:node="remove" />
 
         <!--  2. ~20 <activity-alias> entries that register the app as a VIEW/EDIT handler for
                  pdf / doc / xls / ppt. A microphone amplifier must not advertise itself as an Office
@@ -136,9 +130,7 @@
 
         <!-- Same reasoning: the AAR's uninstall-survey screen is exported with its own intent filter
              and has nothing to do with this app. -->
-        <activity
-            android:name="com.brian.base_application.uninstall.UninstallActivity"
-            tools:node="remove" />
+
     </application>
 
 </manifest>

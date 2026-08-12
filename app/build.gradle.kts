@@ -27,8 +27,8 @@ android {
         applicationId = "com.ronasoftstudios.earmaxfxpro.clone"
         minSdk = 28
         targetSdk = 36
-        versionCode = 170
-        versionName = "13.1.1"
+        versionCode = 100
+        versionName = "1.0.0"
     }
 
     buildFeatures {
