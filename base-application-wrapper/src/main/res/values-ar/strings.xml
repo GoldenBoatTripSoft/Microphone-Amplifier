@@ -13,67 +13,68 @@
     <string name="search_content_description">بحث</string>
 
     <!-- Re-engagement / notification copy -->
-    <string name="you_have_unfinished_file">تسجيلك في انتظارك 🎙️</string>
-    <string name="click_to_see_more">اضغط للاستماع إليه</string>
-    <string name="noti_title">هل تسمح لتطبيق %s بإرسال الإشعارات؟</string>
-    <string name="noti_content">فعّل الإشعارات حتى لا يفوتك أي تسجيل مكتمل أو أداة صوتية جديدة.</string>
-    <string name="your_recent_documents">تسجيلاتك الأخيرة</string>
-    <string name="new_file_content_notification">تسجيلك الجديد جاهز!</string>
-    <string name="check_now">تحقّق الآن</string>
-    <string name="full_screen_noti">لا تسمع بوضوح؟ ضخّم صوت الميكروفون الآن.</string>
-    <string name="full_screen_noti2">ضخّم الميكروفون، اضبط المعادل، وسجّل بضغطة واحدة.</string>
-    <string name="daily_call_open_app_content">تريد سماع كل كلمة؟ ارفع صوت الميكروفون الآن.</string>
-    <string name="open">افتح</string>
-    <string name="notification_description_11">ضخّم ميكروفونك الآن</string>
-    <string name="clean_files">ابدأ الاستماع</string>
+        <string name="you_have_unfinished_file">مضخم الميكروفون الخاص بك جاهز 🎙️</string>
+        <string name="click_to_see_more">انقر لتعزيز الصوت الخاص بك</string>
+        <string name="noti_title">هل تريد السماح لـ %s بإرسال الإشعارات؟</string>
+        <string name="noti_content">قم بتشغيل الإشعارات حتى لا تفوتك أبدًا أداة صوتية جديدة أو تسجيل محفوظ.</string>
+        <string name="your_recent_documents">التسجيلات الأخيرة الخاصة بك</string>
+        <string name="new_file_content_notification">تسجيلك الجديد جاهز!</string>
+        <string name="check_now">تحقق الآن</string>
+        <string name="full_screen_noti">قم بتشغيل الميكروفون الخاص بك في ثوانٍ.</string>
+        <string name="full_screen_noti2">قم بتعزيز الصوت وتقليل الضوضاء وضبط الصوت بنقرة واحدة.</string>
+        <string name="daily_call_open_app_content">احصل الآن على صوت أكثر وضوحًا مع مضخم الميكروفون.</string>
+        <string name="open">مفتوح</string>
+        <string name="notification_description_11">تعزيز الميكروفون الخاص بك الآن</string>
+        <string name="clean_files">ابدأ الاستماع</string>
 
     <!-- 5 notifications (mockup 2) -->
-    <string-array name="notification_title2">
-        <item>صوت نقي تمامًا</item>
-        <item>ميكروفونك بصوت أقوى</item>
-        <item>المعادل جاهز</item>
-        <item>سجّل بضغطة واحدة</item>
-        <item>إلغاء الضوضاء مفعّل</item>
+        <string-array name="notification_title2">
+        <item>يحضر بسرعة</item>
+        <item>صوت أنظف الآن</item>
+        <item>الإعدادات المسبقة بنقرة واحدة</item>
+        <item>صوت جاهز للمكالمات</item>
+        <item>حافظ على الإعداد الخاص بك</item>
     </string-array>
-    <string-array name="notification_message2">
-        <item>اسمع الغرفة كلها بوضوح تام.</item>
-        <item>ضخّم كل كلمة تنطق بها.</item>
-        <item>اضبط صوتك في ثوانٍ.</item>
-        <item>احفظ ما تسمعه على الفور.</item>
-        <item>أزل ضجيج الخلفية أثناء الاستماع.</item>
+        <string-array name="notification_message2">
+        <item>تعزيز الميكروفون الخاص بك في ثوان.</item>
+        <item>تقليل الضوضاء أثناء التحدث.</item>
+        <item>تبديل الإعدادات لأي مشهد.</item>
+        <item>تحدث بوضوح في الاجتماعات.</item>
+        <item>أعد استخدام الإعدادات المثالية على الفور.</item>
     </string-array>
-    <string-array name="notification_button2">
-        <item>استماع</item>
-        <item>تضخيم</item>
-        <item>ضبط</item>
-        <item>تسجيل</item>
-        <item>افتح</item>
+        <string-array name="notification_button2">
+        <item>دفعة</item>
+        <item>نظيفة</item>
+        <item>جرب الآن</item>
+        <item>افتح التطبيق</item>
+        <item>حفظ</item>
     </string-array>
 
     <!-- Feature highlights — the 5 bullets rendered by the AAR paywall -->
-    <string name="feature1_text">تسجيلات بلا حدود</string>
-    <string name="feature2_text">جميع إعدادات المعادل</string>
-    <string name="feature3_text">أقصى تضخيم وإلغاء ضوضاء</string>
-    <string name="feature4_text">دعم عملاء VIP</string>
-    <string name="feature5_text">تجربة بدون إعلانات</string>
+        <string name="feature1_text">تحكم عالي في الكسب</string>
+        <string name="feature2_text">تصفية الضوضاء</string>
+        <string name="feature3_text">الإعدادات المسبقة للصوت</string>
+        <string name="feature4_text">الملفات الشخصية المحفوظة</string>
+        <string name="feature5_text">تجربة خالية من الإعلانات</string>
 
     <!-- Go Premium paywall (LocalIapScreen) -->
     <string name="goprem_restore">استعادة</string>
-    <string name="goprem_subtitle">افتح جميع أدوات الصوت\nوأزِل كل الإعلانات</string>
-    <string name="goprem_feat1_title">تسجيلات بلا حدود</string>
-    <string name="goprem_feat1_desc">سجّل بالمدة التي تحتاجها</string>
-    <string name="goprem_feat2_title">معادل صوت كامل</string>
-    <string name="goprem_feat2_desc">جميع النطاقات والإعدادات مفتوحة</string>
-    <string name="goprem_feat3_title">أقصى تضخيم وإلغاء ضوضاء</string>
-    <string name="goprem_feat3_desc">ارفع الميكروفون أكثر وأزل الضجيج</string>
-    <string name="goprem_feat4_title">دعم عملاء VIP</string>
-    <string name="goprem_feat4_desc">مساعدة ذات أولوية متى احتجت إليها</string>
-    <string name="goprem_feat5_title">إزالة الإعلانات</string>
-    <string name="goprem_feat5_desc">بدون لافتات أو إعلانات بينية، أبدًا</string>
-    <string name="goprem_most_popular">الأكثر شيوعًا</string>
-    <string name="goprem_plan_name">أسبوع واحد مميز</string>
-    <string name="goprem_plan_sub">وصول غير محدود</string>
-    <string name="goprem_continue">متابعة</string>
-    <string name="goprem_footer">يتجدد تلقائيًا أسبوعيًا. ألغِ في أي وقت.</string>
+        <string name="goprem_subtitle">فتح كافة الميزات</string>
+        <string name="goprem_feat1_title">تحكم عالي في الكسب</string>
+        <string name="goprem_feat1_desc">قم بتعزيز الميكروفون الخاص بك للحصول على صوت أكثر وضوحًا.</string>
+        <string name="goprem_feat2_title">تصفية الضوضاء</string>
+        <string name="goprem_feat2_desc">تقليل الضوضاء أثناء التحدث.</string>
+        <string name="goprem_feat3_title">الإعدادات المسبقة للصوت</string>
+        <string name="goprem_feat3_desc">تبديل الإعدادات لأي مشهد.</string>
+        <string name="goprem_feat4_title">الملفات الشخصية المحفوظة</string>
+        <string name="goprem_feat4_desc">أعد استخدام الإعدادات المثالية على الفور.</string>
+        <string name="goprem_feat5_title">إزالة الإعلانات</string>
+        <string name="goprem_feat5_desc">استمتع بتجربة خالية من الإعلانات.</string>
+        <string name="goprem_most_popular">للمحترفين</string>
+        <string name="goprem_plan_name">قسط</string>
+        <string name="goprem_plan_sub">فتح كافة الميزات</string>
+        <string name="goprem_continue">ابدأ النسخة التجريبية المجانية</string>
+        <string name="goprem_footer">إلغاء في أي وقت. سيتم تجديد الاشتراك تلقائيًا.</string>
     <string name="goprem_cd_close">إغلاق</string>
+    <string name="goprem_title">ابدأ مثل المحترفين</string>
 </resources>

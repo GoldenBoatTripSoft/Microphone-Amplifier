@@ -14,71 +14,72 @@
 
     <!-- Re-engagement / notification copy. Consumed by BaseLibApplication's getNotification*/getNoti*
          overrides, which is why none of it may be deleted even when a given notification is dormant. -->
-    <string name="you_have_unfinished_file">ضبط شما منتظر است 🎙️</string>
-    <string name="click_to_see_more">برای گوش دادن ضربه بزنید</string>
-    <string name="noti_title">به %s اجازه ارسال اعلان می‌دهید؟</string>
-    <string name="noti_content">اعلان‌ها را روشن کنید تا هیچ ضبط تمام‌شده یا ابزار صوتی جدیدی را از دست ندهید.</string>
-    <string name="your_recent_documents">ضبط‌های اخیر شما</string>
-    <string name="new_file_content_notification">ضبط جدید شما آماده است!</string>
-    <string name="check_now">همین حالا ببینید</string>
-    <string name="full_screen_noti">واضح نمی‌شنوید؟ همین حالا میکروفون خود را تقویت کنید.</string>
-    <string name="full_screen_noti2">میکروفون را تقویت کنید، اکولایزر را تنظیم کنید و با یک ضربه ضبط کنید.</string>
-    <string name="daily_call_open_app_content">می‌خواهید تک‌تک کلمات را بشنوید؟ همین حالا صدای میکروفون را بالا ببرید.</string>
-    <string name="open">باز کردن</string>
-    <string name="notification_description_11">همین حالا میکروفون را تقویت کنید</string>
-    <string name="clean_files">شروع شنیدن</string>
+        <string name="you_have_unfinished_file">تقویت کننده میکروفون شما آماده است 🎙️</string>
+        <string name="click_to_see_more">برای تقویت صدای خود ضربه بزنید</string>
+        <string name="noti_title">به %s اجازه می‌دهید اعلان ارسال کند؟</string>
+        <string name="noti_content">اعلان ها را روشن کنید تا هرگز ابزار صوتی جدید یا ضبط ذخیره شده را از دست ندهید.</string>
+        <string name="your_recent_documents">ضبط های اخیر شما</string>
+        <string name="new_file_content_notification">ضبط جدید شما آماده است!</string>
+        <string name="check_now">اکنون بررسی کنید</string>
+        <string name="full_screen_noti">میکروفون خود را در چند ثانیه روشن کنید.</string>
+        <string name="full_screen_noti2">صدا را تقویت کنید، نویز را کاهش دهید و صدای خود را با یک ضربه تنظیم کنید.</string>
+        <string name="daily_call_open_app_content">اکنون با تقویت کننده میکروفون صدای واضح تری دریافت کنید.</string>
+        <string name="open">باز کنید</string>
+        <string name="notification_description_11">اکنون میکروفون خود را تقویت کنید</string>
+        <string name="clean_files">شروع به گوش دادن کنید</string>
 
     <!-- 5 notifications (mockup 2) -->
-    <string-array name="notification_title2">
-        <item>صدای کاملاً شفاف</item>
-        <item>میکروفون شما، تقویت‌شده</item>
-        <item>اکولایزر آماده است</item>
-        <item>ضبط با یک ضربه</item>
-        <item>حذف نویز روشن</item>
+        <string-array name="notification_title2">
+        <item>سریع روشن کن</item>
+        <item>Cleaner Voice Now</item>
+        <item>تنظیمات از پیش تعیین شده با یک ضربه</item>
+        <item>صدای آماده تماس</item>
+        <item>راه اندازی خود را حفظ کنید</item>
     </string-array>
-    <string-array name="notification_message2">
-        <item>کل اتاق را بلند و شفاف بشنوید.</item>
-        <item>هر کلمه‌ای را که می‌گویید تقویت کنید.</item>
-        <item>در چند ثانیه صدای خود را تنظیم کنید.</item>
-        <item>آنچه می‌شنوید را فوری ذخیره کنید.</item>
-        <item>هنگام شنیدن، نویز پس‌زمینه را حذف کنید.</item>
+        <string-array name="notification_message2">
+        <item>میکروفون خود را در چند ثانیه تقویت کنید.</item>
+        <item>هنگام صحبت کردن، سر و صدا را کاهش دهید.</item>
+        <item>تنظیمات را برای هر صحنه تغییر دهید.</item>
+        <item>در جلسات واضح صحبت کنید.</item>
+        <item>بلافاصله از تنظیمات کامل استفاده کنید.</item>
     </string-array>
-    <string-array name="notification_button2">
-        <item>شنیدن</item>
-        <item>تقویت</item>
-        <item>تنظیم</item>
-        <item>ضبط</item>
-        <item>باز کردن</item>
+        <string-array name="notification_button2">
+        <item>تقویت کنید</item>
+        <item>تمیز</item>
+        <item>اکنون امتحان کنید</item>
+        <item>برنامه را باز کنید</item>
+        <item>ذخیره کنید</item>
     </string-array>
 
     <!-- Feature highlights — the 5 bullets rendered by the AAR paywall (base_iap FullScreenActivity),
          which is what LibPaywall.open() shows. Fed through BaseLibApplication.getFeatureNTextRes /
          getFeatureNIconRes. These are USER-VISIBLE: keep them about this app (mic amplifier), not
          whichever app the wrapper was last skinned for. -->
-    <string name="feature1_text">ضبط نامحدود</string>
-    <string name="feature2_text">همه پیش‌تنظیم‌های اکولایزر</string>
-    <string name="feature3_text">حداکثر تقویت و حذف نویز</string>
-    <string name="feature4_text">پشتیبانی ویژه مشتری</string>
-    <string name="feature5_text">تجربه‌ی بدون تبلیغات</string>
+        <string name="feature1_text">کنترل سود بالا</string>
+        <string name="feature2_text">فیلتر نویز</string>
+        <string name="feature3_text">تنظیمات صوتی</string>
+        <string name="feature4_text">پروفایل های ذخیره شده</string>
+        <string name="feature5_text">تجربه بدون آگهی</string>
 
     <!-- Go Premium paywall (LocalIapScreen) — the wrapper's own fallback paywall, shown when the AAR
          one fails to launch. Same product, so the bullets mirror the feature*_text set above. -->
     <string name="goprem_restore">بازیابی</string>
-    <string name="goprem_subtitle">همه ابزارهای صوتی را باز کنید\nو همه تبلیغات را حذف کنید</string>
-    <string name="goprem_feat1_title">ضبط نامحدود</string>
-    <string name="goprem_feat1_desc">هر چقدر نیاز دارید ضبط کنید</string>
-    <string name="goprem_feat2_title">اکولایزر کامل</string>
-    <string name="goprem_feat2_desc">همه باندها و پیش‌تنظیم‌ها باز می‌شوند</string>
-    <string name="goprem_feat3_title">حداکثر تقویت و حذف نویز</string>
-    <string name="goprem_feat3_desc">میکروفون را فراتر ببرید و نویز را حذف کنید</string>
-    <string name="goprem_feat4_title">پشتیبانی ویژه مشتری</string>
-    <string name="goprem_feat4_desc">کمک اولویت‌دار هر زمان که نیاز داشتید</string>
-    <string name="goprem_feat5_title">حذف تبلیغات</string>
-    <string name="goprem_feat5_desc">دیگر هیچ بنر و تبلیغ میان‌برنامه‌ای وجود ندارد</string>
-    <string name="goprem_most_popular">محبوب‌ترین</string>
-    <string name="goprem_plan_name">یک هفته ویژه</string>
-    <string name="goprem_plan_sub">دسترسی نامحدود</string>
-    <string name="goprem_continue">ادامه</string>
-    <string name="goprem_footer">به‌صورت هفتگی به‌طور خودکار تمدید می‌شود. هر زمان می‌توانید لغو کنید.</string>
+        <string name="goprem_subtitle">قفل تمام ویژگی ها را باز کنید</string>
+        <string name="goprem_feat1_title">کنترل سود بالا</string>
+        <string name="goprem_feat1_desc">برای صدای واضح تر، میکروفون خود را تقویت کنید.</string>
+        <string name="goprem_feat2_title">فیلتر نویز</string>
+        <string name="goprem_feat2_desc">هنگام صحبت کردن، سر و صدا را کاهش دهید.</string>
+        <string name="goprem_feat3_title">تنظیمات صوتی</string>
+        <string name="goprem_feat3_desc">تنظیمات را برای هر صحنه تغییر دهید.</string>
+        <string name="goprem_feat4_title">پروفایل های ذخیره شده</string>
+        <string name="goprem_feat4_desc">بلافاصله از تنظیمات کامل استفاده کنید.</string>
+        <string name="goprem_feat5_title">تبلیغات را حذف کنید</string>
+        <string name="goprem_feat5_desc">از یک تجربه بدون آگهی لذت ببرید.</string>
+        <string name="goprem_most_popular">PRO</string>
+        <string name="goprem_plan_name">حق بیمه</string>
+        <string name="goprem_plan_sub">قفل تمام ویژگی ها را باز کنید</string>
+        <string name="goprem_continue">آزمایش رایگان را شروع کنید</string>
+        <string name="goprem_footer">لغو هر زمان. اشتراک به طور خودکار تمدید می شود.</string>
     <string name="goprem_cd_close">بستن</string>
+    <string name="goprem_title">مانند یک حرفه ای شروع کنید</string>
 </resources>

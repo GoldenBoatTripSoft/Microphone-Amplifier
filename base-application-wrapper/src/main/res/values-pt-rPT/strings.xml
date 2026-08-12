@@ -13,67 +13,68 @@
     <string name="search_content_description">Pesquisar</string>
 
     <!-- Re-engagement / notification copy -->
-    <string name="you_have_unfinished_file">A sua gravação está à espera 🎙️</string>
-    <string name="click_to_see_more">Toque para ouvir</string>
-    <string name="noti_title">Permitir que o %s envie notificações?</string>
-    <string name="noti_content">Ative as notificações para nunca perder uma gravação concluída ou uma nova ferramenta de áudio.</string>
-    <string name="your_recent_documents">As suas gravações recentes</string>
-    <string name="new_file_content_notification">A sua nova gravação está pronta!</string>
-    <string name="check_now">Ver agora</string>
-    <string name="full_screen_noti">Não ouve bem? Amplifique já o microfone.</string>
-    <string name="full_screen_noti2">Amplifique o microfone, ajuste o equalizador, grave num toque.</string>
-    <string name="daily_call_open_app_content">Quer ouvir cada palavra? Amplifique já o seu microfone.</string>
-    <string name="open">Abrir</string>
-    <string name="notification_description_11">Amplifique já o microfone</string>
-    <string name="clean_files">Começar a ouvir</string>
+        <string name="you_have_unfinished_file">Seu amplificador de microfone está pronto 🎙️</string>
+        <string name="click_to_see_more">Toque para aumentar seu som</string>
+        <string name="noti_title">Permitir que %s envie notificações?</string>
+        <string name="noti_content">Ative as notificações para nunca perder uma nova ferramenta de áudio ou gravação salva.</string>
+        <string name="your_recent_documents">Suas gravações recentes</string>
+        <string name="new_file_content_notification">Sua nova gravação está pronta!</string>
+        <string name="check_now">Verifique agora</string>
+        <string name="full_screen_noti">Aumente seu microfone em segundos.</string>
+        <string name="full_screen_noti2">Aumente o som, reduza o ruído e ajuste o áudio com um toque.</string>
+        <string name="daily_call_open_app_content">Obtenha um som mais nítido agora com o Amplificador de Microfone.</string>
+        <string name="open">Abrir</string>
+        <string name="notification_description_11">Aumente seu microfone agora</string>
+        <string name="clean_files">Comece a ouvir</string>
 
     <!-- 5 notifications (mockup 2) -->
-    <string-array name="notification_title2">
-        <item>Som cristalino</item>
-        <item>Microfone amplificado</item>
-        <item>Equalizador pronto</item>
-        <item>Grave num só toque</item>
-        <item>Cancelar ruído ativo</item>
+        <string-array name="notification_title2">
+        <item>Aumente rápido</item>
+        <item>Voz mais limpa agora</item>
+        <item>Predefinições de um toque</item>
+        <item>Áudio pronto para chamadas</item>
+        <item>Mantenha sua configuração</item>
     </string-array>
-    <string-array name="notification_message2">
-        <item>Ouça toda a sala, alto e bom som.</item>
-        <item>Amplifique cada palavra que diz.</item>
-        <item>Molde o seu som em segundos.</item>
-        <item>Guarde o que ouve, num instante.</item>
-        <item>Corte o ruído de fundo enquanto ouve.</item>
+        <string-array name="notification_message2">
+        <item>Aumente seu microfone em segundos.</item>
+        <item>Reduza o ruído enquanto você fala.</item>
+        <item>Alterne as configurações para qualquer cena.</item>
+        <item>Fale claramente nas reuniões.</item>
+        <item>Reutilize configurações perfeitas instantaneamente.</item>
     </string-array>
-    <string-array name="notification_button2">
-        <item>Ouvir</item>
-        <item>Amplificar</item>
-        <item>Ajustar</item>
-        <item>Gravar</item>
-        <item>Abrir</item>
+        <string-array name="notification_button2">
+        <item>Impulsionar</item>
+        <item>Limpar</item>
+        <item>Experimente agora</item>
+        <item>Abrir aplicativo</item>
+        <item>Salvar</item>
     </string-array>
 
     <!-- Feature highlights — the 5 bullets rendered by the AAR paywall -->
-    <string name="feature1_text">Gravações ilimitadas</string>
-    <string name="feature2_text">Predefinições do equalizador</string>
-    <string name="feature3_text">Amplificação máx. e anti-ruído</string>
-    <string name="feature4_text">Apoio ao cliente VIP</string>
-    <string name="feature5_text">Experiência sem anúncios</string>
+        <string name="feature1_text">Controle de alto ganho</string>
+        <string name="feature2_text">Filtragem de Ruído</string>
+        <string name="feature3_text">Predefinições de voz</string>
+        <string name="feature4_text">Perfis salvos</string>
+        <string name="feature5_text">Experiência sem anúncios</string>
 
     <!-- Go Premium paywall (LocalIapScreen) -->
     <string name="goprem_restore">Restaurar</string>
-    <string name="goprem_subtitle">Desbloqueie todas as ferramentas de áudio\ne remova todos os anúncios</string>
-    <string name="goprem_feat1_title">Gravações ilimitadas</string>
-    <string name="goprem_feat1_desc">Grave durante o tempo que precisar</string>
-    <string name="goprem_feat2_title">Equalizador completo</string>
-    <string name="goprem_feat2_desc">Todas as bandas e predefinições</string>
-    <string name="goprem_feat3_title">Amplificação máx. e anti-ruído</string>
-    <string name="goprem_feat3_desc">Leve o microfone mais longe, sem chiado</string>
-    <string name="goprem_feat4_title">Apoio ao cliente VIP</string>
-    <string name="goprem_feat4_desc">Ajuda prioritária sempre que precisar</string>
-    <string name="goprem_feat5_title">Remover anúncios</string>
-    <string name="goprem_feat5_desc">Sem banners, sem intersticiais, nunca</string>
-    <string name="goprem_most_popular">MAIS POPULAR</string>
-    <string name="goprem_plan_name">Premium de 1 semana</string>
-    <string name="goprem_plan_sub">Acesso ilimitado</string>
-    <string name="goprem_continue">Continuar</string>
-    <string name="goprem_footer">Renova-se automaticamente todas as semanas. Cancele quando quiser.</string>
+        <string name="goprem_subtitle">Desbloquear todos os recursos</string>
+        <string name="goprem_feat1_title">Controle de alto ganho</string>
+        <string name="goprem_feat1_desc">Aumente o seu microfone para um som mais nítido.</string>
+        <string name="goprem_feat2_title">Filtragem de Ruído</string>
+        <string name="goprem_feat2_desc">Reduza o ruído enquanto você fala.</string>
+        <string name="goprem_feat3_title">Predefinições de voz</string>
+        <string name="goprem_feat3_desc">Alterne as configurações para qualquer cena.</string>
+        <string name="goprem_feat4_title">Perfis salvos</string>
+        <string name="goprem_feat4_desc">Reutilize configurações perfeitas instantaneamente.</string>
+        <string name="goprem_feat5_title">Remover anúncios</string>
+        <string name="goprem_feat5_desc">Desfrute de uma experiência sem anúncios.</string>
+        <string name="goprem_most_popular">PRÓ</string>
+        <string name="goprem_plan_name">Prêmio</string>
+        <string name="goprem_plan_sub">Desbloquear todos os recursos</string>
+        <string name="goprem_continue">INICIAR TESTE GRATUITO</string>
+        <string name="goprem_footer">Cancele a qualquer momento. A assinatura será renovada automaticamente.</string>
     <string name="goprem_cd_close">Fechar</string>
+    <string name="goprem_title">COMECE COMO UM PRO</string>
 </resources>

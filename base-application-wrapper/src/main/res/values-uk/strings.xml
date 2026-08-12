@@ -13,67 +13,68 @@
     <string name="search_content_description">Пошук</string>
 
     <!-- Re-engagement / notification copy -->
-    <string name="you_have_unfinished_file">Ваш запис чекає 🎙️</string>
-    <string name="click_to_see_more">Торкніться, щоб прослухати</string>
-    <string name="noti_title">Дозволити %s надсилати сповіщення?</string>
-    <string name="noti_content">Увімкніть сповіщення, щоб не пропустити готовий запис чи новий аудіоінструмент.</string>
-    <string name="your_recent_documents">Ваші останні записи</string>
-    <string name="new_file_content_notification">Ваш новий запис готовий!</string>
-    <string name="check_now">Переглянути</string>
-    <string name="full_screen_noti">Погано чути? Підсильте мікрофон просто зараз.</string>
-    <string name="full_screen_noti2">Підсильте мікрофон, налаштуйте еквалайзер, запишіть одним дотиком.</string>
-    <string name="daily_call_open_app_content">Хочете чути кожне слово? Підсильте мікрофон просто зараз.</string>
-    <string name="open">Відкрити</string>
-    <string name="notification_description_11">Підсильте мікрофон зараз</string>
-    <string name="clean_files">Почати слухати</string>
+        <string name="you_have_unfinished_file">Ваш мікрофонний підсилювач готовий 🎙️</string>
+        <string name="click_to_see_more">Торкніться, щоб посилити звук</string>
+        <string name="noti_title">Дозволити %s надсилати сповіщення?</string>
+        <string name="noti_content">Увімкніть сповіщення, щоб ніколи не пропустити новий аудіоінструмент чи збережений запис.</string>
+        <string name="your_recent_documents">Ваші останні записи</string>
+        <string name="new_file_content_notification">Ваш новий запис готовий!</string>
+        <string name="check_now">Перевір зараз</string>
+        <string name="full_screen_noti">Увімкніть мікрофон за секунди.</string>
+        <string name="full_screen_noti2">Покращуйте звук, зменшуйте шум і налаштовуйте аудіо одним дотиком.</string>
+        <string name="daily_call_open_app_content">Отримайте чіткіший звук зараз із мікрофонним підсилювачем.</string>
+        <string name="open">відкритий</string>
+        <string name="notification_description_11">Збільште свій мікрофон зараз</string>
+        <string name="clean_files">Почніть слухати</string>
 
     <!-- 5 notifications (mockup 2) -->
-    <string-array name="notification_title2">
-        <item>Кришталево чистий звук</item>
-        <item>Ваш мікрофон, підсилений</item>
-        <item>Еквалайзер готовий</item>
-        <item>Запис одним дотиком</item>
-        <item>Шумозаглушення увімкнено</item>
+        <string-array name="notification_title2">
+        <item>Швидко вгору</item>
+        <item>Чистий голос зараз</item>
+        <item>Попередні налаштування одним дотиком</item>
+        <item>Аудіо, готове до виклику</item>
+        <item>Збережіть налаштування</item>
     </string-array>
-    <string-array name="notification_message2">
-        <item>Чуйте всю кімнату гучно й чітко.</item>
-        <item>Підсильте кожне сказане слово.</item>
-        <item>Налаштуйте свій звук за секунди.</item>
-        <item>Миттєво зберігайте те, що чуєте.</item>
-        <item>Прибирайте фоновий шум під час прослуховування.</item>
+        <string-array name="notification_message2">
+        <item>Збільште свій мікрофон за секунди.</item>
+        <item>Зменшіть шум під час розмови.</item>
+        <item>Перемикайте налаштування для будь-якої сцени.</item>
+        <item>Говоріть чітко на зустрічах.</item>
+        <item>Миттєво використовуйте ідеальні налаштування.</item>
     </string-array>
-    <string-array name="notification_button2">
-        <item>Слухати</item>
-        <item>Підсилити</item>
-        <item>Налаштувати</item>
-        <item>Записати</item>
-        <item>Відкрити</item>
+        <string-array name="notification_button2">
+        <item>Підвищення</item>
+        <item>чистий</item>
+        <item>Спробуйте зараз</item>
+        <item>Відкрийте додаток</item>
+        <item>зберегти</item>
     </string-array>
 
     <!-- Feature highlights — the 5 bullets rendered by the AAR paywall (base_iap FullScreenActivity) -->
-    <string name="feature1_text">Безлімітні записи</string>
-    <string name="feature2_text">Усі пресети еквалайзера</string>
-    <string name="feature3_text">Макс. підсилення та шумозаглушення</string>
-    <string name="feature4_text">VIP-підтримка клієнтів</string>
-    <string name="feature5_text">Без реклами</string>
+        <string name="feature1_text">Контроль високого посилення</string>
+        <string name="feature2_text">Фільтрація шуму</string>
+        <string name="feature3_text">Предустановки голосу</string>
+        <string name="feature4_text">Збережені профілі</string>
+        <string name="feature5_text">Досвід без реклами</string>
 
     <!-- Go Premium paywall (LocalIapScreen) — the wrapper's own fallback paywall -->
     <string name="goprem_restore">Відновити</string>
-    <string name="goprem_subtitle">Розблокуйте всі аудіоінструменти\nта приберіть усю рекламу</string>
-    <string name="goprem_feat1_title">Безлімітні записи</string>
-    <string name="goprem_feat1_desc">Записуйте стільки, скільки потрібно</string>
-    <string name="goprem_feat2_title">Повний еквалайзер</string>
-    <string name="goprem_feat2_desc">Усі смуги та пресети розблоковано</string>
-    <string name="goprem_feat3_title">Макс. підсилення та шумозаглушення</string>
-    <string name="goprem_feat3_desc">Більше гучності мікрофона, менше шуму</string>
-    <string name="goprem_feat4_title">VIP-підтримка клієнтів</string>
-    <string name="goprem_feat4_desc">Пріоритетна допомога, коли вона вам потрібна</string>
-    <string name="goprem_feat5_title">Прибрати рекламу</string>
-    <string name="goprem_feat5_desc">Жодних банерів і повноекранної реклами, ніколи</string>
-    <string name="goprem_most_popular">НАЙПОПУЛЯРНІШЕ</string>
-    <string name="goprem_plan_name">1 тиждень Premium</string>
-    <string name="goprem_plan_sub">Необмежений доступ</string>
-    <string name="goprem_continue">Продовжити</string>
-    <string name="goprem_footer">Автоматично поновлюється щотижня. Скасувати можна будь-коли.</string>
+        <string name="goprem_subtitle">Розблокувати всі функції</string>
+        <string name="goprem_feat1_title">Контроль високого посилення</string>
+        <string name="goprem_feat1_desc">Збільште свій мікрофон для чистішого звуку.</string>
+        <string name="goprem_feat2_title">Фільтрація шуму</string>
+        <string name="goprem_feat2_desc">Зменшіть шум під час розмови.</string>
+        <string name="goprem_feat3_title">Предустановки голосу</string>
+        <string name="goprem_feat3_desc">Перемикайте налаштування для будь-якої сцени.</string>
+        <string name="goprem_feat4_title">Збережені профілі</string>
+        <string name="goprem_feat4_desc">Миттєво використовуйте ідеальні налаштування.</string>
+        <string name="goprem_feat5_title">Видалити рекламу</string>
+        <string name="goprem_feat5_desc">Насолоджуйтесь досвідом без реклами.</string>
+        <string name="goprem_most_popular">PRO</string>
+        <string name="goprem_plan_name">Преміум</string>
+        <string name="goprem_plan_sub">Розблокувати всі функції</string>
+        <string name="goprem_continue">ПОЧНІТЬ БЕЗКОШТОВНУ ПРОБНУ ВЕРСІЮ</string>
+        <string name="goprem_footer">Скасувати будь-коли. Підписка автоматично поновиться.</string>
     <string name="goprem_cd_close">Закрити</string>
+    <string name="goprem_title">ПОЧНАЙТЕ ЯК ПРОФЕСІОНАЛ</string>
 </resources>

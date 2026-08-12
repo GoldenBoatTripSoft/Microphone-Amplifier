@@ -24,7 +24,7 @@ android {
     defaultConfig {
         // Distinct applicationId so the clone installs ALONGSIDE the sample instead of replacing it —
         // the sample has to stay on the device to diff clone vs original screen by screen.
-        applicationId = "com.ronasoftstudios.earmaxfxpro.clone"
+        applicationId = "microphone.speaker.volumebooster.soundamplifier"
         minSdk = 28
         targetSdk = 36
         versionCode = 100

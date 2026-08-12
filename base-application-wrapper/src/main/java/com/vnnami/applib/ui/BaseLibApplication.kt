@@ -102,7 +102,7 @@ abstract class BaseLibApplication : BaseApplication() {
     )
 
     public override fun getNotificationIconRes() = getIconSplashRes()
-    public override fun getNotificationChannelPrefix() = "Wakeup"
+    public override fun getNotificationChannelPrefix() = "Microphone_Amplifier"
     public override fun getNewFileNotiContentRes() = R.string.new_file_content_notification
     public override fun getScreenshotNotiTitleRes() = R.string.notification_description_11
     public override fun getRecentDocumentsTitleRes() = R.string.your_recent_documents

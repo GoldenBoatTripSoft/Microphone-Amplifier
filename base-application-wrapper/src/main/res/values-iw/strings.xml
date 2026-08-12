@@ -14,71 +14,72 @@
 
     <!-- Re-engagement / notification copy. Consumed by BaseLibApplication's getNotification*/getNoti*
          overrides, which is why none of it may be deleted even when a given notification is dormant. -->
-    <string name="you_have_unfinished_file">ההקלטה שלכם מחכה 🎙️</string>
-    <string name="click_to_see_more">הקישו כדי להאזין</string>
-    <string name="noti_title">לאשר ל-%s לשלוח התראות?</string>
-    <string name="noti_content">הפעילו התראות כדי לא לפספס הקלטה שהסתיימה או כלי אודיו חדש.</string>
-    <string name="your_recent_documents">ההקלטות האחרונות שלכם</string>
-    <string name="new_file_content_notification">ההקלטה החדשה שלכם מוכנה!</string>
-    <string name="check_now">בדקו עכשיו</string>
-    <string name="full_screen_noti">לא שומעים טוב? הגבירו עכשיו את המיקרופון.</string>
-    <string name="full_screen_noti2">הגבירו את המיקרופון, כווננו את האקולייזר והקליטו בהקשה אחת.</string>
-    <string name="daily_call_open_app_content">רוצים לשמוע כל מילה? הגבירו עכשיו את המיקרופון.</string>
-    <string name="open">פתיחה</string>
-    <string name="notification_description_11">הגבירו עכשיו את המיקרופון</string>
-    <string name="clean_files">התחילו להאזין</string>
+        <string name="you_have_unfinished_file">מגבר המיקרופון שלך מוכן 🎙️</string>
+        <string name="click_to_see_more">הקש כדי להגביר את הסאונד שלך</string>
+        <string name="noti_title">לאפשר ל-%s לשלוח הודעות?</string>
+        <string name="noti_content">הפעל התראות כך שלעולם לא תחמיץ כלי אודיו חדש או הקלטה שמורה.</string>
+        <string name="your_recent_documents">ההקלטות האחרונות שלך</string>
+        <string name="new_file_content_notification">ההקלטה החדשה שלך מוכנה!</string>
+        <string name="check_now">בדוק עכשיו</string>
+        <string name="full_screen_noti">הגבירו את המיקרופון תוך שניות.</string>
+        <string name="full_screen_noti2">הגבר את הסאונד, הפחת את הרעש וכוונן את האודיו שלך בלחיצה אחת.</string>
+        <string name="daily_call_open_app_content">קבל צליל ברור יותר עכשיו עם מגבר מיקרופון.</string>
+        <string name="open">פתוח</string>
+        <string name="notification_description_11">הגבר את המיקרופון שלך עכשיו</string>
+        <string name="clean_files">התחל להקשיב</string>
 
     <!-- 5 notifications (mockup 2) -->
-    <string-array name="notification_title2">
-        <item>צליל צלול לחלוטין</item>
-        <item>המיקרופון שלכם, מוגבר</item>
-        <item>האקולייזר מוכן</item>
-        <item>הקלטה בהקשה אחת</item>
-        <item>ביטול רעש פעיל</item>
+        <string-array name="notification_title2">
+        <item>הפוך מהר</item>
+        <item>קול נקי יותר עכשיו</item>
+        <item>הגדרות מראש בלחיצה אחת</item>
+        <item>אודיו מוכן להתקשרות</item>
+        <item>שמור על ההגדרה שלך</item>
     </string-array>
-    <string-array name="notification_message2">
-        <item>שמעו את כל החדר, חזק וברור.</item>
-        <item>הגבירו כל מילה שאתם אומרים.</item>
-        <item>עצבו את הצליל שלכם תוך שניות.</item>
-        <item>שמרו מיד את מה שאתם שומעים.</item>
-        <item>חתכו את רעש הרקע בזמן ההאזנה.</item>
+        <string-array name="notification_message2">
+        <item>הגבר את המיקרופון שלך בשניות.</item>
+        <item>הפחת את הרעש בזמן שאתה מדבר.</item>
+        <item>החלף הגדרות עבור כל סצנה.</item>
+        <item>דבר ברור בפגישות.</item>
+        <item>השתמש שוב בהגדרות המושלמות באופן מיידי.</item>
     </string-array>
-    <string-array name="notification_button2">
-        <item>האזנה</item>
-        <item>הגברה</item>
-        <item>כוונון</item>
-        <item>הקלטה</item>
-        <item>פתיחה</item>
+        <string-array name="notification_button2">
+        <item>בוסט</item>
+        <item>נקי</item>
+        <item>נסה עכשיו</item>
+        <item>פתח את האפליקציה</item>
+        <item>שמור</item>
     </string-array>
 
     <!-- Feature highlights — the 5 bullets rendered by the AAR paywall (base_iap FullScreenActivity),
          which is what LibPaywall.open() shows. Fed through BaseLibApplication.getFeatureNTextRes /
          getFeatureNIconRes. These are USER-VISIBLE: keep them about this app (mic amplifier), not
          whichever app the wrapper was last skinned for. -->
-    <string name="feature1_text">הקלטות ללא הגבלה</string>
-    <string name="feature2_text">כל ערכות האקולייזר</string>
-    <string name="feature3_text">הגברה מרבית וביטול רעש</string>
-    <string name="feature4_text">תמיכת לקוחות VIP</string>
-    <string name="feature5_text">חוויה נטולת פרסומות</string>
+        <string name="feature1_text">שליטה ברווח גבוה</string>
+        <string name="feature2_text">סינון רעשים</string>
+        <string name="feature3_text">הגדרות קוליות מראש</string>
+        <string name="feature4_text">פרופילים שמורים</string>
+        <string name="feature5_text">חוויה ללא פרסומות</string>
 
     <!-- Go Premium paywall (LocalIapScreen) — the wrapper's own fallback paywall, shown when the AAR
          one fails to launch. Same product, so the bullets mirror the feature*_text set above. -->
     <string name="goprem_restore">שחזור</string>
-    <string name="goprem_subtitle">פתחו כל כלי אודיו\nוהסירו את כל הפרסומות</string>
-    <string name="goprem_feat1_title">הקלטות ללא הגבלה</string>
-    <string name="goprem_feat1_desc">הקליטו כמה זמן שתצטרכו</string>
-    <string name="goprem_feat2_title">אקולייזר מלא</string>
-    <string name="goprem_feat2_desc">כל התדרים והערכות פתוחים</string>
-    <string name="goprem_feat3_title">הגברה מרבית וביטול רעש</string>
-    <string name="goprem_feat3_desc">דחפו את המיקרופון רחוק יותר, חתכו את הרעש</string>
-    <string name="goprem_feat4_title">תמיכת לקוחות VIP</string>
-    <string name="goprem_feat4_desc">עזרה בעדיפות בכל עת שתצטרכו</string>
-    <string name="goprem_feat5_title">הסרת פרסומות</string>
-    <string name="goprem_feat5_desc">בלי באנרים, בלי מודעות מעבר, אף פעם</string>
-    <string name="goprem_most_popular">הכי פופולרי</string>
-    <string name="goprem_plan_name">Premium לשבוע</string>
-    <string name="goprem_plan_sub">גישה ללא הגבלה</string>
-    <string name="goprem_continue">המשך</string>
-    <string name="goprem_footer">מתחדש אוטומטית מדי שבוע. ניתן לבטל בכל עת.</string>
+        <string name="goprem_subtitle">בטל את הנעילה של כל התכונות</string>
+        <string name="goprem_feat1_title">שליטה ברווח גבוה</string>
+        <string name="goprem_feat1_desc">הגבר את המיקרופון שלך לצליל ברור יותר.</string>
+        <string name="goprem_feat2_title">סינון רעשים</string>
+        <string name="goprem_feat2_desc">הפחת את הרעש בזמן שאתה מדבר.</string>
+        <string name="goprem_feat3_title">הגדרות קוליות מראש</string>
+        <string name="goprem_feat3_desc">החלף הגדרות עבור כל סצנה.</string>
+        <string name="goprem_feat4_title">פרופילים שמורים</string>
+        <string name="goprem_feat4_desc">השתמש שוב בהגדרות המושלמות באופן מיידי.</string>
+        <string name="goprem_feat5_title">הסר מודעות</string>
+        <string name="goprem_feat5_desc">תהנה מחוויה ללא פרסומות.</string>
+        <string name="goprem_most_popular">PRO</string>
+        <string name="goprem_plan_name">פרימיום</string>
+        <string name="goprem_plan_sub">בטל את הנעילה של כל התכונות</string>
+        <string name="goprem_continue">התחל ניסיון חינם</string>
+        <string name="goprem_footer">בטל בכל עת. המנוי יתחדש אוטומטית.</string>
     <string name="goprem_cd_close">סגירה</string>
+    <string name="goprem_title">התחל כמו מקצוען</string>
 </resources>

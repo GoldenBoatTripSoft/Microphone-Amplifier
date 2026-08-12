@@ -1,10 +1,8 @@
-<!-- Equalizer bars for the AAR paywall's "Full Equalizer Presets" row.
-     #31EDB7 is the accent the rest of the ic_goprem_feat_* set uses: that paywall
-     (base_iap FullScreenActivity) has a WHITE background, so a white-filled vector
-     renders invisible there. -->
+<?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="24dp" android:height="24dp"
-    android:viewportWidth="24" android:viewportHeight="24">
-    <path android:fillColor="#31EDB7"
-        android:pathData="M10,20h4V4h-4v16zM4,20h4v-8H4v8zM16,9v11h4V9h-4z"/>
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path android:fillColor="#FF0000" android:pathData="M6 13H18V11H6M3 6V8H21V6M10 18H14V16H10V18Z" />
 </vector>

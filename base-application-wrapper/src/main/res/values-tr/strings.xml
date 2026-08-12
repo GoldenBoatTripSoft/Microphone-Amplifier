@@ -13,67 +13,68 @@
     <string name="search_content_description">Ara</string>
 
     <!-- Re-engagement / notification copy -->
-    <string name="you_have_unfinished_file">Kaydın seni bekliyor 🎙️</string>
-    <string name="click_to_see_more">Dinlemek için dokun</string>
-    <string name="noti_title">%s bildirim göndersin mi?</string>
-    <string name="noti_content">Bildirimleri aç; tamamlanan bir kaydı ya da yeni bir ses aracını asla kaçırma.</string>
-    <string name="your_recent_documents">Son Kayıtların</string>
-    <string name="new_file_content_notification">Yeni kaydın hazır!</string>
-    <string name="check_now">Şimdi Bak</string>
-    <string name="full_screen_noti">Net duyamıyor musun? Mikrofonunu hemen yükselt.</string>
-    <string name="full_screen_noti2">Mikrofonu yükselt, ekolayzeri ayarla, tek dokunuşla kaydet.</string>
-    <string name="daily_call_open_app_content">Her kelimeyi duymak ister misin? Mikrofonunu şimdi güçlendir.</string>
-    <string name="open">Aç</string>
-    <string name="notification_description_11">Mikrofonunu Hemen Yükselt</string>
-    <string name="clean_files">Dinlemeye Başla</string>
+        <string name="you_have_unfinished_file">Mikrofon Amplifikatörünüz Hazır 🎙️</string>
+        <string name="click_to_see_more">Sesi güçlendirmek için dokunun</string>
+        <string name="noti_title">%s\'nin bildirim göndermesine izin verilsin mi?</string>
+        <string name="noti_content">Yeni bir ses aracını veya kayıtlı kaydı asla kaçırmamak için bildirimleri açın.</string>
+        <string name="your_recent_documents">Son Kayıtlarınız</string>
+        <string name="new_file_content_notification">Yeni kaydınız hazır!</string>
+        <string name="check_now">Şimdi Kontrol Et</string>
+        <string name="full_screen_noti">Mikrofonunuzu saniyeler içinde açın.</string>
+        <string name="full_screen_noti2">Tek dokunuşla sesi artırın, gürültüyü azaltın ve sesinizi ayarlayın.</string>
+        <string name="daily_call_open_app_content">Mikrofon Amplifikatörüyle artık daha net ses elde edin.</string>
+        <string name="open">Açık</string>
+        <string name="notification_description_11">Mikrofonunuzu Şimdi Güçlendirin</string>
+        <string name="clean_files">Dinlemeye Başla</string>
 
     <!-- 5 notifications (mockup 2) -->
-    <string-array name="notification_title2">
-        <item>Kristal Netliğinde Ses</item>
-        <item>Mikrofonun Güçlendi</item>
-        <item>Ekolayzer Hazır</item>
-        <item>Tek Dokunuşla Kayıt</item>
-        <item>Gürültü Engelleme Açık</item>
+        <string-array name="notification_title2">
+        <item>Hızlı Aç</item>
+        <item>Artık Daha Temiz Ses</item>
+        <item>Tek Dokunuşla Ön Ayarlar</item>
+        <item>Aramaya Hazır Ses</item>
+        <item>Kurulumunuzu Koruyun</item>
     </string-array>
-    <string-array name="notification_message2">
-        <item>Tüm odayı net ve yüksek sesle duy.</item>
-        <item>Söylediğin her kelimeyi güçlendir.</item>
-        <item>Sesini saniyeler içinde şekillendir.</item>
-        <item>Duyduklarını anında kaydet.</item>
-        <item>Dinlerken arka plan gürültüsünü kes.</item>
+        <string-array name="notification_message2">
+        <item>Mikrofonunuzu saniyeler içinde güçlendirin.</item>
+        <item>Konuşurken gürültüyü azaltın.</item>
+        <item>Herhangi bir sahne için ayarları değiştirin.</item>
+        <item>Toplantılarda açıkça konuşun.</item>
+        <item>Mükemmel ayarları anında yeniden kullanın.</item>
     </string-array>
-    <string-array name="notification_button2">
-        <item>Dinle</item>
-        <item>Yükselt</item>
-        <item>Ayarla</item>
+        <string-array name="notification_button2">
+        <item>Artırma</item>
+        <item>Temiz</item>
+        <item>Şimdi Deneyin</item>
+        <item>Uygulamayı Aç</item>
         <item>Kaydet</item>
-        <item>Aç</item>
     </string-array>
 
     <!-- Feature highlights — the 5 bullets rendered by the AAR paywall -->
-    <string name="feature1_text">Sınırsız Kayıt</string>
-    <string name="feature2_text">Tüm Ekolayzer Ayarları</string>
-    <string name="feature3_text">Maks. Yükseltme &amp; Gürültü Engelleme</string>
-    <string name="feature4_text">VIP Müşteri Desteği</string>
-    <string name="feature5_text">Reklamsız Deneyim</string>
+        <string name="feature1_text">Yüksek Kazanç Kontrolü</string>
+        <string name="feature2_text">Gürültü Filtreleme</string>
+        <string name="feature3_text">Ses Ön Ayarları</string>
+        <string name="feature4_text">Kayıtlı Profiller</string>
+        <string name="feature5_text">Reklamsız Deneyim</string>
 
     <!-- Go Premium paywall (LocalIapScreen) -->
     <string name="goprem_restore">Geri Yükle</string>
-    <string name="goprem_subtitle">Tüm ses araçlarının kilidini aç\nve tüm reklamları kaldır</string>
-    <string name="goprem_feat1_title">Sınırsız Kayıt</string>
-    <string name="goprem_feat1_desc">İhtiyacın olduğu kadar kaydet</string>
-    <string name="goprem_feat2_title">Tam Ekolayzer</string>
-    <string name="goprem_feat2_desc">Tüm bantlar ve hazır ayarlar açık</string>
-    <string name="goprem_feat3_title">Maks. Yükseltme &amp; Gürültü Engelleme</string>
-    <string name="goprem_feat3_desc">Mikrofonu daha ileri taşı, gürültüyü kes</string>
-    <string name="goprem_feat4_title">VIP Müşteri Desteği</string>
-    <string name="goprem_feat4_desc">İhtiyacın olduğunda öncelikli destek</string>
-    <string name="goprem_feat5_title">Reklamları Kaldır</string>
-    <string name="goprem_feat5_desc">Asla banner ya da tam ekran reklam yok</string>
-    <string name="goprem_most_popular">EN POPÜLER</string>
-    <string name="goprem_plan_name">1 Haftalık Premium</string>
-    <string name="goprem_plan_sub">Sınırsız Erişim</string>
-    <string name="goprem_continue">Devam et</string>
-    <string name="goprem_footer">Haftalık olarak otomatik yenilenir. İstediğin zaman iptal et.</string>
+        <string name="goprem_subtitle">Tüm Özelliklerin Kilidini Aç</string>
+        <string name="goprem_feat1_title">Yüksek Kazanç Kontrolü</string>
+        <string name="goprem_feat1_desc">Daha net ses için mikrofonunuzu güçlendirin.</string>
+        <string name="goprem_feat2_title">Gürültü Filtreleme</string>
+        <string name="goprem_feat2_desc">Konuşurken gürültüyü azaltın.</string>
+        <string name="goprem_feat3_title">Ses Ön Ayarları</string>
+        <string name="goprem_feat3_desc">Herhangi bir sahne için ayarları değiştirin.</string>
+        <string name="goprem_feat4_title">Kayıtlı Profiller</string>
+        <string name="goprem_feat4_desc">Mükemmel ayarları anında yeniden kullanın.</string>
+        <string name="goprem_feat5_title">Reklamları Kaldır</string>
+        <string name="goprem_feat5_desc">Reklamsız bir deneyimin keyfini çıkarın.</string>
+        <string name="goprem_most_popular">PRO</string>
+        <string name="goprem_plan_name">prim</string>
+        <string name="goprem_plan_sub">Tüm Özelliklerin Kilidini Aç</string>
+        <string name="goprem_continue">ÜCRETSİZ DENEMEYE BAŞLAYIN</string>
+        <string name="goprem_footer">İstediğiniz Zaman İptal Edin. Abonelik otomatik olarak yenilenecektir.</string>
     <string name="goprem_cd_close">Kapat</string>
+    <string name="goprem_title">BİR PRO GİBİ BAŞLAYIN</string>
 </resources>
