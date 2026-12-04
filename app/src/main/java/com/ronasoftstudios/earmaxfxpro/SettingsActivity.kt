@@ -135,7 +135,7 @@ class SettingsActivity : BaseActivity() {
 
     private fun email() {
         val i = Intent(Intent.ACTION_SENDTO).apply {
-            data = Uri.parse("mailto:support@ronasoftstudios.com")
+            data = Uri.parse("mailto:support@goldenboat.io")
             putExtra(Intent.EXTRA_SUBJECT, getString(R.string.app_name))
         }
         runCatching { startActivity(i) }.onFailure { Logger.e("EMAIL_FAIL", null, it) }

@@ -70,9 +70,9 @@
     <string name="settings_terms">Terms Of Service</string>
     <string name="settings_terms_sub">Read the Terms and Conditions.</string>
     <string name="settings_version">Version: %1$s</string>
-    <!-- The sample's own links (ph_privacy_policy_link / ph_terms_link). -->
-    <string name="ph_privacy_policy_link" translatable="false">https://dosaapps.com/microphoneamplifier/privacy</string>
-    <string name="ph_terms_link" translatable="false">https://dosaapps.com/microphoneamplifier/terms</string>
+    <!-- Legal links. -->
+    <string name="ph_privacy_policy_link" translatable="false">https://goldenboat.io/policy</string>
+    <string name="ph_terms_link" translatable="false">https://goldenboat.io/</string>
 
     <!-- Foreground service -->
     <string name="notif_channel_audio">Audio</string>
